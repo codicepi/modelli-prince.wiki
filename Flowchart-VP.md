@@ -1,6 +1,4 @@
-## VP
-
-Questo flowchart vale per: valutazione progetto, nulla osta di fattibilità, verifiche in corso d'opera.
+> Vale per: valutazione progetto, nulla osta di fattibilità, verifiche in corso d'opera.
 
 ```mermaid
 flowchart TD
