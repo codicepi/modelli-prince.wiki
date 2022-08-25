@@ -17,11 +17,11 @@ chiedi_regolariz["OC: [1] Chiedi regolariz.\nVP10_REG"]:::rosso
 annulla["OC: Annulla istanza"]:::rosso
 
 valuta["AC: Valuta progetto"]:::verde
-esprimi_favorevole["OC: Esprimi parere favorevole ≤60gg\nVP70_FAV"]:::verde
+esprimi_favorevole["OC: Esprimi parere fav. ≤60gg\nVP70_FAV"]:::verde
 chiedi_integrazioni["OC: [1] Chiedi integrazioni ≤30gg\nVP30_INT"]:::giallo
 preavvisa["OC: Invia preavviso\nVP80_PRE"]:::giallo
 valuta_contro["AC: Valuta controdeduzioni"]:::giallo
-esprimi_contrario["OC: Esprimi parere contrario ≤60gg\nVP90_CON"]:::rosso
+esprimi_contrario["OC: Esprimi parere contr. ≤60gg\nVP90_CON"]:::rosso
 
 %% links
 subgraph formale[ ]
