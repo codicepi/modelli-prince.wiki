@@ -1,23 +1,41 @@
 ```mermaid
-flowchart TD
-    classDef verde fill:#ccffcc;
-    classDef giallo fill:#ffffcc;
-    classDef rosso fill:#ffcccc;
-    
-    start(( ))
-    stop(( ))
+flowchart TB
 
-    verifica[OC: Verifica formale]:::verde
-    regolare1{ }
-    chiedi_reg[OC: Chiedi regolarizzazione formale\nVP10_REG]:::rosso
-    regolare2{ }
-    archivia[OC: Archivia]:::rosso
-    assegna[RC: Assegna AC]:::verde
-    avvia[AC/OC: Avvia procedimento\nVP20_AVV]:::verde
-    valuta[AC: Valuta progetto]:::verde
+classDef verde fill:#ccffcc;
+classDef giallo fill:#ffffcc;
+classDef rosso fill:#ffcccc;
 
-    start --> verifica --> regolare1 -- Ok ---> assegna --> avvia --> valuta --> stop
-    regolare1 -- Irregolare ---> chiedi_reg --> regolare2 -- Ok < 10gg ---> assegna
-    regolare2 --> archivia --> stop
+ricevi[OC: Ricevi instanza]:::verde
+verifica[OC: Verifica formale]:::verde 
+assegna[RC: Assegna AC]:::verde
+avvia[AC/OC: Avvia procedimento\nVP20_AVV]:::verde
+chiedi_regolariz[OC: Chiedi regolariz.\nVP10_REG]:::rosso
+archivia[OC: Archivia]:::rosso
+
+valuta["AC: Valuta progetto"]:::verde
+esprimi_favorevole["OC: Esprimi parere favorevole ≤60gg\nVP70_FAV"]:::verde
+chiedi_integrazioni["OC: Chiedi integrazioni ≤30gg\nVP30_INT"]:::giallo
+preavvisa["OC: Invia preavviso\nVP80_PRE"]:::giallo
+valuta_contro["AC: Valuta controdeduzioni"]:::giallo
+esprimi_contrario["OC: Esprimi parere contrario ≤60gg\nVP90_CON"]:::rosso
+
+ricevi --> verifica
+verifica -- "Regolare" ---> assegna
+assegna --> avvia
+
+verifica -- "Irregolare" --> chiedi_regolariz
+chiedi_regolariz -- "Regolariz. ≤10gg" --> assegna
+chiedi_regolariz -- "Non regolarizzata" --> archivia
+
+avvia --> valuta
+valuta -- "Ok" --> esprimi_favorevole
+valuta -- "Incompleta" --> chiedi_integrazioni
+valuta -- "No" --> preavvisa
+chiedi_integrazioni -- "Integrata ≤30gg" --> valuta
+chiedi_integrazioni -- "Non integrata" --> preavvisa
+preavvisa -- "Controdeduzioni ≤10gg" --> valuta_contro
+valuta_contro -- "No" --> esprimi_contrario
+preavvisa -- "No controdeduzioni" --> esprimi_contrario
+valuta_contro -- "Ok" --> esprimi_favorevole
 
 ```
