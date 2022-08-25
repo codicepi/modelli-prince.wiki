@@ -13,7 +13,7 @@ ricevi["OC: Ricevi instanza"]:::verde
 verifica["OC: Verifica formale"]:::verde 
 assegna["RC: Assegna AC"]:::verde
 avvia["AC/OC: Avvia procedimento\nVP20_AVV"]:::verde
-chiedi_regolariz["OC: Chiedi regolariz.\nVP10_REG"]:::rosso
+chiedi_regolariz["OC: [1] Chiedi regolariz.\nVP10_REG"]:::rosso
 annulla["OC: Annulla istanza"]:::rosso
 
 valuta["AC: Valuta progetto"]:::verde
@@ -29,7 +29,7 @@ ricevi --> verifica
 verifica -- "Regolare" ---> assegna
 assegna --> avvia
 verifica -- "Irregolare" --> chiedi_regolariz
-chiedi_regolariz -- "Regolariz. ≤10gg" --> assegna
+chiedi_regolariz -- "Regolariz. ≤10gg" --> verifica
 chiedi_regolariz -- "Non regolarizzata" --> annulla
 end
 
