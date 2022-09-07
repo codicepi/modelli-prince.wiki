@@ -4,9 +4,10 @@
 flowchart TD
 
 %% colors
-classDef verde fill:#ccffcc;
-classDef giallo fill:#ffffcc;
-classDef rosso fill:#ffcccc;
+classDef verde fill:#ccffcc
+classDef giallo fill:#ffffcc
+classDef rosso fill:#ffcccc
+classDef viola fill:#e6e6ff
 
 %% boxes
 ricevi["OC: Ricevi instanza"]:::verde
