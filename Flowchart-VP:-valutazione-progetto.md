@@ -30,7 +30,7 @@ chiedi_regolariz -- "No" --> annulla
 end
 
 %%boxes
-valuta["AC: Valuta progetto"]:::verde
+valuta["AC: Valuta"]:::verde
 esprimi_favorevole["OC: Esprimi parere fav. ≤60gg\nVP70_FAV"]:::verde
 chiedi_integrazioni["OC: [1] Chiedi integrazioni ≤30gg\nVP30_INT"]:::giallo
 preavvisa["OC: Invia preavviso\nVP80_PRE"]:::giallo
