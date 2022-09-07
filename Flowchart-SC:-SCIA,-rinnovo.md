@@ -11,7 +11,7 @@ classDef viola fill:#e6e6ff   %% altra organizzazione
 classDef grigio fill:#e6e6e6  %% neutro
 
 %% boxes
-ricevi["OC: Ricevi SCIA"]:::verde
+ricevi["OC: Ricevi"]:::verde
 verifica["OC: Verifica formale"]:::verde 
 assegna["RC: Assegna AC/OC"]:::verde
 chiedi_regolariz["OC: Chiedi regolariz.\nSC10_REG"]:::giallo
