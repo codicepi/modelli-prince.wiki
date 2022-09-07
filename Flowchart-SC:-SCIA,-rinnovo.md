@@ -33,7 +33,7 @@ esprimi_vvt["OC: Esprimi VVT/CPI ≤15gg\nSC70_VVT"]:::verde
 chiedi_adeguamento["OC: Richiedi adeguamento\nSC80_ADE"]:::giallo
 valuta_adeguamento["AC: Valuta adeguamento"]:::giallo
 esprimi_mu["OC: Esprimi misure urgenti\nSC90_INE"]:::rosso
-p758>"AC: 758/CNR"]:::rosso
+procedura_758>"AC: 758/CNR"]:::rosso
 
 %% links
 subgraph valutazione[ ]
@@ -46,8 +46,7 @@ chiedi_adeguamento -- "No" --> esprimi_mu
 valuta_adeguamento -- "Ok" --> esprimi_vvt
 valuta_adeguamento -- "No" --> esprimi_mu
 sop -- "No" ----> esprimi_mu
-sop -- "Reato" --- p758
-p758 --> esprimi_mu
+sop -- "Reato" --- procedura_758 --> esprimi_mu
 end
 ```
 
