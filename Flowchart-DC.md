@@ -19,7 +19,7 @@ annulla["OC: Annulla istanza"]:::rosso
 valuta_deroga["AC: Valuta deroga"]:::verde
 esprimi_fav_deroga["OC: Parere fav. deroga ≤30gg\nDC40_PFAV"]:::verde
 chiedi_integrazioni["OC: [1] Chiedi integrazioni ≤30gg\nDC30_INT"]:::giallo
-esprimi_contr_deroga["OC: Parere contr. deroga ≤30gg\n(anche non dovuta)\nDC50_CON"]:::rosso
+esprimi_contr_deroga["OC: Parere contr. deroga ≤30gg\n(anche non dovuta)\nDC50_PCON"]:::rosso
 
 %% links
 subgraph formale[ ]
@@ -45,7 +45,7 @@ r_ricevi["OR: Ricevi parere deroga"]:::verde
 r_assegna["RR: Assegna AR"]:::verde
 r_valuta["AR: Valuta deroga"]:::verde
 r_ctr_valuta["CTR: Valuta deroga"]:::verde
-r_esprimi_fav_deroga["OR: Parere fav. deroga ≤60gg\nDR70_PFAV"]:::verde
+r_esprimi_fav_deroga["OR: Parere fav. deroga ≤60gg\nDR70_FAV"]:::verde
 r_chiedi_integrazioni["OR: [1] Chiedi integrazioni ≤30gg\nDR30_INT"]:::giallo
 r_preavvisa["OR: Invia preavviso\nDR80_PRE"]:::giallo
 r_valuta_contro["AR/CTR: Valuta controdeduzioni"]:::giallo
