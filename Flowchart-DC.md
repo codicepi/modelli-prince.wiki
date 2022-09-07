@@ -4,41 +4,45 @@
 flowchart TD
 
 %% colors
-classDef verde fill:#ccffcc
-classDef giallo fill:#ffffcc
-classDef rosso fill:#ffcccc
-classDef viola fill:#e6e6ff
+classDef verde fill:#ccffcc   %% positivo
+classDef giallo fill:#ffffcc  %% dubbio
+classDef rosso fill:#ffcccc   %% negativo
+classDef bianco fill:#ffffff  %% neutro
+classDef viola fill:#e6e6ff   %% altra organizzazione
+classDef grigio fill:#e6e6e6  %% neutro
 
-%% boxes Comando (pre valutazione deroga)
+%% boxes Comando (valutaz formale)
 ricevi["OC: Ricevi instanza"]:::verde
 verifica["OC: Verifica formale"]:::verde 
 assegna["RC: Assegna AC"]:::verde
 avvia["AC/OC: Avvia procedimento\nDC20_AVV"]:::verde
-chiedi_regolariz["OC: [1] Chiedi regolariz.\nDC10_REG"]:::rosso
+chiedi_regolariz["OC: Chiedi regolariz.\nDC10_REG"]:::giallo
 annulla["OC: Annulla istanza"]:::rosso
-
-valuta_deroga["AC: Valuta deroga"]:::verde
-esprimi_fav_deroga["OC: Parere fav. deroga ≤30gg\nDC40_PFAV"]:::verde
-chiedi_integrazioni["OC: [1] Chiedi integrazioni ≤30gg\nDC30_INT"]:::giallo
-esprimi_contr_deroga["OC: Parere contr. deroga ≤30gg\n(anche non dovuta)\nDC50_PCON"]:::rosso
 
 %% links
 subgraph formale[ ]
 ricevi --> verifica
-verifica -- "Regolare" ---> assegna
+verifica -- "Ok" ---> assegna
 assegna --> avvia
 verifica -- "Irregolare" --> chiedi_regolariz
-chiedi_regolariz -- "Regolariz. ≤10gg" --> verifica
-chiedi_regolariz -- "Non regolarizzata" --> annulla
+chiedi_regolariz -- "Regolariz. ≤10gg" --> assegna
+chiedi_regolariz -- "No" --> annulla
 end
 
+%%boxes Comando (pre valutazione deroga)
+valuta_deroga["AC: Valuta deroga"]:::verde
+esprimi_fav_deroga["OC: Parere fav. deroga ≤30gg\nDC40_PFAV"]:::verde
+chiedi_integrazioni["OC: [1] Chiedi integrazioni ≤30gg\nDC30_INT"]:::giallo
+esprimi_contr_deroga["OC: Parere contr. deroga ≤30gg\n(anche se non dovuta)\nDC50_PCON"]:::rosso
+
+%%links
 subgraph valutazione_deroga_comando[ ]
 avvia --> valuta_deroga
 valuta_deroga -- "Ok" ---> esprimi_fav_deroga
 valuta_deroga -- "Incompleta" --> chiedi_integrazioni
 valuta_deroga -- "No" --> esprimi_contr_deroga
 chiedi_integrazioni -- "Integrata ≤30gg" --> valuta_deroga
-chiedi_integrazioni -- "Non integrata" --> esprimi_contr_deroga
+chiedi_integrazioni -- "No" --> esprimi_contr_deroga
 end
 
 %% boxes direzione regionale
@@ -60,13 +64,13 @@ r_assegna --> r_valuta
 r_valuta -- "Ok" ---> r_ctr_valuta
 r_valuta -- "Incompleta" --> r_chiedi_integrazioni
 r_chiedi_integrazioni -- "Integrata ≤30gg" --> r_valuta
-r_chiedi_integrazioni -- "Non integrata" --> r_ctr_valuta
+r_chiedi_integrazioni -- "No" --> r_ctr_valuta
 r_ctr_valuta -- "Ok" --> r_esprimi_fav_deroga
-r_ctr_valuta -- "Da approfondire" ---> r_valuta
+r_ctr_valuta -- "Approfondire" ---> r_valuta
 r_ctr_valuta -- "No" --> r_preavvisa
 r_preavvisa -- "Controdeduzioni ≤10gg" --> r_valuta_contro
 r_valuta_contro -- "No" --> r_esprimi_contr_deroga
-r_preavvisa -- "No controdeduzioni" --> r_esprimi_contr_deroga
+r_preavvisa -- "No" --> r_esprimi_contr_deroga
 r_valuta_contro -- "Ok" --> r_esprimi_fav_deroga
 end
 
@@ -90,7 +94,7 @@ valuta -- "Ok" --> esprimi_favorevole
 valuta -- "No" --> preavvisa
 preavvisa -- "Controdeduzioni ≤10gg" --> valuta_contro
 valuta_contro -- "No" --> esprimi_contrario
-preavvisa -- "No controdeduzioni" --> esprimi_contrario
+preavvisa -- "No" --> esprimi_contrario
 valuta_contro -- "Ok" --> esprimi_favorevole
 end
 
