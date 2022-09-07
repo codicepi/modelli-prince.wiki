@@ -7,8 +7,9 @@ flowchart TD
 classDef verde fill:#ccffcc
 classDef giallo fill:#ffffcc
 classDef rosso fill:#ffcccc
+classDef viola fill:#e6e6ff
 
-%% boxes Comando
+%% boxes Comando (pre valutazione deroga)
 ricevi["OC: Ricevi instanza"]:::verde
 verifica["OC: Verifica formale"]:::verde 
 assegna["RC: Assegna AC"]:::verde
@@ -68,6 +69,8 @@ r_valuta_contro -- "No" --> r_esprimi_contr_deroga
 r_preavvisa -- "No controdeduzioni" --> r_esprimi_contr_deroga
 r_valuta_contro -- "Ok" --> r_esprimi_fav_deroga
 end
+
+class valutazione_deroga_dr viola
 
 %% boxes Comando
 c_ricevi["OC: Ricevi parere deroga"]:::verde
