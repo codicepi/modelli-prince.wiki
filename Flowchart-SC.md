@@ -20,7 +20,7 @@ annulla["OC: Annulla istanza"]:::rosso
 %% links
 subgraph formale[ ]
 ricevi --> verifica
-verifica -- "Regolare" --> assegna
+verifica -- "Ok" --> assegna
 verifica -- "Irregolare" --> chiedi_regolariz
 chiedi_regolariz -- "Regolariz. ≤10gg" --> assegna
 chiedi_regolariz -- "No" --> annulla
