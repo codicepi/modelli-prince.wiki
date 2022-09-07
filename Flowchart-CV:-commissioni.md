@@ -1,6 +1,4 @@
-> Vale per: tutte le commissioni, compresa CPV e CCV
-
-Manca modello CV30_INT
+> Vale per: tutte le commissioni, comprese commissioni provinciali e comunali di vigilanza
 
 ```mermaid
 flowchart TD
@@ -31,7 +29,6 @@ end
 
 %%boxes
 valuta["AC: Valuta e partecipa"]:::verde
-chiedi_integrazioni["AC: [1] Chiedi integrazioni\nCV30_INT"]:::giallo
 esprimi_ndo["AC: Esprimi parere non dovuto\n(in commissione)"]:::bianco
 esprimi_favorevole["AC: Esprimi parere fav.\n(in commissione)"]:::verde
 esprimi_contrario["AC: Esprimi parere contr.\n(in commissione)"]:::rosso
@@ -44,9 +41,6 @@ valuta -- "Non competenti" ---> esprimi_ndo
 valuta -- "Rinvio" ---> rinvio
 valuta -- "Ok" ---> esprimi_favorevole
 valuta -- "No" ---> esprimi_contrario
-valuta -- "Incompleto" --> chiedi_integrazioni
-chiedi_integrazioni -- "Integraz. ≤30gg" --> valuta
-chiedi_integrazioni -- "No" --> esprimi_contrario
 end
 ```
 
