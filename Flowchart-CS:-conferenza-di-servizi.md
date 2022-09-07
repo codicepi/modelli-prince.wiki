@@ -29,7 +29,7 @@ end
 
 %%boxes
 valuta["AC: Valuta"]:::verde
-chiedi_integrazioni["OC: [1] Chiedi integrazioni ≤30gg\nCS30_INT"]:::giallo
+chiedi_integrazioni["OC: [1] Chiedi integrazioni\nCS30_INT"]:::giallo
 esprimi_ndo["OC: Esprimi parere non dovuto\nCS60_NDO"]:::bianco
 esprimi_favorevole["OC: Esprimi parere fav.\nCS70_FAV"]:::verde
 esprimi_contrario["OC: Esprimi parere contr.\nCS90_CON"]:::rosso
