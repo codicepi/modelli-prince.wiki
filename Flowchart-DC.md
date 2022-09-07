@@ -49,7 +49,7 @@ r_esprimi_fav_deroga["OR: Parere fav. deroga ≤60gg\nDR70_FAV"]:::verde
 r_chiedi_integrazioni["OR: [1] Chiedi integrazioni ≤30gg\nDR30_INT"]:::giallo
 r_preavvisa["OR: Invia preavviso\nDR80_PRE"]:::giallo
 r_valuta_contro["AR/CTR: Valuta controdeduzioni"]:::giallo
-r_esprimi_contr_deroga["OR: Parere contr. deroga ≤30gg\nDR90_CON"]:::rosso
+r_esprimi_contr_deroga["OR: Parere contr. deroga ≤60gg\nDR90_CON"]:::rosso
 
 subgraph valutazione_deroga_dr[ ]
 esprimi_fav_deroga --> r_ricevi
@@ -82,7 +82,7 @@ subgraph valutazione[ ]
 r_esprimi_fav_deroga --> c_ricevi
 r_esprimi_contr_deroga --> c_ricevi
 c_ricevi --> valuta
-valuta -- "Non dovuto" ----> esprimi_ndo
+valuta -- "Non dovuto\n(cat. A o non soggetta)" ----> esprimi_ndo
 valuta -- "Ok" --> esprimi_favorevole
 valuta -- "No" --> preavvisa
 preavvisa -- "Controdeduzioni ≤10gg" --> valuta_contro
