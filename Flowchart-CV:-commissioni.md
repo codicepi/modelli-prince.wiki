@@ -1,5 +1,7 @@
 > Vale per: tutte le commissioni, compresa CPV e CCV
 
+Manca modello CV30_INT
+
 ```mermaid
 flowchart TD
 
