@@ -1,0 +1,62 @@
+> Vale per: nuova SCIA, rinnovo SCIA
+```mermaid
+flowchart TD
+
+%% colors
+classDef verde fill:#ccffcc
+classDef giallo fill:#ffffcc
+classDef rosso fill:#ffcccc
+classDef viola fill:#e6e6ff
+classDef grigio fill:#e6e6e6
+classDef bianco fill:#ffffff
+
+%% boxes
+ricevi["OC: Ricevi SCIA"]:::verde
+verifica["OC: Verifica formale"]:::verde 
+assegna["RC: Assegna AC/OC"]:::verde
+chiedi_regolariz["OC: [1] Chiedi regolariz.\nSC10_REG"]:::rosso
+annulla["OC: Annulla istanza"]:::rosso
+
+%% links
+subgraph formale[ ]
+ricevi --> verifica
+verifica -- "Regolare" ---> assegna
+verifica -- "Irregolare" --> chiedi_regolariz
+chiedi_regolariz -- "Regolariz. ≤10gg" --> verifica
+chiedi_regolariz -- "No" --> annulla
+end
+
+%%boxes
+sop["AC: Sopralluogo ≤60gg\nVerbale SOP"]:::verde
+esprimi_vff["OC: Esprimi verifica formale ≤15gg\nSC20_VFF"]:::bianco
+esprimi_vvt["OC: Esprimi VVT/CPI ≤15gg\nSC70_FAV"]:::verde
+chiedi_adeguamento["OC: Richiedi adeguamento\nSC80_ADE"]:::giallo
+valuta_adeguamento["AC: Valuta adeguamento"]:::giallo
+esprimi_mu["OC: Esprimi misure urgenti\nSC90_CON"]:::rosso
+p758[["Procedura 758"]]:::rosso
+
+%% links
+subgraph valutazione[ ]
+assegna -- "Senza sopralluogo" -----> esprimi_vff
+assegna --> sop
+sop -- "Ok" ----> esprimi_vvt
+sop -- "Adeguabile" --> chiedi_adeguamento
+chiedi_adeguamento -- "Adeguamento ≤45gg" --> valuta_adeguamento
+chiedi_adeguamento -- "No" --> esprimi_mu
+valuta_adeguamento -- "Ok" --> esprimi_vvt
+valuta_adeguamento -- "No" --> esprimi_mu
+sop -- "Non adeguabile" ----> esprimi_mu
+sop -- "Reato" --> p758
+p758 --> esprimi_mu
+end
+```
+
+| Sigla | Nome |
+| :--- | :--- |
+| OC | Operatore Comando |
+| RC | Responsabile ufficio Comando |
+| AC | Addetto Comando |
+| OR | Operatore Direzione regionale |
+| RR | Responsabile ufficio Direzione regionale |
+| AR | Addetto Direzione regionale |
+| [1] | Ammesso una sola volta |
