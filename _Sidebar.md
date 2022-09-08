@@ -23,7 +23,7 @@
 #### Collegiali
 
 * [Conferenza di servizi](flowchart-CS)
-* [Commissione](flowchart-CV)
+* [Commissione, CPV, CCV](flowchart-CV)
 * [Parere radiogene](flowchart-NR) :wrench:
 * [Parere fiamma in porto](flowchart-FI) :wrench:
 
