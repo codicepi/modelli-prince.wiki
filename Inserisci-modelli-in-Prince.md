@@ -49,12 +49,16 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | VP80_PRE | VP80 Preavviso parere contrario | Prevenzione | Valutazione progetto, verifica in corso d’opera, nulla osta fattibilità |
 | VP90_CON | VP90 Parere contrario | Prevenzione | Valutazione progetto, verifica in corso d’opera, nulla osta fattibilità |
 
+Ad esempio, per il modello VP10_REG:
+
+![](p/prince-maschera-inserimento-VP.png)
+
 Questi modelli sono dotati anche della variante SUAP, che deve essere inserita allo stesso modo.
 Per ciascun file alla `sigla` ed alla `descrizione` va aggiunto il prefisso `SUAP`, ad esempio:
 * `VP10_REG` diventa `VP10_REG_SUAP`,
 * `VP10 Regolarizzazione` diventa `VP10 SUAP Regolarizzazione`.
 
-Alla fine dell'inserimento, questa è la lista dei modelli lettera Vp nell'applicativo Prince:
+Alla fine dell'inserimento, questa è la lista dei modelli lettera di tipo VP nell'applicativo Prince:
 
 ![](p/prince-lista.png)
 
