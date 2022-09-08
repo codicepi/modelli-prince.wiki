@@ -12,24 +12,27 @@ e collegarli alle singole procedure di Prince.
 
 ## Configura i modelli
 
-I modelli di lettera sono configurati nel menu `Amministrazione > Modelli lettere`.
+I modelli di lettera sono inseriti e configurati nel menu `Amministrazione > Modelli lettere`.
 
-Per aggiungere un nuovo modello di lettera si seleziona il bottone `+ Aggiungi` e compare una maschera da compilare.
-In questa maschera:
-* i campi `Sigla` e `Descrizione` identificano il modello e consentono di ordinarlo correttamente nei menu di PRINCE;
-* la selezione di `Modulo` e `Tipo di richiesta` associa il modello di lettera alla relativa procedura
-(es. valutazione progetto, deroga, SCIA, ...);
-* il campo `Documento` serve per caricare nell’applicativo il file della lettera in formato `docx`.
+![](p/prince-aggiungi.png)
 
-Per funzionare correttamente secondo i flowchart sopra descritti,
-i modelli di lettera [qui proposti](https://github.com/codicepi/modelli-prince/tree/main/modelli)
-devono essere inseriti uno alla volta nella maschera secondo le seguenti indicazioni:
+Per aggiungere un nuovo modello di lettera si seleziona il bottone `+ Aggiungi` e compare una maschera di inserimento.
+In questa maschera devono essere compilati i seguenti campi:
 
-* `Sigla`: in questo campo si inserisce il nome del file del modello senza l'estensione `.docx`. Ad esempio, se il file si chiama `VP10_REG.docx` il relativo campo `Sigla` è inserito come `VP10_REG`;
-* `Descrizione`: si inserisce la descrizione riportata nelle seguenti tabelle per ciascun modello; 
-* `Modulo` e `Tipo di richiesta`: si inserisce quanto indicato nei seguenti paragrafi per ciascun gruppo di modelli.
+| Campo | | Esempio
+| :---: | :--- | :--- |
+| `Sigla` | Identifica univocamente il modello. Deve corrispondere al nome del file del modello lettera senza l'estensione _.docx_ | VP10_REG |
+| `Descrizione` | Descrive sinteticamente il modello, compare nei menu di PRINCE, consente di ordinare i modelli in ordine alfabetico. Il testo da inserire è riportato nelle tabelle seguenti. | VP10 Regolarizzazione |
+| `Modulo` | Specifica il modulo dell'applicativo Prince cui è collegato il modello. Il valore da inserire è riportato nelle tabelle seguenti. | Prevenzione |
+| `Tipo di richiesta` | Associa il modello di lettera alle relative procedure dell'applicativo Prince. Il valore da inserire è riportato nelle tabelle seguenti. | Valutazione progetto |
+| `Documento` | Serve per caricare il file del modello lettera in formato `docx` o `rtf` | VP10_REG.docx |
 
 > :warning: Se si sbaglia ad inserire la `sigla`, non è possibile modificarla!
+
+![](p/prince-scegli.png)
+
+Nei seguenti paragrafi si riporta la descrizione di dettaglio di tutti i modelli
+ed i valori da inserire nei campi della maschera di inserimento.
 
 ### Modelli VP
 
@@ -46,8 +49,8 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | VP80_PRE | VP80 Preavviso parere contrario | Prevenzione | Valutazione progetto, verifica in corso d’opera, nulla osta fattibilità |
 | VP90_CON | VP90 Parere contrario | Prevenzione | Valutazione progetto, verifica in corso d’opera, nulla osta fattibilità |
 
-Questi modelli sono dotati anche della variante SUAP, che deve essere inserita allo stesso modo,
-ma alla `sigla` ed alla `descrizione` va aggiunto il prefisso `SUAP`, ad esempio:
+Questi modelli sono dotati anche della variante SUAP, che deve essere inserita allo stesso modo.
+Per ciascun file alla `sigla` ed alla `descrizione` va aggiunto il prefisso `SUAP`, ad esempio:
 * `VP10_REG` diventa `VP10_REG_SUAP`,
 * `VP10 Regolarizzazione` diventa `VP10 SUAP Regolarizzazione`.
 
