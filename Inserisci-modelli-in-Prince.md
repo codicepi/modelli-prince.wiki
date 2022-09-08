@@ -54,6 +54,10 @@ Per ciascun file alla `sigla` ed alla `descrizione` va aggiunto il prefisso `SUA
 * `VP10_REG` diventa `VP10_REG_SUAP`,
 * `VP10 Regolarizzazione` diventa `VP10 SUAP Regolarizzazione`.
 
+Alla fine dell'inserimento, questa è la lista dei modelli lettera Vp nell'applicativo Prince:
+
+![](p/prince-lista.png)
+
 ### Modelli DC
 
 * [DC: Valutazione progetto in deroga](flowchart-DC)
