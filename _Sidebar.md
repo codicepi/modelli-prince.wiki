@@ -9,25 +9,25 @@
 
 #### Base
 
-* [Valutazione progetto, NOF, verifica in corso d'opera](flowchart-VP)
-* [Valutazione progetto in deroga](flowchart-DC)
-* [SCIA, rinnovo SCIA](flowchart-SC)
+* [VP: Valutazione progetto, NOF, verifica in corso d'opera](flowchart-VP)
+* [DC: Valutazione progetto in deroga](flowchart-DC)
+* [SC: SCIA, rinnovo SCIA](flowchart-SC)
 
 #### Accessorie
 
-* [Accesso agli atti](flowchart-AA)
-* [Voltura pratica](flowchart-VO)
-* [Archiviazione pratica](flowchart-AR)
-* [Valutazione atti](flowchart-VA)
+* [AA: Accesso agli atti](flowchart-AA)
+* [VO: Voltura pratica](flowchart-VO)
+* [AR: Archiviazione pratica](flowchart-AR)
+* [VA: Valutazione atti](flowchart-VA)
 
 #### Collegiali
 
-* [Conferenza di servizi](flowchart-CS)
-* [Commissione, CPV, CCV](flowchart-CV)
-* [Parere radiogene](flowchart-NR) :wrench:
-* [Parere fiamma in porto](flowchart-FI) :wrench:
+* [CS: Conferenza di servizi](flowchart-CS)
+* [CV: Commissione, CPV, CCV](flowchart-CV)
+* [NR: Parere radiogene](flowchart-NR) :wrench:
+* [FI: Parere fiamma in porto](flowchart-FI) :wrench:
 
 #### Polizia giudiziaria
 
-* [Esposto, controllo art. 19](flowchart-ES)
-* [758 e CNR](flowchart-PG)
+* [ES: Esposto, controllo art. 19](flowchart-ES)
+* [PG: 758 e CNR](flowchart-PG)
