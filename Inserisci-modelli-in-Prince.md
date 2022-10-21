@@ -63,9 +63,16 @@ Alla fine dell'inserimento, questa è la lista dei modelli lettera di tipo VP ne
 
 ![](p/prince-lista.png)
 
-### Modelli DC
+### Modelli DC **FIXME**
 
-[DC: Valutazione progetto in deroga](flowchart-DC)
+La procedura prevista per la **deroga** è la seguente: [procedura deroga](flowchart-DC).
+
+Per questi modelli devono essere inserite le seguenti informazioni:
+
+| Sigla | Descrizione | Modulo | Associa tipi di richiesta |
+| :---  | :--- | :--- | :--- |
+
+Per questi modelli esiste anche la variante SUAP, che deve essere inserita come specificato [sopra](#Modelli-VP).
 
 ### Modelli SC
 
@@ -128,77 +135,106 @@ Questi modelli sono dotati anche della variante SUAP, che deve essere inserita c
 
 ### Modelli VA
 
-[VA: Valutazione atti](flowchart-VA)
+La procedura prevista è per la **valutazione atti** è la seguente: [procedura VA](flowchart-VA).
 
-VA60_NDO | VA60 Non dovuto | PREVENZIONE | Valutazione atti
+Per questi modelli devono essere inserite le seguenti informazioni:
+
+| Sigla | Descrizione | Modulo | Associa tipi di richiesta |
+| :---  | :--- | :--- | :--- |
+| VA60_NDO | VA60 Non dovuto | Prevenzione | Valutazione atti |
+
+Questi modelli non hanno la variante SUAP.
 
 ### Modelli CS
 
-[CS: Conferenza di servizi](flowchart-CS)
+La procedura prevista è per la **conferenza dei servizi** è la seguente: [procedura CS](flowchart-CS).
 
-CS10_REG	CS10 Regolarizzazione	PREVENZIONE	SAVONA	S	
-CS15_RIN	CS15 Rinvio	PREVENZIONE	SAVONA	S	
-CS30_INT	CS30 Integrazione	PREVENZIONE	SAVONA	S	
-CS60_NDO	CS60 Parere non dovuto	PREVENZIONE	SAVONA	S	
-CS70_FAV	CS70 Parere favorevole già espresso	PREVENZIONE	SAVONA	S	
-CS90_CON	CS90 Parere contrario già espresso	PREVENZIONE	SAVONA	S	
+Per questi modelli devono essere inserite le seguenti informazioni:
+
+| Sigla | Descrizione | Modulo | Associa tipi di richiesta |
+| :---  | :--- | :--- | :--- |
+| CS10_REG | CS10 Regolarizzazione | Prevenzione | Conferenze dei servizi |	
+| CS15_RIN | CS15 Rinvio | Prevenzione | Conferenze dei servizi |
+| CS30_INT | CS30 Integrazione | Prevenzione | Conferenze dei servizi |
+| CS60_NDO | CS60 Parere non dovuto | Prevenzione | Conferenze dei servizi |
+| CS70_FAV | CS70 Parere favorevole già espresso | Prevenzione | Conferenze dei servizi |
+| CS90_CON | CS90 Parere contrario già espresso | Prevenzione | Conferenze dei servizi |
+
+Questi modelli non hanno la variante SUAP.
 
 ### Modelli CV
 
-[CV: Commissione, CPV, CCV](flowchart-CV)
+La procedura prevista è per le **commissioni** di qualsiasi tipo è la seguente: [procedura CV](flowchart-CV).
 
-CV10_REG | CV10 Regolarizzazione | PREVENZIONE | SAVONA | S |  
-CV11_REG | CV11 Regolarizzazione pubblico spettacolo | PREVENZIONE | SAVONA | S |  
+Per questi modelli devono essere inserite le seguenti informazioni:
 
-Commissione carburanti, commissione esplosivi, commissione ...
-Commissione pubblico spettacolo
+| Sigla | Descrizione | Modulo | Associa tipi di richiesta |
+| :---  | :--- | :--- | :--- |
+| CV10_REG | CV10 Regolarizzazione | Prevenzione | Commissione carburanti, commissione esplosivi, commissione ... |
+| CV11_REG | CV11 Regolarizzazione pubblico spettacolo | Prevenzione | Commissione pubblico spettacolo |
 
-### Modelli NR
+Questi modelli non hanno la variante SUAP.
 
-[NR: Parere radiogene](flowchart-NR) :wrench:
+### Modelli NR  **FIXME**
 
-NR70_FAV | NR70 Parere favorevole nulla osta radiogene | PREVENZIONE | SAVONA | S |  
--- | -- | -- | -- | -- | --
-NR90_CON | NR90 Parere contrario nulla osta radiogene | PREVENZIONE | SAVONA | S
+La procedura prevista è per le attività con **sorgenti radiogene** è la seguente: [procedura NR](flowchart-NR).
 
-Comunicaz detenzione materiale radiogeno FIXME
+Per questi modelli devono essere inserite le seguenti informazioni:
 
-### Modelli FI
+| Sigla | Descrizione | Modulo | Associa tipi di richiesta |
+| :---  | :--- | :--- | :--- |
+| NR70_FAV | NR70 Parere favorevole nulla osta radiogene | PREVENZIONE | Comunicaz detenzione materiale radiogeno |
+| NR90_CON | NR90 Parere contrario nulla osta radiogene | PREVENZIONE | Comunicaz detenzione materiale radiogeno |
 
-[FI: Parere fiamma in porto](flowchart-FI) :wrench:
+Questi modelli non hanno la variante SUAP.
 
-FI10_REG | FI10 Regolarizzazione fiamma a bordo | PREVENZIONE | SAVONA | S |  
-FI30_INT | FI30 Integrazione fiamma a bordo | PREVENZIONE | SAVONA | S |  
-FI70_FAV | FI70 Parere favorevole fiamma a bordo | PREVENZIONE | SAVONA | S |  
-FI90_CON | FI90 Parere contrario fiamma a bordo | PREVENZIONE | SAVONA | S
+### Modelli FI  **FIXME**
 
-Nessuno
+**Non esiste in PRINCE.** :wrench:
+
+La procedura prevista per i **pareri uso di fiamma in porto** è la seguente: [procedura FI](flowchart-FI).
+
+Per questi modelli devono essere inserite le seguenti informazioni:
+
+| Sigla | Descrizione | Modulo | Associa tipi di richiesta |
+| :---  | :--- | :--- | :--- |
+| FI10_REG | FI10 Regolarizzazione fiamma a bordo | | |
+| FI30_INT | FI30 Integrazione fiamma a bordo | | |  
+| FI70_FAV | FI70 Parere favorevole fiamma a bordo | | |  
+| FI90_CON | FI90 Parere contrario fiamma a bordo | | |
+
 
 ### Modelli ES
 
-[ES: Esposto, controllo art. 19](flowchart-ES)
+La procedura prevista per gli **esposti** e i **controlli art. 19** è la seguente: [procedura ES](flowchart-ES).
 
-ES60_NDO | ES60 Sopralluogo non dovuto | PREVENZIONE | SAVONA | S |  
-ES70_NDS | ES70 Nulla da segnalare | PREVENZIONE | SAVONA | S |  
-ES90_INE | ES90 Misure urgenti | PREVENZIONE | SAVONA | S
+Per questi modelli devono essere inserite le seguenti informazioni:
 
-controllo a campione, controllo a seguito di intervento, esposto
+| Sigla | Descrizione | Modulo | Associa tipi di richiesta |
+| :---  | :--- | :--- | :--- |
+| ES60_NDO | ES60 Sopralluogo non dovuto | Prevenzione | Controllo a campione, controllo a seguito di intervento, esposto |
+| ES70_NDS | ES70 Nulla da segnalare | Prevenzione | Controllo a campione, controllo a seguito di intervento, esposto |
+| ES90_INE | ES90 Misure urgenti | Prevenzione | Controllo a campione, controllo a seguito di intervento, esposto |
 
 ### Modelli 758
 
-[PG: 758 e CNR](flowchart-PG)
+La procedura prevista per i **758** è la seguente: [procedura PG](flowchart-PG).
 
-758_1PG | 1PG Verbale di sopralluogo | PROCEDIMENTI GIUDIZIARI | SAVONA | S |
-758_2PG | 2PG Comunicazione notizia di reato | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
-758_3PG | 3PG Verbale di prescrizione | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
-758_4PG | 4PG Proroga termine di adempimento prescrizioni | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
-758_5PG | 5PG Verbale di sopralluogo per verifica | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
-758_6aPG | 6aPG Ammissione al pagamento dell'ammenda | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
-758_6bPG | 6bPG Ammissione diretta al pagamento dell'ammenda | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
-758_7aPG | 7aPG Adempimento prescrizioni e pagamento dell’ammenda | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
-758_7bPG | 7bPG Pagamento dell’ammenda in ammissione diretta | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
-758_8PG | 8PG Comunicazione mancato adempimento prescrizioni | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
-758_IDE | Verbale identificazione indagato | PROCEDIMENTI GIUDIZIARI | SAVONA | S
+Per questi modelli devono essere inserite le seguenti informazioni:
+
+| Sigla | Descrizione | Modulo | Associa tipi di richiesta |
+| :---  | :--- | :--- | :--- |
+| 758_1PG | 1PG Verbale di sopralluogo | PROCEDIMENTI GIUDIZIARI | |
+| 758_2PG | 2PG Comunicazione notizia di reato | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
+| 758_3PG | 3PG Verbale di prescrizione | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
+| 758_4PG | 4PG Proroga termine di adempimento prescrizioni | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
+| 758_5PG | 5PG Verbale di sopralluogo per verifica | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
+| 758_6aPG | 6aPG Ammissione al pagamento dell'ammenda | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
+| 758_6bPG | 6bPG Ammissione diretta al pagamento dell'ammenda | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
+| 758_7aPG | 7aPG Adempimento prescrizioni e pagamento dell’ammenda | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
+| 758_7bPG | 7bPG Pagamento dell’ammenda in ammissione diretta | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
+| 758_8PG | 8PG Comunicazione mancato adempimento prescrizioni | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
+| 758_IDE | Verbale identificazione indagato | PROCEDIMENTI GIUDIZIARI | SAVONA | S
 
 ### Modelli test campi
 
