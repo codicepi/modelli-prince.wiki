@@ -114,7 +114,7 @@ Questi modelli sono dotati anche della variante SUAP, che deve essere inserita c
 
 ### Modelli AR
 
-FIXME archiviazione pratica
+**FIXME archiviazione pratica**
 
 La procedura prevista è per l'**archiviazione** delle pratiche è la seguente: [procedura AR](flowchart-AR).
 
@@ -122,26 +122,36 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 
 | Sigla | Descrizione | Modulo | Associa tipi di richiesta |
 | :---  | :--- | :--- | :--- |
-| AR10_REG | AR10 Regolarizzazione | Prevenzione | Voltura |
-| AR70_FAV | AR70 Archiviazione effettuata | Prevenzione | Archiviazione attività pratica |
-| AR90_CON | AR90 Archiviazione non effettuata | Prevenzione | Archiviazione attività pratica |
+| AR10_REG | AR10 Regolarizzazione | Prevenzione | Archiviazione attività pratica, archiviazione pratica |
+| AR70_FAV | AR70 Archiviazione effettuata | Prevenzione | Archiviazione attività pratica, archiviazione pratica |
+| AR90_CON | AR90 Archiviazione non effettuata | Prevenzione | Archiviazione attività pratica, archiviazione pratica |
 
 Questi modelli sono dotati anche della variante SUAP, che deve essere inserita come specificato [sopra](#Modelli-VP).
 
+### Modelli VA
 
+[VA: Valutazione atti](flowchart-VA)
 
+### Modelli CS
 
-* [VA: Valutazione atti](flowchart-VA)
+[CS: Conferenza di servizi](flowchart-CS)
 
-* [CS: Conferenza di servizi](flowchart-CS)
+### Modelli CV
 
-* [CV: Commissione, CPV, CCV](flowchart-CV)
+[CV: Commissione, CPV, CCV](flowchart-CV)
 
-* [NR: Parere radiogene](flowchart-NR) :wrench:
+### Modelli NR
 
-* [FI: Parere fiamma in porto](flowchart-FI) :wrench:
+[NR: Parere radiogene](flowchart-NR) :wrench:
 
-#### Polizia giudiziaria
+### Modelli FI
 
-* [ES: Esposto, controllo art. 19](flowchart-ES)
-* [PG: 758 e CNR](flowchart-PG)
+[FI: Parere fiamma in porto](flowchart-FI) :wrench:
+
+### Modelli ES
+
+[ES: Esposto, controllo art. 19](flowchart-ES)
+
+### Modelli 758
+
+[PG: 758 e CNR](flowchart-PG)
