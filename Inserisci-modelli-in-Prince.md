@@ -114,8 +114,6 @@ Questi modelli sono dotati anche della variante SUAP, che deve essere inserita c
 
 ### Modelli AR
 
-**FIXME archiviazione pratica**
-
 La procedura prevista è per l'**archiviazione** delle pratiche è la seguente: [procedura AR](flowchart-AR).
 
 Per questi modelli devono essere inserite le seguenti informazioni:
