@@ -36,7 +36,7 @@ ed i valori da inserire nei campi della maschera di inserimento.
 
 ### Modelli VP
 
-La procedura prevista per l'impiego di questi modelli di lettera è la seguente: [procedura VP](flowchart-VP).
+La procedura prevista per la **valutazione progetto** è la seguente: [procedura VP](flowchart-VP).
 
 Per questi modelli devono essere inserite le seguenti informazioni:
 
@@ -51,9 +51,10 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 
 Ad esempio, per il modello VP10_REG:
 
-![](p/prince-maschera-inserimento-VP.png)
+![maschera-inserimento-VP](p/prince-maschera-inserimento-VP.png)
 
-Questi modelli sono dotati anche della variante SUAP, che deve essere inserita allo stesso modo.
+Per questi modelli esiste anche la variante SUAP, che deve essere inserita allo stesso modo, con i seguenti dati.
+
 Per ciascun file alla `sigla` ed alla `descrizione` va aggiunto il prefisso `SUAP`, ad esempio:
 * `VP10_REG` diventa `VP10_REG_SUAP`,
 * `VP10 Regolarizzazione` diventa `VP10 SUAP Regolarizzazione`.
@@ -64,32 +65,63 @@ Alla fine dell'inserimento, questa è la lista dei modelli lettera di tipo VP ne
 
 ### Modelli DC
 
-* [DC: Valutazione progetto in deroga](flowchart-DC)
+[DC: Valutazione progetto in deroga](flowchart-DC)
 
 ### Modelli SC
 
-* [SC: SCIA, rinnovo SCIA](flowchart-SC)
+La procedura prevista per la **SCIA** è la seguente: [procedura SCIA](flowchart-SC).
 
-### Modelli AA: accesso agli atti
+Per questi modelli devono essere inserite le seguenti informazioni:
 
-La procedura prevista è: [procedura AA](flowchart-AA).
+| Sigla | Descrizione | Modulo | Associa tipi di richiesta |
+| :---  | :--- | :--- | :--- |
+| SC10_REG | SC10 Regolarizzazione | Prevenzione | SCIA, SCIA GPL, controllo a campione a seguito di rinnovo, rinnovo GPL, rinnovo periodico |
+| SC20_VVF | SC20 Verifica formale favorevole | Prevenzione | SCIA, SCIA GPL, controllo a campione a seguito di rinnovo, rinnovo GPL, rinnovo periodico |
+| SC70_VVT | SC70 VVT/CPI | Prevenzione | SCIA, SCIA GPL, controllo a campione a seguito di rinnovo, rinnovo GPL, rinnovo periodico |
+| SC80_ADE | SC80 Adeguamento | Prevenzione | SCIA, SCIA GPL, controllo a campione a seguito di rinnovo, rinnovo GPL, rinnovo periodico |
+| SC90_INE | SC90 Inefficace | Prevenzione | SCIA, SCIA GPL, controllo a campione a seguito di rinnovo, rinnovo GPL, rinnovo periodico |
 
-| Sigla | Descrizione | Modulo | Documento | Associa tipi di richiesta |
-| :---  | :--- | :--- | :--- | :--- |
-| AA10_REG | AA10 Regolarizzazione | Prevenzione | AA10_REG.docx | Accesso agli atti, accesso alla pratica |
-| AA70_FAV | AA70 Accesso consentito | Prevenzione | AA70_FAV.docx | Accesso agli atti, accesso alla pratica |
-| AA80_PRE | AA80 Notifica controinteressati | Prevenzione | AA80_PRE.docx | Accesso agli atti, accesso alla pratica |
-| AA90_CON | AA90 Accesso negato | Prevenzione | AA90_CON.docx | Accesso agli atti, accesso alla pratica |
+Per questi modelli esiste anche la variante SUAP, che deve essere inserita come specificato [sopra](#Modelli-VP).
 
+### Modelli AA
 
+La procedura prevista per l'**accesso agli atti** è la seguente: [procedura AA](flowchart-AA).
 
-* [VO: Voltura pratica](flowchart-VO)
+Per questi modelli devono essere inserite le seguenti informazioni:
+
+| Sigla | Descrizione | Modulo | Associa tipi di richiesta |
+| :---  | :--- | :--- | :--- |
+| AA10_REG | AA10 Regolarizzazione | Prevenzione | Accesso agli atti, accesso alla pratica |
+| AA70_FAV | AA70 Accesso consentito | Prevenzione | Accesso agli atti, accesso alla pratica |
+| AA80_PRE | AA80 Notifica controinteressati | Prevenzione | Accesso agli atti, accesso alla pratica |
+| AA90_CON | AA90 Accesso non consentito | Prevenzione | Accesso agli atti, accesso alla pratica |
+
+Questi modelli non hanno la variante SUAP.
+
+### Modelli VO
+
+La procedura prevista è per la **voltura** delle pratiche è la seguente: [procedura VO](flowchart-VO).
+
+Per questi modelli devono essere inserite le seguenti informazioni:
+
+| Sigla | Descrizione | Modulo | Associa tipi di richiesta |
+| :---  | :--- | :--- | :--- |
+| VO10_REG | VO10 Regolarizzazione | Prevenzione | Voltura |
+| VO70_FAV | VO70 Voltura effettuata | Prevenzione | Accesso agli atti, accesso alla pratica |
+| VO90_CON | VO90 Voltura non effettuata | Prevenzione | Accesso agli atti, accesso alla pratica |
+
+Questi modelli sono dotati anche della variante SUAP, che deve essere inserita come specificato [sopra](#Modelli-VP).
+
 * [AR: Archiviazione pratica](flowchart-AR)
+
 * [VA: Valutazione atti](flowchart-VA)
 
 * [CS: Conferenza di servizi](flowchart-CS)
+
 * [CV: Commissione, CPV, CCV](flowchart-CV)
+
 * [NR: Parere radiogene](flowchart-NR) :wrench:
+
 * [FI: Parere fiamma in porto](flowchart-FI) :wrench:
 
 #### Polizia giudiziaria
