@@ -107,12 +107,29 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | Sigla | Descrizione | Modulo | Associa tipi di richiesta |
 | :---  | :--- | :--- | :--- |
 | VO10_REG | VO10 Regolarizzazione | Prevenzione | Voltura |
-| VO70_FAV | VO70 Voltura effettuata | Prevenzione | Accesso agli atti, accesso alla pratica |
-| VO90_CON | VO90 Voltura non effettuata | Prevenzione | Accesso agli atti, accesso alla pratica |
+| VO70_FAV | VO70 Voltura effettuata | Prevenzione | Voltura |
+| VO90_CON | VO90 Voltura non effettuata | Prevenzione | Voltura |
 
 Questi modelli sono dotati anche della variante SUAP, che deve essere inserita come specificato [sopra](#Modelli-VP).
 
-* [AR: Archiviazione pratica](flowchart-AR)
+### Modelli AR
+
+FIXME archiviazione pratica
+
+La procedura prevista è per l'**archiviazione** delle pratiche è la seguente: [procedura AR](flowchart-AR).
+
+Per questi modelli devono essere inserite le seguenti informazioni:
+
+| Sigla | Descrizione | Modulo | Associa tipi di richiesta |
+| :---  | :--- | :--- | :--- |
+| AR10_REG | AR10 Regolarizzazione | Prevenzione | Voltura |
+| AR70_FAV | AR70 Archiviazione effettuata | Prevenzione | Archiviazione attività pratica |
+| AR90_CON | AR90 Archiviazione non effettuata | Prevenzione | Archiviazione attività pratica |
+
+Questi modelli sono dotati anche della variante SUAP, che deve essere inserita come specificato [sopra](#Modelli-VP).
+
+
+
 
 * [VA: Valutazione atti](flowchart-VA)
 
