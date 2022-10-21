@@ -130,26 +130,81 @@ Questi modelli sono dotati anche della variante SUAP, che deve essere inserita c
 
 [VA: Valutazione atti](flowchart-VA)
 
+VA60_NDO | VA60 Non dovuto | PREVENZIONE | Valutazione atti
+
 ### Modelli CS
 
 [CS: Conferenza di servizi](flowchart-CS)
+
+CS10_REG	CS10 Regolarizzazione	PREVENZIONE	SAVONA	S	
+CS15_RIN	CS15 Rinvio	PREVENZIONE	SAVONA	S	
+CS30_INT	CS30 Integrazione	PREVENZIONE	SAVONA	S	
+CS60_NDO	CS60 Parere non dovuto	PREVENZIONE	SAVONA	S	
+CS70_FAV	CS70 Parere favorevole già espresso	PREVENZIONE	SAVONA	S	
+CS90_CON	CS90 Parere contrario già espresso	PREVENZIONE	SAVONA	S	
 
 ### Modelli CV
 
 [CV: Commissione, CPV, CCV](flowchart-CV)
 
+CV10_REG | CV10 Regolarizzazione | PREVENZIONE | SAVONA | S |  
+CV11_REG | CV11 Regolarizzazione pubblico spettacolo | PREVENZIONE | SAVONA | S |  
+
+Commissione carburanti, commissione esplosivi, commissione ...
+Commissione pubblico spettacolo
+
 ### Modelli NR
 
 [NR: Parere radiogene](flowchart-NR) :wrench:
+
+NR70_FAV | NR70 Parere favorevole nulla osta radiogene | PREVENZIONE | SAVONA | S |  
+-- | -- | -- | -- | -- | --
+NR90_CON | NR90 Parere contrario nulla osta radiogene | PREVENZIONE | SAVONA | S
+
+Comunicaz detenzione materiale radiogeno FIXME
 
 ### Modelli FI
 
 [FI: Parere fiamma in porto](flowchart-FI) :wrench:
 
+FI10_REG | FI10 Regolarizzazione fiamma a bordo | PREVENZIONE | SAVONA | S |  
+FI30_INT | FI30 Integrazione fiamma a bordo | PREVENZIONE | SAVONA | S |  
+FI70_FAV | FI70 Parere favorevole fiamma a bordo | PREVENZIONE | SAVONA | S |  
+FI90_CON | FI90 Parere contrario fiamma a bordo | PREVENZIONE | SAVONA | S
+
+Nessuno
+
 ### Modelli ES
 
 [ES: Esposto, controllo art. 19](flowchart-ES)
 
+ES60_NDO | ES60 Sopralluogo non dovuto | PREVENZIONE | SAVONA | S |  
+ES70_NDS | ES70 Nulla da segnalare | PREVENZIONE | SAVONA | S |  
+ES90_INE | ES90 Misure urgenti | PREVENZIONE | SAVONA | S
+
+controllo a campione, controllo a seguito di intervento, esposto
+
 ### Modelli 758
 
 [PG: 758 e CNR](flowchart-PG)
+
+758_1PG | 1PG Verbale di sopralluogo | PROCEDIMENTI GIUDIZIARI | SAVONA | S |
+758_2PG | 2PG Comunicazione notizia di reato | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
+758_3PG | 3PG Verbale di prescrizione | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
+758_4PG | 4PG Proroga termine di adempimento prescrizioni | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
+758_5PG | 5PG Verbale di sopralluogo per verifica | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
+758_6aPG | 6aPG Ammissione al pagamento dell'ammenda | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
+758_6bPG | 6bPG Ammissione diretta al pagamento dell'ammenda | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
+758_7aPG | 7aPG Adempimento prescrizioni e pagamento dell’ammenda | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
+758_7bPG | 7bPG Pagamento dell’ammenda in ammissione diretta | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
+758_8PG | 8PG Comunicazione mancato adempimento prescrizioni | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
+758_IDE | Verbale identificazione indagato | PROCEDIMENTI GIUDIZIARI | SAVONA | S
+
+### Modelli test campi
+
+TEST_CAMPI | Test campi | PREVENZIONE | SAVONA | S |  
+TEST_CAMPI_PG1 | Test campi (per contravventore) | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
+TEST_CAMPI_PG2 | Test campi (tutti i contravventori) | PROCEDIMENTI GIUDIZIARI | SAVONA | S
+
+
+
