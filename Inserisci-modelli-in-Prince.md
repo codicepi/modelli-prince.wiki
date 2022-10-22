@@ -1,3 +1,10 @@
+Questa pagina wiki guida l'amministratore locale nell'inserimento
+dei modelli di lettera contenuti in questo repository nell'applicativo Prince.
+
+* [Introduzione](#Introduzione)
+* [Configura i modelli](#Configura-i-modelli)
+* [Modelli](#modelli-VP)
+
 ## Introduzione
 
 Nella cartella `modelli` trovi tutti i modelli di lettera in formato `docx` per l'applicativo Prince.
@@ -9,6 +16,7 @@ Per ogni passo della procedura è specificato il modello di lettera che deve ess
 Affinché le procedure funzionino correttamente, l'amministratore locale dell'applicativo Prince
 deve inserire tutti i modelli di lettera [qui proposti](https://github.com/codicepi/modelli-prince/tree/main/modelli)
 e collegarli alle singole procedure di Prince.
+
 
 ## Configura i modelli
 
@@ -34,7 +42,8 @@ In questa maschera devono essere compilati i seguenti campi:
 Nei seguenti paragrafi si riporta la descrizione di dettaglio di tutti i modelli
 ed i valori da inserire nei campi della maschera di inserimento.
 
-### Modelli VP
+
+## Modelli VP
 
 La procedura prevista per la **valutazione progetto** è la seguente: [procedura VP](flowchart-VP).
 
@@ -63,7 +72,10 @@ Alla fine dell'inserimento, questa è la lista dei modelli lettera di tipo VP ne
 
 ![](p/prince-lista.png)
 
-### Modelli DC **FIXME**
+
+## Modelli DC
+
+**FIXME**
 
 La procedura prevista per la **deroga** è la seguente: [procedura deroga](flowchart-DC).
 
@@ -74,7 +86,8 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 
 Per questi modelli esiste anche la variante SUAP, che deve essere inserita come specificato [sopra](#Modelli-VP).
 
-### Modelli SC
+
+## Modelli SC
 
 La procedura prevista per la **SCIA** è la seguente: [procedura SCIA](flowchart-SC).
 
@@ -90,7 +103,8 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 
 Per questi modelli esiste anche la variante SUAP, che deve essere inserita come specificato [sopra](#Modelli-VP).
 
-### Modelli AA
+
+## Modelli AA
 
 La procedura prevista per l'**accesso agli atti** è la seguente: [procedura AA](flowchart-AA).
 
@@ -104,8 +118,7 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | AA90_CON | AA90 Accesso non consentito | Prevenzione | Accesso agli atti, accesso alla pratica |
 
 
-
-### Modelli VO
+## Modelli VO
 
 La procedura prevista è per la **voltura** delle pratiche è la seguente: [procedura VO](flowchart-VO).
 
@@ -119,7 +132,8 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 
 Questi modelli sono dotati anche della variante SUAP, che deve essere inserita come specificato [sopra](#Modelli-VP).
 
-### Modelli AR
+
+## Modelli AR
 
 La procedura prevista è per l'**archiviazione** delle pratiche è la seguente: [procedura AR](flowchart-AR).
 
@@ -133,7 +147,8 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 
 Questi modelli sono dotati anche della variante SUAP, che deve essere inserita come specificato [sopra](#Modelli-VP).
 
-### Modelli VA
+
+## Modelli VA
 
 La procedura prevista è per la **valutazione atti** è la seguente: [procedura VA](flowchart-VA).
 
@@ -143,7 +158,8 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | :---  | :--- | :--- | :--- |
 | VA60_NDO | VA60 Non dovuto | Prevenzione | Valutazione atti |
 
-### Modelli CS
+
+## Modelli CS
 
 La procedura prevista è per la **conferenza dei servizi** è la seguente: [procedura CS](flowchart-CS).
 
@@ -158,7 +174,8 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | CS70_FAV | CS70 Parere favorevole già espresso | Prevenzione | Conferenze dei servizi |
 | CS90_CON | CS90 Parere contrario già espresso | Prevenzione | Conferenze dei servizi |
 
-### Modelli CV
+
+## Modelli CV
 
 La procedura prevista è per le **commissioni** di qualsiasi tipo è la seguente: [procedura CV](flowchart-CV).
 
@@ -169,7 +186,9 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | CV10_REG | CV10 Regolarizzazione | Prevenzione | Commissione carburanti, commissione esplosivi, commissione ... |
 | CV11_REG | CV11 Regolarizzazione pubblico spettacolo | Prevenzione | Commissione pubblico spettacolo |
 
-### Modelli NR  **FIXME**
+
+## Modelli NR
+**FIXME**
 
 La procedura prevista è per le attività con **sorgenti radiogene** è la seguente: [procedura NR](flowchart-NR).
 
@@ -180,7 +199,8 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | NR70_FAV | NR70 Parere favorevole nulla osta radiogene | PREVENZIONE | Comunicaz detenzione materiale radiogeno |
 | NR90_CON | NR90 Parere contrario nulla osta radiogene | PREVENZIONE | Comunicaz detenzione materiale radiogeno |
 
-### Modelli FI  **FIXME**
+
+## Modelli FI  **FIXME**
 
 **Non esiste in PRINCE.** :wrench:
 
@@ -209,7 +229,7 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | ES90_INE | ES90 Misure urgenti | Prevenzione | Controllo a campione, controllo a seguito di intervento, esposto |
 
 
-### Modelli 758
+## Modelli 758
 
 **FIXME modelli PG* **
 
@@ -233,7 +253,8 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | PG20_IDE | PG20 Verbale identificazione indagato | PROCEDIMENTI GIUDIZIARI | Per contravventore |
 | PG90_INE | PG90 Misure urgenti | PROCEDIMENTI GIUDIZIARI | Tutti i contravventori |
 
-### Modelli test campi
+
+## Modelli test campi
 
 Questi modelli servono per testare i campi di PRINCE.
 
