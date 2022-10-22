@@ -83,7 +83,7 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | Sigla | Descrizione | Modulo | Associa tipi di richiesta |
 | :---  | :--- | :--- | :--- |
 | SC10_REG | SC10 Regolarizzazione | Prevenzione | SCIA, SCIA GPL, controllo a campione a seguito di rinnovo, rinnovo GPL, rinnovo periodico |
-| SC20_VVF | SC20 Verifica formale favorevole | Prevenzione | SCIA, SCIA GPL, controllo a campione a seguito di rinnovo, rinnovo GPL, rinnovo periodico |
+| SC20_VFF | SC20 Verifica formale favorevole | Prevenzione | SCIA, SCIA GPL, controllo a campione a seguito di rinnovo, rinnovo GPL, rinnovo periodico |
 | SC70_VVT | SC70 VVT/CPI | Prevenzione | SCIA, SCIA GPL, controllo a campione a seguito di rinnovo, rinnovo GPL, rinnovo periodico |
 | SC80_ADE | SC80 Adeguamento | Prevenzione | SCIA, SCIA GPL, controllo a campione a seguito di rinnovo, rinnovo GPL, rinnovo periodico |
 | SC90_INE | SC90 Inefficace | Prevenzione | SCIA, SCIA GPL, controllo a campione a seguito di rinnovo, rinnovo GPL, rinnovo periodico |
@@ -103,7 +103,7 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | AA80_PRE | AA80 Notifica controinteressati | Prevenzione | Accesso agli atti, accesso alla pratica |
 | AA90_CON | AA90 Accesso non consentito | Prevenzione | Accesso agli atti, accesso alla pratica |
 
-Questi modelli non hanno la variante SUAP.
+
 
 ### Modelli VO
 
@@ -143,8 +143,6 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | :---  | :--- | :--- | :--- |
 | VA60_NDO | VA60 Non dovuto | Prevenzione | Valutazione atti |
 
-Questi modelli non hanno la variante SUAP.
-
 ### Modelli CS
 
 La procedura prevista è per la **conferenza dei servizi** è la seguente: [procedura CS](flowchart-CS).
@@ -160,8 +158,6 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | CS70_FAV | CS70 Parere favorevole già espresso | Prevenzione | Conferenze dei servizi |
 | CS90_CON | CS90 Parere contrario già espresso | Prevenzione | Conferenze dei servizi |
 
-Questi modelli non hanno la variante SUAP.
-
 ### Modelli CV
 
 La procedura prevista è per le **commissioni** di qualsiasi tipo è la seguente: [procedura CV](flowchart-CV).
@@ -173,8 +169,6 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | CV10_REG | CV10 Regolarizzazione | Prevenzione | Commissione carburanti, commissione esplosivi, commissione ... |
 | CV11_REG | CV11 Regolarizzazione pubblico spettacolo | Prevenzione | Commissione pubblico spettacolo |
 
-Questi modelli non hanno la variante SUAP.
-
 ### Modelli NR  **FIXME**
 
 La procedura prevista è per le attività con **sorgenti radiogene** è la seguente: [procedura NR](flowchart-NR).
@@ -185,8 +179,6 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | :---  | :--- | :--- | :--- |
 | NR70_FAV | NR70 Parere favorevole nulla osta radiogene | PREVENZIONE | Comunicaz detenzione materiale radiogeno |
 | NR90_CON | NR90 Parere contrario nulla osta radiogene | PREVENZIONE | Comunicaz detenzione materiale radiogeno |
-
-Questi modelli non hanno la variante SUAP.
 
 ### Modelli FI  **FIXME**
 
@@ -216,31 +208,40 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | ES70_NDS | ES70 Nulla da segnalare | Prevenzione | Controllo a campione, controllo a seguito di intervento, esposto |
 | ES90_INE | ES90 Misure urgenti | Prevenzione | Controllo a campione, controllo a seguito di intervento, esposto |
 
+
 ### Modelli 758
 
-La procedura prevista per i **758** è la seguente: [procedura PG](flowchart-PG).
+**FIXME modelli PG* **
+
+La procedura prevista per i **758** ed altre attività di PG è la seguente: [procedura PG](flowchart-PG).
 
 Per questi modelli devono essere inserite le seguenti informazioni:
 
 | Sigla | Descrizione | Modulo | Associa tipi di richiesta |
 | :---  | :--- | :--- | :--- |
-| 758_1PG | 1PG Verbale di sopralluogo | PROCEDIMENTI GIUDIZIARI | |
-| 758_2PG | 2PG Comunicazione notizia di reato | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
-| 758_3PG | 3PG Verbale di prescrizione | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
-| 758_4PG | 4PG Proroga termine di adempimento prescrizioni | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
-| 758_5PG | 5PG Verbale di sopralluogo per verifica | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
-| 758_6aPG | 6aPG Ammissione al pagamento dell'ammenda | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
-| 758_6bPG | 6bPG Ammissione diretta al pagamento dell'ammenda | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
-| 758_7aPG | 7aPG Adempimento prescrizioni e pagamento dell’ammenda | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
-| 758_7bPG | 7bPG Pagamento dell’ammenda in ammissione diretta | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
-| 758_8PG | 8PG Comunicazione mancato adempimento prescrizioni | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
-| 758_IDE | Verbale identificazione indagato | PROCEDIMENTI GIUDIZIARI | SAVONA | S
+| 758_1PG | 1PG Verbale di sopralluogo | PROCEDIMENTI GIUDIZIARI | Per contravventore |
+| 758_2PG | 2PG Comunicazione notizia di reato | PROCEDIMENTI GIUDIZIARI | Per contravventore |
+| 758_3PG | 3PG Verbale di prescrizione | PROCEDIMENTI GIUDIZIARI | Per contravventore |
+| 758_4PG | 4PG Proroga termine di adempimento prescrizioni | PROCEDIMENTI GIUDIZIARI | Per contravventore |
+| 758_5PG | 5PG Verbale di sopralluogo per verifica | PROCEDIMENTI GIUDIZIARI | Per contravventore |
+| 758_6aPG | 6aPG Ammissione al pagamento dell'ammenda | PROCEDIMENTI GIUDIZIARI | Per contravventore |
+| 758_6bPG | 6bPG Ammissione diretta al pagamento dell'ammenda | PROCEDIMENTI GIUDIZIARI | Per contravventore |
+| 758_7aPG | 7aPG Adempimento prescrizioni e pagamento dell’ammenda | PROCEDIMENTI GIUDIZIARI | Per contravventore |
+| 758_7bPG | 7bPG Pagamento dell’ammenda in ammissione diretta | PROCEDIMENTI GIUDIZIARI | Per contravventore |
+| 758_8PG | 8PG Comunicazione mancato adempimento prescrizioni | PROCEDIMENTI GIUDIZIARI | Per contravventore |
+| PG10_REG | PG10 Richiesta documenti | PROCEDIMENTI GIUDIZIARI | Per contravventore |
+| PG20_IDE | PG20 Verbale identificazione indagato | PROCEDIMENTI GIUDIZIARI | Per contravventore |
+| PG90_INE | PG90 Misure urgenti | PROCEDIMENTI GIUDIZIARI | Tutti i contravventori |
 
 ### Modelli test campi
 
-TEST_CAMPI | Test campi | PREVENZIONE | SAVONA | S |  
-TEST_CAMPI_PG1 | Test campi (per contravventore) | PROCEDIMENTI GIUDIZIARI | SAVONA | S |  
-TEST_CAMPI_PG2 | Test campi (tutti i contravventori) | PROCEDIMENTI GIUDIZIARI | SAVONA | S
+Questi modelli servono per testare i campi di PRINCE.
+
+| Sigla | Descrizione | Modulo | Associa tipi di richiesta |
+| :---  | :--- | :--- | :--- |
+| TEST_CAMPI | Test campi | PREVENZIONE | Tutti |  
+| TEST_CAMPI_PG1 | Test campi | PROCEDIMENTI GIUDIZIARI | Per contravventore |  
+| TEST_CAMPI_PG2 | Test campi | PROCEDIMENTI GIUDIZIARI | Tutti i contravventori |
 
 
 
