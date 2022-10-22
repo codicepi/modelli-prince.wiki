@@ -13,30 +13,18 @@ classDef grigio fill:#e6e6e6  %% neutro
 
 %% boxes
 ricevi["OC: Ricevi"]:::verde
-verifica["OC: Verifica formale"]:::verde 
-assegna["RC: Assegna AC/OC"]:::verde
+verifica["OC: Verifica formale"]:::verde
+esprimi_favorevole["OC: Voltura\nVO70_FAV"]:::verde
 chiedi_regolariz["OC: [1] Chiedi regolariz.\nVO10_REG"]:::giallo
-annulla["OC: Annulla"]:::rosso
+esprimi_contrario["OC: Non volturare\nVO90_CON"]:::rosso
 
 %% links
 subgraph formale[ ]
 ricevi --> verifica
-verifica -- "Ok" ---> assegna
+verifica -- "Ok" ---> esprimi_favorevole
 verifica -- "Irregolare" --> chiedi_regolariz
-chiedi_regolariz -- "Regolariz. ≤10gg" --> assegna
-chiedi_regolariz -- "No" --> annulla
-end
-
-%%boxes
-valuta["AC/OC: Valuta"]:::verde
-esprimi_favorevole["OC: Voltura\nVO70_FAV"]:::verde
-esprimi_contrario["OC: Non volturare\nVO90_CON"]:::rosso
-
-%%links
-subgraph valutazione[ ]
-assegna --> valuta
-valuta -- "Ok" --> esprimi_favorevole
-valuta -- "No" -->  esprimi_contrario
+chiedi_regolariz -- "Regolariz. ≤10gg" --> esprimi_favorevole
+chiedi_regolariz -- "No" --> esprimi_contrario
 end
 ```
 
