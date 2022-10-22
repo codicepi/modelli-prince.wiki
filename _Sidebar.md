@@ -2,8 +2,8 @@
 
 ### Setup
 
+* [Inserisci questi modelli in PRINCE](inserisci-modelli-in-prince) :wrench:
 * [Crea nuovo modello lettera](Crea-nuovo-modello-lettera) :wrench:
-* [Inserisci modelli in PRINCE](inserisci-modelli-in-prince) :wrench:
 
 ### Procedure
 
