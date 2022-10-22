@@ -1,13 +1,16 @@
-Questa pagina wiki guida l'amministratore locale nell'inserimento
-dei modelli di lettera contenuti in questo repository nell'applicativo Prince.
+Questa pagina wiki guida l'amministratore locale per inserire
+i modelli di lettera contenuti in questo repository nell'applicativo Prince.
+Per ogni gruppo di modelli c'è una procedura che spiega in quali condizioni
+impiegare ogni tipo di lettera durante la prevenzione incendi o la polizia giudiziaria.
 
 * [Introduzione](#Introduzione)
 * [Configura i modelli](#Configura-i-modelli)
 * [Modelli](#modelli-VP)
 
+
 ## Introduzione
 
-Nella cartella `modelli` trovi tutti i modelli di lettera in formato `docx` per l'applicativo Prince.
+Nella cartella [`modelli`](https://github.com/codicepi/modelli-prince/tree/main/modelli) trovi tutti i modelli di lettera in formato `docx` per l'applicativo Prince.
 Sono organizzati in cartelle che si riferiscono ai tipi di procedure cui sono applicabili.
 
 In questo wiki trovi le descrizioni delle procedure (flowcharts) di prevenzione incendi e polizia giudiziaria.
@@ -47,7 +50,7 @@ ed i valori da inserire nei campi della maschera di inserimento.
 
 La procedura prevista per la **valutazione progetto** è la seguente: [procedura VP](flowchart-VP).
 
-Per questi modelli devono essere inserite le seguenti informazioni:
+Per questi modelli devono essere inserite le seguenti informazioni nella maschera di Prince mostrata sopra:
 
 | Sigla | Descrizione | Modulo | Tipi di richiesta |
 | :---  | :--- | :--- | :--- |
