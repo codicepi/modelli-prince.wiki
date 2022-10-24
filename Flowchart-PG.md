@@ -29,8 +29,8 @@ comunica_non_ottemperato_enti["Comunica Enti non ottemperato\n8PG10"]:::rosso
 ammetti_dir_pagamento["Ammetti dir. pagamento\n6bPG"]:::verde
 comunica_dir_pagamento["Comunica AG pagamento dir.\n7bPG"]:::verde
 
-indagine["Indagine e id indagato\nrich documenti + id indagato"]:::giallo
-cnr["CNR\nCNR"]:::giallo
+indagine["Indagine e id indagato"]:::giallo
+cnr["CNR"]:::giallo
 
 %% links
 sop -- "Reato 758" --> indagine_758 --> cnr_758
