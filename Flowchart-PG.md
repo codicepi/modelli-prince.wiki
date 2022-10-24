@@ -12,30 +12,30 @@ classDef viola fill:#e6e6ff   %% altra organizzazione
 classDef grigio fill:#e6e6e6  %% neutro
 
 %% boxes
-sop["Sopralluogo\nVerbale_SOP (1aPG)"]:::bianco
+sop["Sopralluogo\nVerbale_SOP (1PG)"]:::bianco
 
 archivia["Archivia"]:::verde
 
-indagine_758["Indagine\n1bPG"]:::giallo
-cnr_758["Identificazione e CNR\n2aPG + 2bPG"]:::giallo
+indagine_758["Indagine e id indagato\n1PG10 + 1PG20"]:::giallo
+cnr_758["CNR\n2PG"]:::giallo
 prescrivi["Prescrivi\n3PG"]:::giallo
 valuta_proroga["[2] Valuta proroga\nfino a 180+180gg\n4PG"]:::giallo
 sop_verifica["Sopralluogo di verifica\nVerbale_SOP (5PG)"]:::bianco
 comunica_pagamento["Comunica AG pagamento\n7aPG"]:::verde
 ammetti_pagamento["Ammetti pagamento\n6aPG"]:::verde
-comunica_non_ottemperato["Comunica AG non ottemperato\n8aPG"]:::rosso
-comunica_non_ottemperato_enti["Comunica Enti non ottemperato\n9PG"]:::rosso
+comunica_non_ottemperato["Comunica AG non ottemperato\n8PG"]:::rosso
+comunica_non_ottemperato_enti["Comunica Enti non ottemperato\n8PG10"]:::rosso
 
 ammetti_dir_pagamento["Ammetti dir. pagamento\n6bPG"]:::verde
 comunica_dir_pagamento["Comunica AG pagamento dir.\n7bPG"]:::verde
 
-indagine["Indagine\nrich documenti"]:::giallo
-cnr["CNR\nident indagato + CNR"]:::giallo
+indagine["Indagine e id indagato\nrich documenti + id indagato"]:::giallo
+cnr["CNR\nCNR"]:::giallo
 
 %% links
 sop -- "Reato 758" --> indagine_758 --> cnr_758
 sop -- "Reato no 758 (no Prince)" --> indagine --> cnr -------> comunica_non_ottemperato_enti
-sop -- "Ok" ---------> archivia
+sop -- "Ok" --------> archivia
 
 cnr_758 -- "Reato concluso" -----> ammetti_dir_pagamento
 ammetti_dir_pagamento -- "Pagamento ≤30gg" --> comunica_dir_pagamento
