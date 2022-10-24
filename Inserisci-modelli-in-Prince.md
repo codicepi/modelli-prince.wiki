@@ -264,8 +264,8 @@ Questi modelli servono per testare i campi di PRINCE.
 | Sigla | Descrizione | Modulo | Associa tipi di richiesta |
 | :---  | :--- | :--- | :--- |
 | TEST_CAMPI | Test campi | Prevenzione | Tutti |  
-| TEST_CAMPI_PG1 | Test campi | Proced. giudiziari | Per contravventore |  
-| TEST_CAMPI_PG2 | Test campi | Proced. giudiziari | Tutti i contravventori |
+| TEST_CAMPI_PG1 | Test campi per contrav.| Proced. giudiziari | Per contravventore |  
+| TEST_CAMPI_PG2 | Test campi tutti contrav. | Proced. giudiziari | Tutti i contravventori |
 
 
 
