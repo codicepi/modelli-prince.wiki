@@ -234,7 +234,7 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 
 ## Modelli 758
 
-**FIXME modelli PG* **
+**FIXME modelli PG**
 
 La procedura prevista per i **758** ed altre attività di PG è la seguente: [procedura PG](flowchart-PG).
 
@@ -242,6 +242,8 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 
 | Sigla | Descrizione | Modulo | Associa tipi di richiesta |
 | :---  | :--- | :--- | :--- |
+| 758_0aPG | 0aPG Richiesta documentazione | PROCEDIMENTI GIUDIZIARI | Per contravventore |
+| 758_0bPG | 0bPG Identificazione indagato | PROCEDIMENTI GIUDIZIARI | Per contravventore |
 | 758_1PG | 1PG Verbale di sopralluogo | PROCEDIMENTI GIUDIZIARI | Per contravventore |
 | 758_2PG | 2PG Comunicazione notizia di reato | PROCEDIMENTI GIUDIZIARI | Per contravventore |
 | 758_3PG | 3PG Verbale di prescrizione | PROCEDIMENTI GIUDIZIARI | Per contravventore |
@@ -252,9 +254,7 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | 758_7aPG | 7aPG Adempimento prescrizioni e pagamento dell’ammenda | PROCEDIMENTI GIUDIZIARI | Per contravventore |
 | 758_7bPG | 7bPG Pagamento dell’ammenda in ammissione diretta | PROCEDIMENTI GIUDIZIARI | Per contravventore |
 | 758_8PG | 8PG Comunicazione mancato adempimento prescrizioni | PROCEDIMENTI GIUDIZIARI | Per contravventore |
-| PG10_REG | PG10 Richiesta documenti | PROCEDIMENTI GIUDIZIARI | Per contravventore |
-| PG20_IDE | PG20 Verbale identificazione indagato | PROCEDIMENTI GIUDIZIARI | Per contravventore |
-| PG90_INE | PG90 Misure urgenti | PROCEDIMENTI GIUDIZIARI | Tutti i contravventori |
+| 758_9PG | 9PG Misure urgenti (sindaco e prefetto) | PROCEDIMENTI GIUDIZIARI | Per contravventore |
 
 
 ## Modelli test campi
