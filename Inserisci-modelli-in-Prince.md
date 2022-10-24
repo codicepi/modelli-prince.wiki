@@ -242,7 +242,7 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 
 | Sigla | Descrizione | Modulo | Associa tipi di richiesta |
 | :---  | :--- | :--- | :--- |
-| 758_1PG | 1PG Verbale sopralluogo | Proced. giudiziari | Per contravventore |
+| 758_1PG   | 1PG00 Verbale sopralluogo | Proced. giudiziari | Per contravventore |
 | 758_1PG10 | 1PG10 Richiesta documentazione | Proced. giudiziari | Per contravventore |
 | 758_1PG20 | 2PG20 Identificazione indagato | Proced. giudiziari | Per contravventore |
 | 758_2PG | 2PG Comunicazione notizia di reato | Proced. giudiziari | Per contravventore |
@@ -253,7 +253,7 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | 758_6bPG | 6bPG Ammissione diretta al pagamento ammenda | Proced. giudiziari | Per contravventore |
 | 758_7aPG | 7aPG Adempimento prescrizioni e pagamento ammenda | Proced. giudiziari | Per contravventore |
 | 758_7bPG | 7bPG Pagamento ammenda in ammissione diretta | Proced. giudiziari | Per contravventore |
-| 758_8PG | 8PG Comunicazione mancato adempimento | Proced. giudiziari | Per contravventore |
+| 758_8PG   | 8PG00 Comunicazione mancato adempimento | Proced. giudiziari | Per contravventore |
 | 758_8PG10 | 8PG10 Misure urgenti | Proced. giudiziari | Per contravventore |
 
 
