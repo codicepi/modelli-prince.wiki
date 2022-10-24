@@ -90,8 +90,17 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 
 | Sigla | Descrizione | Modulo | Associa tipi di richiesta |
 | :---  | :--- | :--- | :--- |
+| DC10_REG | DC10 Regolarizzazione | Prevenzione | Deroga |
+| DC20_AVV | DC20 Avvio procedimento | Prevenzione | Deroga |
+| DC30_INT | DC30 Integrazione | Prevenzione | Deroga |
+| DC40_PFAV | DC40 Proposta parere favorevole | Prevenzione | Deroga |
+| DC50_PCON | DC50 Proposta parere contrario | Prevenzione | Deroga |
+| DC60_NDO | DC60 Parere non dovuto | Prevenzione | Deroga |
+| DC70_FAV | DC70 Parere favorevole | Prevenzione | Deroga |
+| DC80_PRE | DC80 Preavviso parere contrario | Prevenzione | Deroga |
+| DC90_CON | DC90 Parere contrario | Prevenzione | Deroga |
 
-Per questi modelli esiste anche la variante SUAP, che deve essere inserita come specificato [sopra](#Modelli-VP).
+Per questi modelli, tranne DC40_PFAV e DC50_PCON, esiste anche la variante SUAP, che deve essere inserita come specificato [sopra](#Modelli-VP).
 
 
 ## Modelli SC
