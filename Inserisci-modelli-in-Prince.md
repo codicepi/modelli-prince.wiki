@@ -229,7 +229,7 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | :---  | :--- | :--- | :--- |
 | ES60_NDO | ES60 Sopralluogo non dovuto | Prevenzione | Controllo a campione, controllo a seguito di intervento, esposto |
 | ES70_NDS | ES70 Nulla da segnalare | Prevenzione | Controllo a campione, controllo a seguito di intervento, esposto |
-| ES90_INE | ES90 Misure urgenti | Prevenzione | Controllo a campione, controllo a seguito di intervento, esposto |
+| ES90_INE | ES90 Misure urgenti art. 19 | Prevenzione | Controllo a campione, controllo a seguito di intervento, esposto |
 
 
 ## Modelli 758
@@ -254,7 +254,7 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | 758_7aPG | 7aPG Adempimento prescrizioni e pagamento ammenda | Proced. giudiziari | Per contravventore |
 | 758_7bPG | 7bPG Pagamento ammenda in ammissione diretta | Proced. giudiziari | Per contravventore |
 | 758_8PG   | 8PG00 Comunicazione mancato adempimento | Proced. giudiziari | Per contravventore |
-| 758_8PG10 | 8PG10 Misure urgenti | Proced. giudiziari | Per contravventore |
+| 758_8PG10 | 8PG10 Misure urgenti art. 19 | Proced. giudiziari | Per contravventore |
 
 
 ## Modelli test campi
