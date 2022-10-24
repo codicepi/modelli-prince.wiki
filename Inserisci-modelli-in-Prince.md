@@ -242,19 +242,19 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 
 | Sigla | Descrizione | Modulo | Associa tipi di richiesta |
 | :---  | :--- | :--- | :--- |
-| 758_1PG | 1PG Verbale di sopralluogo | PROCEDIMENTI GIUDIZIARI | Per contravventore |
-| 758_1PG10 | 1PG10 Richiesta documentazione | PROCEDIMENTI GIUDIZIARI | Per contravventore |
-| 758_1PG20 | 2PG20 Identificazione indagato | PROCEDIMENTI GIUDIZIARI | Per contravventore |
-| 758_2PG | 2PG Comunicazione notizia di reato | PROCEDIMENTI GIUDIZIARI | Per contravventore |
+| 758_1PG | 1PG Verbale di sopralluogo | Proced. giudiziari | Per contravventore |
+| 758_1PG10 | 1PG10 Richiesta documentazione | Proced. giudiziari | Per contravventore |
+| 758_1PG20 | 2PG20 Identificazione indagato | Proced. giudiziari | Per contravventore |
+| 758_2PG | 2PG Comunicazione notizia di reato | Proced. giudiziari | Per contravventore |
 | 758_3PG | 3PG Verbale di prescrizione | PROCEDIMENTI GIUDIZIARI | Per contravventore |
-| 758_4PG | 4PG Proroga termine di adempimento prescrizioni | PROCEDIMENTI GIUDIZIARI | Per contravventore |
-| 758_5PG | 5PG Verbale di sopralluogo per verifica | PROCEDIMENTI GIUDIZIARI | Per contravventore |
-| 758_6aPG | 6aPG Ammissione al pagamento dell'ammenda | PROCEDIMENTI GIUDIZIARI | Per contravventore |
-| 758_6bPG | 6bPG Ammissione diretta al pagamento dell'ammenda | PROCEDIMENTI GIUDIZIARI | Per contravventore |
-| 758_7aPG | 7aPG Adempimento prescrizioni e pagamento dell’ammenda | PROCEDIMENTI GIUDIZIARI | Per contravventore |
-| 758_7bPG | 7bPG Pagamento dell’ammenda in ammissione diretta | PROCEDIMENTI GIUDIZIARI | Per contravventore |
-| 758_8PG | 8PG Comunicazione mancato adempimento prescrizioni | PROCEDIMENTI GIUDIZIARI | Per contravventore |
-| 758_8PG10 | 8PG10 Misure urgenti | PROCEDIMENTI GIUDIZIARI | Per contravventore |
+| 758_4PG | 4PG Proroga termine di adempimento prescrizioni | Proced. giudiziari | Per contravventore |
+| 758_5PG | 5PG Verbale di sopralluogo per verifica | Proced. giudiziari | Per contravventore |
+| 758_6aPG | 6aPG Ammissione al pagamento dell'ammenda | Proced. giudiziari | Per contravventore |
+| 758_6bPG | 6bPG Ammissione diretta al pagamento dell'ammenda | Proced. giudiziari | Per contravventore |
+| 758_7aPG | 7aPG Adempimento prescrizioni e pagamento dell’ammenda | Proced. giudiziari | Per contravventore |
+| 758_7bPG | 7bPG Pagamento dell’ammenda in ammissione diretta | Proced. giudiziari | Per contravventore |
+| 758_8PG | 8PG Comunicazione mancato adempimento prescrizioni | Proced. giudiziari | Per contravventore |
+| 758_8PG10 | 8PG10 Misure urgenti | Proced. giudiziari | Per contravventore |
 
 
 ## Modelli test campi
