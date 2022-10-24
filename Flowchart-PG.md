@@ -12,12 +12,12 @@ classDef viola fill:#e6e6ff   %% altra organizzazione
 classDef grigio fill:#e6e6e6  %% neutro
 
 %% boxes
-sop["Sopralluogo\nVerbale_SOP (1PG)"]:::bianco
+sop["Sopralluogo\nVerbale_SOP (1aPG)"]:::bianco
 
 archivia["Archivia"]:::verde
 
-indagine_758["Indagine\n0aPG"]:::giallo
-cnr_758["CNR\n0bPG + 2PG"]:::giallo
+indagine_758["Indagine\n1bPG"]:::giallo
+cnr_758["Identificazione e CNR\n2aPG + 2bPG"]:::giallo
 prescrivi["Prescrivi\n3PG"]:::giallo
 valuta_proroga["[2] Valuta proroga\nfino a 180+180gg\n4PG"]:::giallo
 sop_verifica["Sopralluogo di verifica\nVerbale_SOP (5PG)"]:::bianco
