@@ -45,6 +45,10 @@ In questa maschera devono essere compilati i seguenti campi:
 Nei seguenti paragrafi si riporta la descrizione di dettaglio di tutti i modelli
 ed i valori da inserire nei campi della maschera di inserimento.
 
+> :information_source: I nomi dei files, le relative sigle e descrizioni sono pensati per
+> facilitare la gestione ed ordinare correttamente i modelli nei menu di Prince,
+> secondo l'ordine previsto nella procedura.
+
 
 ## Modelli VP
 
