@@ -82,8 +82,6 @@ Alla fine dell'inserimento, questa è la lista dei modelli lettera di tipo VP ne
 
 ## Modelli DC
 
-**FIXME**
-
 La procedura prevista per la **deroga** è la seguente: [procedura deroga](flowchart-DC).
 
 Per questi modelli devono essere inserite le seguenti informazioni:
@@ -204,7 +202,8 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 
 
 ## Modelli NR
-**FIXME**
+
+**FIXME** da terminare con tutte le varianti
 
 La procedura prevista è per le attività con **sorgenti radiogene** è la seguente: [procedura NR](flowchart-NR).
 
@@ -216,9 +215,9 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | NR90_CON | NR90 Parere contrario nulla osta radiogene | PREVENZIONE | Comunicaz detenzione materiale radiogeno |
 
 
-## Modelli FI  **FIXME**
+## Modelli FI 
 
-**Non esiste in PRINCE.** :wrench:
+**FIXME** Non esiste ancora la procedura in Prince :wrench:
 
 La procedura prevista per i **pareri uso di fiamma in porto** è la seguente: [procedura FI](flowchart-FI).
 
@@ -246,8 +245,6 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 
 
 ## Modelli 758
-
-**FIXME modelli PG**
 
 La procedura prevista per i **758** ed altre attività di PG è la seguente: [procedura PG](flowchart-PG).
 
