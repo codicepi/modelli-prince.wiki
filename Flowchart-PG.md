@@ -12,28 +12,30 @@ classDef viola fill:#e6e6ff   %% altra organizzazione
 classDef grigio fill:#e6e6e6  %% neutro
 
 %% boxes
-sop["Sopralluogo\nVerbale_SOP"]:::bianco
+sop["Sopralluogo\nVerbale_SOP (1PG)"]:::bianco
 
 archivia["Archivia"]:::verde
 
-cnr_758["CNR\n758-2PG + IDD"]:::giallo
-prescrivi["Prescrivi\n758-3PG"]:::giallo
-valuta_proroga["[2] Valuta proroga\nfino a 180+180gg\n758-4PG"]:::giallo
-sop_verifica["Sopralluogo di verifica\nVerbale_SOP"]:::bianco
-comunica_pagamento["Comunica AG pagamento\n758-7aPG"]:::verde
-ammetti_pagamento["Ammetti pagamento\n758-6aPG"]:::verde
-comunica_non_ottemperato["Comunica AG non ottemperato\n758-8aPG"]:::rosso
-comunica_non_ottemperato_enti["Comunica Enti non ottemperato\n758-9aPG"]:::rosso
+indagine_758["Indagine\n0aPG"]:::giallo
+cnr_758["CNR\n0bPG + 2PG"]:::giallo
+prescrivi["Prescrivi\n3PG"]:::giallo
+valuta_proroga["[2] Valuta proroga\nfino a 180+180gg\n4PG"]:::giallo
+sop_verifica["Sopralluogo di verifica\nVerbale_SOP (5PG)"]:::bianco
+comunica_pagamento["Comunica AG pagamento\n7aPG"]:::verde
+ammetti_pagamento["Ammetti pagamento\n6aPG"]:::verde
+comunica_non_ottemperato["Comunica AG non ottemperato\n8aPG"]:::rosso
+comunica_non_ottemperato_enti["Comunica Enti non ottemperato\n9PG"]:::rosso
 
-ammetti_dir_pagamento["Ammetti dir. pagamento\n758-6bPG"]:::verde
-comunica_dir_pagamento["Comunica AG pagamento dir.\n758-7bPG"]:::verde
+ammetti_dir_pagamento["Ammetti dir. pagamento\n6bPG"]:::verde
+comunica_dir_pagamento["Comunica AG pagamento dir.\n7bPG"]:::verde
 
-cnr["CNR\nCNR + IDD"]:::giallo
+indagine["Indagine\nrich documenti"]:::giallo
+cnr["CNR\nident indagato + CNR"]:::giallo
 
 %% links
-sop -- "Reato 758" --> cnr_758
-sop -- "Reato no 758" --> cnr -------> comunica_non_ottemperato_enti
-sop -- "Ok" -------> archivia
+sop -- "Reato 758" --> indagine_758 --> cnr_758
+sop -- "Reato no 758 (no Prince)" --> indagine --> cnr -------> comunica_non_ottemperato_enti
+sop -- "Ok" ---------> archivia
 
 cnr_758 -- "Reato concluso" -----> ammetti_dir_pagamento
 ammetti_dir_pagamento -- "Pagamento ≤30gg" --> comunica_dir_pagamento
