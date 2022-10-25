@@ -1,7 +1,5 @@
 > :information_source: Vale per: valutazione progetto, nulla osta di fattibilità, verifiche in corso d'opera.
 
-> :information_source: Questi sono i modelli da impiegare: [link](inserisci-modelli-in-prince/modelli-vp)
-
 ```mermaid
 flowchart TD
 
