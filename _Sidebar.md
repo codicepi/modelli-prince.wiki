@@ -12,6 +12,7 @@
 * [VP: Valutazione progetto, NOF, verifica in corso d'opera](flowchart-VP)
 * [DC: Valutazione progetto in deroga](flowchart-DC)
 * [SC: SCIA, rinnovo SCIA](flowchart-SC)
+* [ES: Esposto, controllo art. 19](flowchart-ES)
 
 #### Accessorie
 
@@ -29,5 +30,8 @@
 
 #### Polizia giudiziaria
 
-* [ES: Esposto, controllo art. 19](flowchart-ES)
 * [PG: 758 e CNR](flowchart-PG)
+
+#### Rischi rilevanti
+
+* [RI](flowchart-RI) :wrench:
