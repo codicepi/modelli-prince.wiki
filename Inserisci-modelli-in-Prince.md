@@ -39,6 +39,9 @@ In questa maschera devono essere compilati i seguenti campi:
 | `Documento` | Serve per caricare il file del modello lettera in formato `docx` o `rtf` | VP10_REG.docx |
 
 > :warning: Se si sbaglia ad inserire la `sigla`, non è possibile modificarla!
+> È possibile cancellare un modello sbagliato, ma non viene eliminato, solo marcato inattivo.
+> Non si può riutilizzare la `sigla` sbagliata, resa inattiva.
+> Ad oggi, solo l'amministratore centrale può cancellare i modelli lettera inattivi.
 
 ![](p/prince-scegli.png)
 
@@ -254,7 +257,7 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | :---  | :--- | :--- | :--- |
 | 758_1PG   | 1PG00 Verbale sopralluogo | Proced. giudiziari | Tutti i contravventori |
 | 758_1PG10 | 1PG10 Richiesta documentazione | Proced. giudiziari | Tutti i contravventori |
-| 758_1PG20 | 2PG20 Identificazione indagato | Proced. giudiziari | Per contravventore |
+| 758_1PG20 | 1PG20 Identificazione indagato | Proced. giudiziari | Per contravventore |
 | 758_2PG | 2PG Comunicazione notizia di reato | Proced. giudiziari | Per contravventore |
 | 758_3PG | 3PG Verbale di prescrizione | Proced. giudiziari | Per contravventore |
 | 758_4PG | 4PG Proroga termine adempimento | Proced. giudiziari | Per contravventore |
