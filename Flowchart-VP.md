@@ -1,4 +1,5 @@
 > Vale per: valutazione progetto, nulla osta di fattibilità, verifiche in corso d'opera.
+> Trovi le informazioni sui modelli in: [link](inserisci-modelli-in-prince#modelli-vp)
 
 ```mermaid
 flowchart TD
