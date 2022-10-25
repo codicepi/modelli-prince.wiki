@@ -4,26 +4,43 @@ Per ogni gruppo di modelli c'è una procedura che spiega in quali condizioni
 impiegare ogni tipo di lettera durante la prevenzione incendi o la polizia giudiziaria.
 
 * [Introduzione](#Introduzione)
+* [Scarica i files](#Scarica-i-files)
 * [Configura i modelli](#Configura-i-modelli)
 * [Modelli](#modelli-VP)
 
 
 ## Introduzione
 
-Nella cartella [`modelli`](https://github.com/codicepi/modelli-prince/tree/main/modelli) trovi tutti i modelli di lettera in formato `docx` per l'applicativo Prince.
+In questo repository trovi tutti i files dei modelli di lettera per l'applicativo Prince.
 Sono organizzati in cartelle che si riferiscono ai tipi di procedure cui sono applicabili.
-
-In questo wiki trovi le descrizioni delle procedure (flowcharts) di prevenzione incendi e polizia giudiziaria.
-Per ogni passo della procedura è specificato il modello di lettera che deve essere impiegato.
 
 Affinché le procedure funzionino correttamente, l'amministratore locale dell'applicativo Prince
 deve inserire tutti i modelli di lettera [qui proposti](https://github.com/codicepi/modelli-prince/tree/main/modelli)
 e collegarli alle singole procedure di Prince.
 
+:warning: Solo l'**amministratore locale** di Prince può inserire e modificare i modelli lettera di Prince.
+
+I modelli sono pensati per essere impiegati secondo le procedure di prevenzione incendi e di polizia giudiziaria.
+Poiché la documentazione di Prince è molto carente, nel menu a destra sono elencati tutti i diagrammi di flusso delle procedure.
+Per ogni passo del diagramma di flusso è specificato il modello di lettera che deve essere impiegato.
+
+Nei prossimi paragrafi ti spiego come scaricare i modelli ed installarli in Prince.
+
+## Scarica i files
+
+Prima di tutto devi scaricare tutti i modelli sul tuo computer locale.
+Fai [click qui](https://github.com/codicepi/modelli-prince/archive/refs/heads/main.zip) per scaricare un archivio zip
+di tutti i files aggiornati.
+
+Estrai l'archivio zip e trovarai i files in formato `docx` dei modelli lettera nella cartella `modelli`.
+I files sono organizzati per procedura, ad esempio in `VP` trovi i modelli che si riferiscono alla
+valutazione progetto di prevenzione incendi. 
 
 ## Configura i modelli
 
-I modelli di lettera sono inseriti e configurati nel menu `Amministrazione > Modelli lettere`.
+I modelli di lettera devono essere inseriti e configurati nel menu `Amministrazione > Modelli lettere` di Prince.
+
+:warning: Come dicevo, solo l'**amministratore locale** di Prince ha accesso a questo menu.
 
 ![](p/prince-aggiungi.png)
 
