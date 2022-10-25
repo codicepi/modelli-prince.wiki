@@ -1,11 +1,11 @@
 ## Contents
 
-### Setup
+### Installazione
 
 * [Inserisci questi modelli in PRINCE](inserisci-modelli-in-prince)
 * [Crea nuovo modello lettera](Crea-nuovo-modello-lettera) :wrench:
 
-### Procedure
+### Diagrammi di flusso
 
 #### Base
 
