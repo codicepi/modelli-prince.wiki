@@ -252,8 +252,8 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 
 | Sigla | Descrizione | Modulo | Associa tipi di richiesta |
 | :---  | :--- | :--- | :--- |
-| 758_1PG   | 1PG00 Verbale sopralluogo | Proced. giudiziari | Per contravventore |
-| 758_1PG10 | 1PG10 Richiesta documentazione | Proced. giudiziari | Per contravventore |
+| 758_1PG   | 1PG00 Verbale sopralluogo | Proced. giudiziari | Tutti i contravventori |
+| 758_1PG10 | 1PG10 Richiesta documentazione | Proced. giudiziari | Tutti i contravventori |
 | 758_1PG20 | 2PG20 Identificazione indagato | Proced. giudiziari | Per contravventore |
 | 758_2PG | 2PG Comunicazione notizia di reato | Proced. giudiziari | Per contravventore |
 | 758_3PG | 3PG Verbale di prescrizione | Proced. giudiziari | Per contravventore |
