@@ -206,7 +206,7 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 
 ## Modelli NR
 
-**FIXME** da terminare con tutte le varianti
+> :information_source: Modelli da terminare con tutte le varianti
 
 La procedura prevista è per le attività con **sorgenti radiogene** è la seguente: [procedura NR](flowchart-NR).
 
@@ -220,7 +220,7 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 
 ## Modelli FI 
 
-**FIXME** Non esiste ancora la procedura in Prince :wrench:
+> :warning: Non esiste ancora la procedura in Prince :wrench:
 
 La procedura prevista per i **pareri uso di fiamma in porto** è la seguente: [procedura FI](flowchart-FI).
 
