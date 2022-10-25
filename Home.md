@@ -12,8 +12,4 @@ ed aziende a rischio di incidente rilevante.
 > * modelli per le radiogene (NR) non completi di tutte le varianti;
 > * la procedura per i permessi uso di fiamma a bordo (FI) non esiste in Prince.
 
-
-| [Leggi la <br>documentazione](https://github.com/codicepi/modelli-prince/wiki) | [Partecipa sul <br>gruppo di discussione](https://groups.google.com/g/blenderfds) | [Segnala un <br>issue](https://github.com/codicepi/modelli-prince/issues) |
-| :---: | :---: | :---: |
-
 ***
