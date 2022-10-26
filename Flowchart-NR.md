@@ -1,4 +1,4 @@
-> Vale per: sorgenti radiogene
+> Vale per: parere sorgenti radiogene
 
 ```mermaid
 flowchart TD
