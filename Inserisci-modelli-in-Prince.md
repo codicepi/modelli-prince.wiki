@@ -265,7 +265,7 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 
 ## Modelli RC e RD
 
-:warning: Lavoro in corso per modelli e diagramma di flusso per le procedure **rischi rilevanti**.
+> :warning: Lavoro in corso per modelli e diagramma di flusso per le procedure **rischi rilevanti**.
 
 ## Modelli 758
 
