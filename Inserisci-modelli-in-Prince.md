@@ -18,7 +18,7 @@ Affinché le procedure funzionino correttamente, l'amministratore locale dell'ap
 deve inserire tutti i modelli di lettera [qui proposti](https://github.com/codicepi/modelli-prince/tree/main/modelli)
 e collegarli alle singole procedure di Prince.
 
-:warning: Solo l'**amministratore locale** di Prince può inserire e modificare i modelli lettera di Prince.
+> :warning: Solo l'**amministratore locale** di Prince può inserire e modificare i modelli lettera di Prince.
 
 I modelli sono pensati per essere impiegati secondo le procedure di prevenzione incendi e di polizia giudiziaria.
 Poiché la documentazione di Prince è molto carente, nel menu a destra sono elencati tutti i diagrammi di flusso delle procedure.
@@ -32,7 +32,7 @@ Prima di tutto devi scaricare tutti i modelli sul tuo computer locale.
 Fai [click qui](https://github.com/codicepi/modelli-prince/archive/refs/heads/main.zip) per scaricare un archivio zip
 di tutti i files aggiornati.
 
-Estrai l'archivio zip e trovarai i files in formato `docx` dei modelli lettera nella cartella `modelli`.
+Estrai l'archivio zip e troverai i files in formato `docx` dei modelli lettera nella cartella `modelli`.
 I files sono organizzati per procedura, ad esempio in `VP` trovi i modelli che si riferiscono alla
 valutazione progetto di prevenzione incendi. 
 
@@ -40,7 +40,7 @@ valutazione progetto di prevenzione incendi.
 
 I modelli di lettera devono essere inseriti e configurati nel menu `Amministrazione > Modelli lettere` di Prince.
 
-:warning: Come dicevo, solo l'**amministratore locale** di Prince ha accesso a questo menu.
+> :warning: Come dicevo, solo l'**amministratore locale** di Prince ha accesso a questo menu.
 
 ![](p/prince-aggiungi.png)
 
