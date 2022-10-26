@@ -35,5 +35,5 @@
 
 #### Rischi rilevanti
 
-* [RC: Rischi rilevanti (Comando)](flowchart-RC) :wrench:
-* [RD: Rischi rilevanti (Direzione)](flowchart-RC) :wrench:
+* [RC: Rischi rilevanti (Comando)](flowchart-RC-e-DR) :wrench:
+* [RD: Rischi rilevanti (Direzione)](flowchart-RC-e-DR) :wrench:
