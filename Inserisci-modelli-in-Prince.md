@@ -223,16 +223,15 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 
 ## Modelli NR
 
-> :information_source: Modelli da terminare con tutte le varianti
-
 La procedura prevista è per le attività con **sorgenti radiogene** è la seguente: [procedura NR](flowchart-NR).
 
 Per questi modelli devono essere inserite le seguenti informazioni:
 
 | Sigla | Descrizione | Modulo | Associa tipi di richiesta |
 | :---  | :--- | :--- | :--- |
-| NR70_FAV | NR70 Parere favorevole nulla osta radiogene | PREVENZIONE | Comunicaz detenzione materiale radiogeno |
-| NR90_CON | NR90 Parere contrario nulla osta radiogene | PREVENZIONE | Comunicaz detenzione materiale radiogeno |
+| NR60_NDO | NR60 Parere non dovuto | PREVENZIONE | Comunicaz. detenzione materiale radiogeno |
+| NR70_FAV | NR70 Parere favorevole | PREVENZIONE | Comunicaz. detenzione materiale radiogeno |
+| NR90_CON | NR90 Parere contrario | PREVENZIONE | Comunicaz. detenzione materiale radiogeno |
 
 
 ## Modelli FI 
