@@ -10,7 +10,8 @@
 #### Base
 
 * [VP: Valutazione progetto, NOF, verifica in corso d'opera](flowchart-VP)
-* [DC: Valutazione progetto in deroga](flowchart-DC)
+* [DC: Valutazione progetto in deroga (Comando)](flowchart-DC)
+* [DR: Valutazione progetto in deroga (Direzione)](flowchart-DC)
 * [SC: SCIA, rinnovo SCIA](flowchart-SC)
 * [ES: Esposto, controllo art. 19](flowchart-ES)
 
@@ -34,4 +35,5 @@
 
 #### Rischi rilevanti
 
-* [RI](flowchart-RI) :wrench:
+* [RC: Rischi rilevanti (Comando)](flowchart-RC) :wrench:
+* [RD: Rischi rilevanti (Direzione)](flowchart-RC) :wrench:
