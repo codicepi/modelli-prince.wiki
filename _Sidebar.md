@@ -25,7 +25,7 @@
 
 * [CS: Conferenza di servizi](flowchart-CS)
 * [CV: Commissione, CPV, CCV](flowchart-CV)
-* [NR: Parere radiogene](flowchart-NR) :wrench:
+* [NR: Parere radiogene](flowchart-NR)
 * [FI: Parere fiamma in porto](flowchart-FI) :wrench:
 
 #### Polizia giudiziaria
