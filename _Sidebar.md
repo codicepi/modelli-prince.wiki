@@ -10,8 +10,8 @@
 #### Base
 
 * [VP: Valutazione progetto, NOF, verifica in corso d'opera](flowchart-VP)
-* [DC: Valutazione progetto in deroga (Comando)](flowchart-DC-e-DR)
-* [DR: Valutazione progetto in deroga (Direzione)](flowchart-DC-e-DR)
+* [DC: Valutazione deroga (Comando)](flowchart-DC-e-DR)
+* [DR: Valutazione deroga (Direzione)](flowchart-DC-e-DR)
 * [SC: SCIA, rinnovo SCIA](flowchart-SC)
 * [ES: Esposto, controllo art. 19](flowchart-ES)
 
