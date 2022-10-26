@@ -100,9 +100,9 @@ Alla fine dell'inserimento, questa è la lista dei modelli lettera di tipo VP ne
 ![](p/prince-lista.png)
 
 
-## Modelli DC
+## Modelli DC e DR
 
-La procedura prevista per la **deroga** è la seguente: [procedura deroga](flowchart-DC).
+La procedura prevista per la **deroga** è la seguente: [procedura deroga](flowchart-DC-e-DR).
 
 Per questi modelli devono essere inserite le seguenti informazioni:
 
@@ -120,6 +120,7 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 
 Per questi modelli, tranne DC40_PFAV e DC50_PCON, esiste anche la variante SUAP, che deve essere inserita come specificato [sopra](#Modelli-VP).
 
+:warning: Per i modelli di lettera della Direzione regionale il lavoro è ancora in corso
 
 ## Modelli SC
 
