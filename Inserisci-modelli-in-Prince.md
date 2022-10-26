@@ -104,7 +104,7 @@ Alla fine dell'inserimento, questa è la lista dei modelli lettera di tipo VP ne
 
 La procedura prevista per la **deroga** è la seguente: [procedura deroga](flowchart-DC-e-DR).
 
-Per questi modelli devono essere inserite le seguenti informazioni:
+Per questi modelli devono essere inserite le seguenti informazioni in Prince del Comando:
 
 | Sigla | Descrizione | Modulo | Associa tipi di richiesta |
 | :---  | :--- | :--- | :--- |
@@ -120,7 +120,7 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 
 Per questi modelli, tranne DC40_PFAV e DC50_PCON, esiste anche la variante SUAP, che deve essere inserita come specificato [sopra](#Modelli-VP).
 
-:warning: Per i modelli di lettera della Direzione regionale il lavoro è ancora in corso
+> :warning: Per i modelli di lettera della Direzione regionale il lavoro è ancora in corso
 
 ## Modelli SC
 
@@ -263,6 +263,9 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | ES70_NDS | ES70 Nulla da segnalare | Prevenzione | Controllo a campione, controllo a seguito di intervento, esposto |
 | ES90_INE | ES90 Misure urgenti | Prevenzione | Controllo a campione, controllo a seguito di intervento, esposto |
 
+## Modelli RC e RD
+
+:warning: Lavoro in corso per modelli e diagramma di flusso per le procedure **rischi rilevanti**.
 
 ## Modelli 758
 
