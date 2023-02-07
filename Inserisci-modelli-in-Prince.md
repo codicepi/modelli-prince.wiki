@@ -218,7 +218,7 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 
 | Sigla | Descrizione | Modulo | Associa tipi di richiesta |
 | :---  | :--- | :--- | :--- |
-| CV10_REG | CV10 Regolarizzazione | Prevenzione | Commissione carburanti, commissione esplosivi, commissione ... |
+| CV10_REG | CV10 Regolarizzazione | Prevenzione | Tutte le commissioni tranne pubblico spett. e radiogene |
 | CV11_REG | CV11 Regolarizzazione pubblico spettacolo | Prevenzione | Commissione pubblico spettacolo |
 
 
@@ -230,9 +230,9 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 
 | Sigla | Descrizione | Modulo | Associa tipi di richiesta |
 | :---  | :--- | :--- | :--- |
-| NR60_NDO | NR60 Parere non dovuto | PREVENZIONE | Comunicaz. detenzione materiale radiogeno |
-| NR70_FAV | NR70 Parere favorevole | PREVENZIONE | Comunicaz. detenzione materiale radiogeno |
-| NR90_CON | NR90 Parere contrario | PREVENZIONE | Comunicaz. detenzione materiale radiogeno |
+| NR60_NDO | NR60 Parere non dovuto | PREVENZIONE | Commissione radiogeni |
+| NR70_FAV | NR70 Parere favorevole | PREVENZIONE | Commissione radiogeni |
+| NR90_CON | NR90 Parere contrario | PREVENZIONE | Commissione radiogeni |
 
 
 ## Modelli FI 
