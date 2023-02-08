@@ -29,10 +29,10 @@ end
 %%boxes
 sop["AC: Sopralluogo ≤60gg\nVerbale SOP"]:::verde
 esprimi_vff["OC: Esprimi verifica formale ≤15gg\nSC20_VFF"]:::bianco
-esprimi_vvt["OC: Esprimi VVT/CPI ≤15gg\nSC70_VVT"]:::verde
-chiedi_adeguamento["OC: Richiedi adeguamento\nSC80_ADE"]:::giallo
+esprimi_vvt["AC: Esprimi VVT/CPI ≤15gg\nSC70_VVT"]:::verde
+chiedi_adeguamento["AC: Richiedi adeguamento\nSC80_ADE"]:::giallo
 valuta_adeguamento["AC: Valuta adeguamento"]:::giallo
-esprimi_mu["OC: Esprimi misure urgenti\nSC90_INE"]:::rosso
+esprimi_mu["AC: Esprimi misure urgenti\nSC90_INE"]:::rosso
 procedura_758>"AC: 758/CNR"]:::rosso
 
 %% links
