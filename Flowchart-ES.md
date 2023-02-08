@@ -14,9 +14,9 @@ classDef grigio fill:#e6e6e6  %% neutro
 ricevi["OC: Ricevi"]:::verde
 assegna["RC: Assegna AC/OC"]:::verde
 sop["AC: Sopralluogo\nVerbale SOP"]:::verde
-esprimi_ndo["OC: Esprimi non dovuto\n(solo se occorre)\nES60_NDO"]:::bianco
-esprimi_nds["OC: Esprimi nulla da segnalare\n(solo se occorre)\nES70_NDS"]:::verde
-esprimi_mu["OC: Esprimi misure urgenti\n(anche ad altri enti)\nES90_INE"]:::rosso
+esprimi_ndo["AC: Esprimi non dovuto\n(solo se occorre)\nES60_NDO"]:::bianco
+esprimi_nds["AC: Esprimi nulla da segnalare\n(solo se occorre)\nES70_NDS"]:::verde
+esprimi_mu["AC: Esprimi misure urgenti\n(anche ad altri enti)\nES90_INE"]:::rosso
 p758>"AC: 758/CNR"]:::rosso
 
 %%links
