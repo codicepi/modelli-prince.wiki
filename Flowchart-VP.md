@@ -15,7 +15,7 @@ classDef grigio fill:#e6e6e6  %% neutro
 ricevi["OC: Ricevi"]:::verde
 verifica["OC: Verifica formale"]:::verde 
 assegna["RC: Assegna AC"]:::verde
-avvia["AC/OC: Avvia procedimento\nVP20_AVV"]:::verde
+avvia["OC: Avvia procedimento\nVP20_AVV"]:::verde
 chiedi_regolariz["OC: [1] Chiedi regolariz.\nVP10_REG"]:::giallo
 annulla["OC: Annulla"]:::rosso
 
@@ -31,11 +31,11 @@ end
 
 %%boxes
 valuta["AC: Valuta"]:::verde
-esprimi_favorevole["OC: Esprimi parere fav. ≤60gg\nVP70_FAV"]:::verde
-chiedi_integrazioni["OC: [1] Chiedi integrazioni ≤30gg\nVP30_INT"]:::giallo
-preavvisa["OC: Invia preavviso\nVP80_PRE"]:::giallo
+esprimi_favorevole["AC: Esprimi parere fav. ≤60gg\nVP70_FAV"]:::verde
+chiedi_integrazioni["AC: [1] Chiedi integrazioni ≤30gg\nVP30_INT"]:::giallo
+preavvisa["AC: Invia preavviso\nVP80_PRE"]:::giallo
 valuta_contro["AC: Valuta controdeduzioni"]:::giallo
-esprimi_contrario["OC: Esprimi parere contr. ≤60gg\nVP90_CON"]:::rosso
+esprimi_contrario["AC: Esprimi parere contr. ≤60gg\nVP90_CON"]:::rosso
 
 %%links
 subgraph valutazione[ ]
