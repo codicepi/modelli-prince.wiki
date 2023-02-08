@@ -29,10 +29,10 @@ end
 
 %%boxes
 valuta["AC: Valuta"]:::verde
-esprimi_favorevole["AC/OC: Esprimi parere fav. ≤30gg\nAA70_FAV"]:::verde
-chiedi_integrazioni["AC/OC: [1] Chiedi integrazioni\nAA30_INT"]:::giallo
-chiedi_controinteressati["AC/OC: [1] Notifica controinteressati\nAA80_PRE"]:::giallo
-esprimi_contrario["AC/OC: Esprimi parere contr. ≤30gg\nAA90_CON"]:::rosso
+esprimi_favorevole["AC: Esprimi parere fav. ≤30gg\nAA70_FAV"]:::verde
+chiedi_integrazioni["AC: [1] Chiedi integrazioni\nAA30_INT"]:::giallo
+chiedi_controinteressati["AC: [1] Notifica controinteressati\nAA80_PRE"]:::giallo
+esprimi_contrario["AC: Esprimi parere contr. ≤30gg\nAA90_CON"]:::rosso
 
 %%links
 subgraph valutazione[ ]
