@@ -29,10 +29,10 @@ end
 
 %%boxes
 valuta["AC: Valuta"]:::verde
-chiedi_integrazioni["OC: [1] Chiedi integrazioni\nCS30_INT"]:::giallo
-esprimi_ndo["OC: Esprimi parere non dovuto\nCS60_NDO"]:::bianco
-esprimi_favorevole["OC: Esprimi parere fav.\nCS70_FAV"]:::verde
-esprimi_contrario["OC: Esprimi parere contr.\nCS90_CON"]:::rosso
+chiedi_integrazioni["AC: [1] Chiedi integrazioni\nCS30_INT"]:::giallo
+esprimi_ndo["AC: Esprimi parere non dovuto\nCS60_NDO"]:::bianco
+esprimi_favorevole["AC: Esprimi parere fav.\nCS70_FAV"]:::verde
+esprimi_contrario["AC: Esprimi parere contr.\nCS90_CON"]:::rosso
 
 %%links
 subgraph valutazione[ ]
