@@ -22,6 +22,8 @@ annulla["OC: Annulla"]:::rosso
 subgraph formale[ ]
 ricevi --> verifica
 verifica -- "Ok" ---> assegna
+verifica -- "Non\ncompetenti" --> chiedi_regolariz
+verifica -- "Soggetta\nsenza SCIA" --> chiedi_regolariz
 verifica -- "Irregolare" --> chiedi_regolariz
 chiedi_regolariz -- "Regolariz. ≤10gg" --> assegna
 chiedi_regolariz -- "No" --> annulla
