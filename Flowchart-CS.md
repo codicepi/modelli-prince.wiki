@@ -38,8 +38,8 @@ esprimi_contrario["AC: Esprimi parere contr.\nCS90_CON"]:::rosso
 subgraph valutazione[ ]
 assegna --> valuta
 valuta -- "Cat. A o non soggetta" ---> esprimi_ndo
-valuta -- "Ok" ---> esprimi_favorevole
-valuta -- "No" ---> esprimi_contrario
+valuta -- "Già parere favorevole" ---> esprimi_favorevole
+valuta -- "Già parere contrario" ---> esprimi_contrario
 valuta -- "Incompleto" --> chiedi_integrazioni
 chiedi_integrazioni -- "Integraz. ≤30gg" --> valuta
 chiedi_integrazioni -- "No" --> esprimi_contrario
