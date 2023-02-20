@@ -22,7 +22,7 @@ annulla["OC: Annulla"]:::rosso
 subgraph formale[ ]
 ricevi --> verifica
 verifica -- "Ok" ---> assegna
-verifica -- "Irregolare" --> chiedi_regolariz
+verifica -- "Irregolare o senza parere?" --> chiedi_regolariz
 chiedi_regolariz -- "Regolariz. ≤10gg" --> assegna
 chiedi_regolariz -- "No" --> annulla
 end
