@@ -34,7 +34,7 @@ valuta["AC: Valuta e partecipa"]:::verde
 esprimi_ndo["AC: Esprimi parere non dovuto\n(in commissione)"]:::bianco
 esprimi_favorevole["AC: Esprimi parere fav.\n(in commissione)"]:::verde
 esprimi_contrario["AC: Esprimi parere contr.\n(in commissione)"]:::rosso
-rinvio["AC: Rinvio"]:::bianco
+rinvio["AC: Rinvio\nCV15_RIN"]:::bianco
 
 %%links
 subgraph valutazione[ ]
