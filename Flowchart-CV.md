@@ -55,3 +55,12 @@ end
 | RR | Responsabile ufficio Direzione regionale |
 | AR | Addetto Direzione regionale |
 | [1] | Ammesso una sola volta |
+
+Le commissioni cui partecipiamo sono:
+
+| Nome | Descrizione | Legge | Link |
+| :--- | :--- | :--- | :--- |
+| CPV, CCV | Commissione provinciale e comunale di vigilanza | TULPS e suo regolamento attuativo | |
+| CTTSE    | Commissione tecnica territoriale in materia di sostanze esplodenti | DLgs 119/2014 | [Link](https://www.poliziadistato.it/statics/24/2022.02.15_linee-guida-concernenti-il-funzionamento-della-commissione-tecnica-territoriale-in-materia-di-sostanze-esplodenti.pdf) |
+| carburanti | commissioni comunali di collaudo degli impianti di carburante | Leggi regionali | |
+| depositi costieri | | Regolamento esecuzione codice navigazione art. 48 e 49 | [link](http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1952-02-15;328) |
