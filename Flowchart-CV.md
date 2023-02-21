@@ -66,5 +66,5 @@ Le commissioni cui partecipiamo sono:
 | Depositi costieri | Commissione collaudo stabilimenti, distributori e depositi costieri carburanti | Regolamento esecuzione codice navigazione art. 48 e 49 | [link](http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1952-02-15;328) |
 | Radiogene | | | |
 | Gas tossici | | | |
-| GOS | Gruppi operativi speciali stadio | | |
+| GOS | Gruppi operativi speciali stadio | | Art. 19-ter [DM 18.3.96](https://www.vigilfuoco.it/allegati/pi/regoletecnichexattivita/coord_dm_18_03_1996.pdf) |
 | Veicoli sequestrati | | | |
