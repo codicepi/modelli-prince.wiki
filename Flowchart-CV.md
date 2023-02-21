@@ -62,7 +62,9 @@ Le commissioni cui partecipiamo sono:
 | :--- | :--- | :--- | :--- |
 | CPV, CCV | Commissione provinciale e comunale di vigilanza | TULPS e suo regolamento attuativo | [TULPS](http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1931-06-18;773!vig=2023-02-21), [Regolamento TULPS](http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-05-06;635) |
 | CTTSE    | Commissione tecnica territoriale in materia di sostanze esplodenti | DLgs 119/2014 | [Link](https://www.poliziadistato.it/statics/24/2022.02.15_linee-guida-concernenti-il-funzionamento-della-commissione-tecnica-territoriale-in-materia-di-sostanze-esplodenti.pdf) |
-| carburanti | Commissione comunale collaudo impianti carburante | Leggi regionali | |
-| depositi costieri | Commissione collaudo stabilimenti, distributori e depositi costieri carburanti | Regolamento esecuzione codice navigazione art. 48 e 49 | [link](http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1952-02-15;328) |
+| Carburanti | Commissione comunale collaudo impianti carburante | Leggi regionali | |
+| Depositi costieri | Commissione collaudo stabilimenti, distributori e depositi costieri carburanti | Regolamento esecuzione codice navigazione art. 48 e 49 | [link](http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1952-02-15;328) |
 | Radiogene | | | |
+| Gas tossici | | | |
 | GOS | Gruppi operativi speciali stadio | | |
+| Veicoli sequestrati | | | |
