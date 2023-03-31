@@ -22,8 +22,7 @@ annulla["OC: Annulla"]:::rosso
 subgraph formale[ ]
 ricevi --> verifica
 verifica -- "Ok" ---> assegna
-verifica -- "No VP" --> chiedi_regolariz
-verifica -- "Irregolare" --> chiedi_regolariz
+verifica -- "Irregolare\n(no attività, no VP, ...)" --> chiedi_regolariz
 chiedi_regolariz -- "No" --> annulla
 chiedi_regolariz -- "Regolariz. ≤10gg" --> assegna
 end
@@ -38,7 +37,7 @@ esprimi_contrario["AC: Esprimi parere contr.\nCS90_CON"]:::rosso
 %%links
 subgraph valutazione[ ]
 assegna --> valuta
-valuta -- "Cat. A o non soggetta" ---> esprimi_ndo
+valuta -- "Non dovuto\n(cat. A, non soggetta, ...)" ---> esprimi_ndo
 valuta -- "Già parere favorevole" ---> esprimi_favorevole
 valuta -- "Già parere contrario" ---> esprimi_contrario
 valuta -- "Incompleto" --> chiedi_integrazioni
