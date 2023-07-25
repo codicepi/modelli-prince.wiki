@@ -42,11 +42,11 @@ subgraph valutazione[ ]
 avvia --> valuta
 valuta -- "Ok" --> esprimi_favorevole
 valuta -- "Incompleto" --> chiedi_integrazioni
-valuta -- "Negativa\no non dovuta" --> preavvisa
+valuta -- "Negativo\no non dovuta" --> preavvisa
 chiedi_integrazioni -- "Integraz. ≤30gg" --> valuta
 chiedi_integrazioni -- "Non integrata" --> preavvisa
 preavvisa -- "Controdeduzioni ≤10gg" --> valuta_contro
-valuta_contro -- "Negativa" --> esprimi_contrario
+valuta_contro -- "Negativo" --> esprimi_contrario
 preavvisa -- "Non controd." --> esprimi_contrario
 valuta_contro -- "Ok" --> esprimi_favorevole
 end
