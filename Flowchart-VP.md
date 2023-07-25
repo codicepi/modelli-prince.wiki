@@ -43,7 +43,7 @@ avvia --> valuta
 valuta -- "Ok" --> esprimi_favorevole
 valuta -- "Incompleto" --> chiedi_integrazioni
 valuta -- "Negativo\no non dovuta" --> preavvisa
-chiedi_integrazioni -- "Integraz. ≤30gg" --> valuta
+chiedi_integrazioni -- "Integrata ≤30gg" --> valuta
 chiedi_integrazioni -- "Non integrata" --> preavvisa
 preavvisa -- "Controdeduzioni ≤10gg" --> valuta_contro
 valuta_contro -- "Negativo" --> esprimi_contrario
