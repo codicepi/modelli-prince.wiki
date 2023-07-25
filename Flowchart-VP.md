@@ -26,7 +26,7 @@ verifica -- "Ok" ---> assegna
 assegna --> avvia
 verifica -- "Irregolare" --> chiedi_regolariz
 chiedi_regolariz -- "Regolariz. ≤10gg" --> assegna
-chiedi_regolariz -- "No" --> annulla
+chiedi_regolariz -- "Non regolariz." --> annulla
 end
 
 %%boxes
@@ -42,12 +42,12 @@ subgraph valutazione[ ]
 avvia --> valuta
 valuta -- "Ok" --> esprimi_favorevole
 valuta -- "Incompleto" --> chiedi_integrazioni
-valuta -- "No" --> preavvisa
+valuta -- "Negativa\no non dovuta" --> preavvisa
 chiedi_integrazioni -- "Integraz. ≤30gg" --> valuta
-chiedi_integrazioni -- "No" --> preavvisa
+chiedi_integrazioni -- "Non integrata" --> preavvisa
 preavvisa -- "Controdeduzioni ≤10gg" --> valuta_contro
-valuta_contro -- "No" --> esprimi_contrario
-preavvisa -- "No" --> esprimi_contrario
+valuta_contro -- "Negativa" --> esprimi_contrario
+preavvisa -- "Non controd." --> esprimi_contrario
 valuta_contro -- "Ok" --> esprimi_favorevole
 end
 ```
