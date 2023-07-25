@@ -26,7 +26,7 @@ verifica -- "Non\ncompetenti" --> chiedi_regolariz
 verifica -- "Soggetta\nsenza SCIA" --> chiedi_regolariz
 verifica -- "Irregolare" --> chiedi_regolariz
 chiedi_regolariz -- "Regolariz. ≤10gg" --> assegna
-chiedi_regolariz -- "No" --> annulla
+chiedi_regolariz -- "Non regolariz." --> annulla
 end
 
 %%boxes
@@ -42,7 +42,7 @@ assegna --> valuta
 valuta -- "Non competenti" ---> esprimi_ndo
 valuta -- "Rinvio" ---> rinvio
 valuta -- "Ok" ---> esprimi_favorevole
-valuta -- "No" ---> esprimi_contrario
+valuta -- "Negativo" ---> esprimi_contrario
 end
 ```
 
