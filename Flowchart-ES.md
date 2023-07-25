@@ -24,5 +24,5 @@ ricevi --> assegna
 assegna -- "No competenza/Inutile" ----> esprimi_ndo
 assegna --> sop
 sop -- "Ok" ---> esprimi_nds
-sop -- "No" ---> esprimi_mu
+sop -- "Negativo" ---> esprimi_mu
 sop -- "Reato" --- p758 --> esprimi_mu
