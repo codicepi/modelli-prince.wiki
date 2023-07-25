@@ -40,7 +40,7 @@ subgraph valutazione_deroga_comando[ ]
 avvia --> valuta_deroga
 valuta_deroga -- "Ok" ---> esprimi_fav_deroga
 valuta_deroga -- "Incompleta" --> chiedi_integrazioni
-valuta_deroga -- "Negativa\no non dovuta" --> esprimi_contr_deroga
+valuta_deroga -- "Negativo\no non dovuta" --> esprimi_contr_deroga
 chiedi_integrazioni -- "Integrata ≤30gg" --> valuta_deroga
 chiedi_integrazioni -- "Non integrata" --> esprimi_contr_deroga
 end
@@ -67,9 +67,9 @@ r_chiedi_integrazioni -- "Integrata ≤30gg" --> r_valuta
 r_chiedi_integrazioni -- "Non integrata" --> r_ctr_valuta
 r_ctr_valuta -- "Ok" --> r_esprimi_fav_deroga
 r_ctr_valuta -- "Approfondire" ---> r_valuta
-r_ctr_valuta -- "Negativa\no non dovuta" --> r_preavvisa
+r_ctr_valuta -- "Negativo\no non dovuta" --> r_preavvisa
 r_preavvisa -- "Controdeduzioni ≤10gg" --> r_valuta_contro
-r_valuta_contro -- "Negativa" --> r_esprimi_contr_deroga
+r_valuta_contro -- "Negativo" --> r_esprimi_contr_deroga
 r_preavvisa -- "Non controd." --> r_esprimi_contr_deroga
 r_valuta_contro -- "Ok" --> r_esprimi_fav_deroga
 end
@@ -91,9 +91,9 @@ r_esprimi_contr_deroga --> c_ricevi
 c_ricevi --> valuta
 valuta -- "Non dovuta\n(cat. A o non soggetta)" ----> esprimi_ndo
 valuta -- "Ok" --> esprimi_favorevole
-valuta -- "Negativa" --> preavvisa
+valuta -- "Negativo" --> preavvisa
 preavvisa -- "Controdeduzioni ≤10gg" --> valuta_contro
-valuta_contro -- "Negativa" --> esprimi_contrario
+valuta_contro -- "Negativo" --> esprimi_contrario
 preavvisa -- "Non controd." --> esprimi_contrario
 valuta_contro -- "Ok" --> esprimi_favorevole
 end
