@@ -41,7 +41,7 @@ assegna -- "Senza sopralluogo" -----> esprimi_vff
 assegna --> sop
 sop -- "Ok" ----> esprimi_vvt
 sop -- "Adeguabile" --> chiedi_adeguamento
-chiedi_adeguamento -- "Adeguamento ≤45gg" --> valuta_adeguamento
+chiedi_adeguamento -- "Adeguata ≤45gg" --> valuta_adeguamento
 chiedi_adeguamento -- "Non adeg." --> esprimi_mu
 valuta_adeguamento -- "Ok" --> esprimi_vvt
 valuta_adeguamento -- "Negativo" --> esprimi_mu
