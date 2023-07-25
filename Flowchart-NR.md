@@ -24,7 +24,7 @@ ricevi --> verifica
 verifica -- "Ok" ---> assegna
 verifica -- "Irregolare" --> chiedi_regolariz
 chiedi_regolariz -- "Regolariz. ≤10gg" --> assegna
-chiedi_regolariz -- "No" --> annulla
+chiedi_regolariz -- "Non regolariz." --> annulla
 end
 
 %%boxes
@@ -38,7 +38,7 @@ subgraph valutazione[ ]
 assegna --> valuta
 valuta -- "Non competenti" ---> esprimi_ndo
 valuta -- "Ok" ---> esprimi_favorevole
-valuta -- "No" ---> esprimi_contrario
+valuta -- "Negativo" ---> esprimi_contrario
 end
 ```
 
