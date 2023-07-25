@@ -24,7 +24,7 @@ ricevi --> verifica
 verifica -- "Ok" ---> esprimi_favorevole
 verifica -- "Irregolare" --> chiedi_regolariz
 chiedi_regolariz -- "Regolariz. ≤10gg" --> esprimi_favorevole
-chiedi_regolariz -- "No" --> esprimi_contrario
+chiedi_regolariz -- "Non regolariz." --> esprimi_contrario
 end
 ```
 
