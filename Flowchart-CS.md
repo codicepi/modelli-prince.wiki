@@ -23,7 +23,7 @@ subgraph formale[ ]
 ricevi --> verifica
 verifica -- "Ok" ---> assegna
 verifica -- "Irregolare\n(no attività, no VP, ...)" --> chiedi_regolariz
-chiedi_regolariz -- "No" --> annulla
+chiedi_regolariz -- "Non regolariz." --> annulla
 chiedi_regolariz -- "Regolariz. ≤10gg" --> assegna
 end
 
@@ -42,7 +42,7 @@ valuta -- "Già parere favorevole" ---> esprimi_favorevole
 valuta -- "Già parere contrario" ---> esprimi_contrario
 valuta -- "Incompleto" --> chiedi_integrazioni
 chiedi_integrazioni -- "Integraz. ≤30gg" --> valuta
-chiedi_integrazioni -- "No" --> esprimi_contrario
+chiedi_integrazioni -- "Non controd." --> esprimi_contrario
 end
 ```
 
