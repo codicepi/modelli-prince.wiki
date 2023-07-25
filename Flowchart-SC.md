@@ -23,7 +23,7 @@ ricevi --> verifica
 verifica -- "Ok" --> assegna
 verifica -- "Irregolare" --> chiedi_regolariz
 chiedi_regolariz -- "Regolariz. ≤10gg" --> assegna
-chiedi_regolariz -- "No" --> annulla
+chiedi_regolariz -- "Non regolariz." --> annulla
 end
 
 %%boxes
@@ -42,10 +42,10 @@ assegna --> sop
 sop -- "Ok" ----> esprimi_vvt
 sop -- "Adeguabile" --> chiedi_adeguamento
 chiedi_adeguamento -- "Adeguamento ≤45gg" --> valuta_adeguamento
-chiedi_adeguamento -- "No" --> esprimi_mu
+chiedi_adeguamento -- "Non adeg." --> esprimi_mu
 valuta_adeguamento -- "Ok" --> esprimi_vvt
-valuta_adeguamento -- "No" --> esprimi_mu
-sop -- "No" ----> esprimi_mu
+valuta_adeguamento -- "Negativo" --> esprimi_mu
+sop -- "Negativo" ----> esprimi_mu
 sop -- "Reato" --- procedura_758 --> esprimi_mu
 end
 ```
