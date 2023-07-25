@@ -24,7 +24,7 @@ ricevi --> verifica
 verifica -- "Ok" ---> assegna
 verifica -- "Irregolare" --> chiedi_regolariz
 chiedi_regolariz -- "Regolariz. ≤10gg" --> assegna
-chiedi_regolariz -- "No" --> annulla
+chiedi_regolariz -- "Non regolariz." --> annulla
 end
 
 %%boxes
@@ -40,9 +40,9 @@ assegna --> valuta
 valuta -- "Ok" ---> esprimi_favorevole
 valuta -- "Incompleto" --> chiedi_integrazioni
 valuta -- "Controinteressati" --> chiedi_controinteressati
-valuta -- "No" ---> esprimi_contrario
-chiedi_integrazioni -- "Integraz. ≤30gg" --> valuta
-chiedi_integrazioni -- "No" --> esprimi_contrario
+valuta -- "Negativo" ---> esprimi_contrario
+chiedi_integrazioni -- "Integrata ≤30gg" --> valuta
+chiedi_integrazioni -- "Non integrata" --> esprimi_contrario
 chiedi_controinteressati -- "Opposizione ≤10gg" --> valuta
 chiedi_controinteressati -- "Ok" --> esprimi_favorevole
 end
