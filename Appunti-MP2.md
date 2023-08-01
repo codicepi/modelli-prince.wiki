@@ -5,10 +5,234 @@
 **luogo aperto al pubblico**: spazio, anche di proprietà privata, a cui può accedere chiunque, ma a particolari condizioni imposte da chi ha in disponibilità il luogo
 
 **spettacolo**: forme di divertimento cui il pubblico assiste in modo passivo
-(es. rappresentazione teatrale, cinematografica, ...)
+(es. teatro, cinema, concerto, ...)
 
 **trattenimento**: forme di divertimento cui il pubblico partecipa in modo
-attivo (es. ballo, ...)
+attivo (es. ballo, giostre, ...)
+
+## Normativa
+
+### TULPS
+
+### Regolamento TULPS
+
+#### Art. 141. 
+
+   Per l'applicazione dell'articolo  80  della  legge  sono  istituite
+commissioni di vigilanza aventi i seguenti compiti: 
+    a) esprimere il parere sui progetti di nuovi teatri  e  di  altri
+locali o impianti  di  pubblico  spettacolo  e  trattenimento,  o  di
+sostanziali modificazioni a quelli esistenti; 
+    b) verificare le condizioni  di  solidita',  di  sicurezza  e  di
+igiene dei locali stessi o degli impianti ed indicare le misure e  le
+cautele ritenute necessarie sia nell'interesse dell'igiene che  della
+prevenzione degli infortuni; 
+    c) accertare  la  conformita'  alle  disposizioni  vigenti  e  la
+visibilita' delle scritte e degli avvisi per il  pubblico  prescritti
+per la sicurezza e per l'incolumita' pubblica; 
+    d) accertare, ai sensi dell'articolo 4 del decreto legislativo  8
+gennaio 1998, n. 3, anche avvalendosi di personale tecnico  di  altre
+amministrazioni pubbliche, gli aspetti  tecnici  di  sicurezza  e  di
+igiene al fine della iscrizione nell'elenco  di  cui  all'articolo  4
+della legge 18 marzo 1968, n. 337; 
+    e) controllare con frequenza che vengano osservate le norme e  le
+cautele  imposte  e  che  i  meccanismi   di   sicurezza   funzionino
+regolarmente,  suggerendo  all'autorita'  competente  gli   eventuali
+provvedimenti. 
+ 
+  Per i locali  e  gli  impianti  con  capienza  complessiva  pari  o
+inferiore  a  200  persone  ((il  parere,)),  le  verifiche   e   gli
+accertamenti di cui al primo comma sono sostituiti, ferme restando le
+disposizioni sanitarie  vigenti,  da  una  relazione  tecnica  di  un
+professionista iscritto nell'albo degli ingegneri o  nell'albo  degli
+architetti  o  nell'albo  dei  periti  industriali  o  nell'albo  dei
+geometri che attesta la rispondenza del locale o  dell'impianto  alle
+regole tecniche stabilite con decreto del Ministro dell'interno. 
+ 
+  Salvo quanto previsto dagli articoli 141-bis e 142 per  l'esercizio
+dei controlli di cui al primo comma,  lettera  e),  e  salvo  che  la
+natura dei luoghi in cui sono installati gli allestimenti  temporanei
+richiedano una specifica verifica delle condizioni di sicurezza,  non
+occorre una nuova verifica per gli  allestimenti  temporanei  che  si
+ripetono periodicamente, per i quali la  commissione  provinciale  di
+cui all'articolo 142, nella stessa provincia, o  quella  comunale  di
+cui all'articolo 141-bis, nello stesso comune,  abbia  gia'  concesso
+l'agibilita' in data non anteriore a due anni. 
+
+#### Art. 141-bis. 
+ 
+  ((Salvo  quanto  previsto  dall'articolo  142,  la  commissione  di
+vigilanza e' comunale e le relative funzioni  possono  essere  svolte
+dai comuni anche in forma associata. 
+ 
+  La commissione comunale di vigilanza e' nominata ogni tre anni  dal
+sindaco competente ed e' composta: 
+    a) dal sindaco o suo delegato che la presiede; 
+    b) dal comandante del Corpo di polizia municipale o suo delegato; 
+    c) dal dirigente medico dell'organo sanitario  pubblico  di  base
+competente per territorio o da un medico dallo stesso delegato; 
+    d) dal dirigente dell'ufficio tecnico comunale o suo delegato; 
+    e)  dal  comandante  provinciale  dei  Vigili  del  fuoco  o  suo
+delegato; 
+    f) da un esperto in elettrotecnica. 
+ 
+  Alla commissione possono essere aggregati, ove occorra, uno o  piu'
+esperti in acustica o in altra disciplina tecnica, in relazione  alle
+dotazioni tecnologiche del locale o impianto da verificare. 
+ 
+  Possono altresi' far parte, su loro  richiesta,  un  rappresentante
+degli esercenti locali di pubblico  spettacolo  e  un  rappresentante
+delle  organizzazioni  sindacali  dei  lavoratori   designati   dalle
+rispettive  organizzazioni  territoriali,  tra  persone   dotate   di
+comprovata e specifica qualificazione professionale. 
+ 
+  Quando sono impiegate attrezzature da trattenimento,  attrazioni  o
+giochi  meccanici,  elettromeccanici  o   elettronici   e'   comunque
+richiesta una relazione tecnica di un tecnico  esperto,  dalla  quale
+risulti  la  rispondenza  dell'impianto  alle  regole   tecniche   di
+sicurezza e, per i giochi di cui alla legge 6 ottobre 1995,  n.  425,
+alle disposizioni del relativo regolamento di attuazione. 
+ 
+  Per ogni componente della commissione possono essere previsti uno o
+piu' supplenti. 
+ 
+  Il parere della commissione e' dato  per  iscritto  e  deve  essere
+adottato con l'intervento di tutti i componenti. 
+ 
+  Gli accessi della commissione sono comunicati al  destinatario  del
+provvedimento finale, che puo' parteciparvi, anche  mediante  proprio
+rappresentante, e presentare memorie e documenti. 
+ 
+  Per l'esercizio del controllo di cui all'articolo 141, primo comma,
+lettera e),  il  presidente,  sentita  la  commissione,  individua  i
+componenti delegati ad effettuarli e, comunque,  un  medico  delegato
+dal  dirigente  medico  dell'organo  sanitario   pubblico   di   base
+competente per territorio, il comandante dei Vigili del fuoco  o  suo
+delegato, o, in mancanza, altro tecnico del luogo.)) 
+
+#### Art. 142. 
+ 
+  Relativamente ai locali  o  agli  impianti  indicati  nel  presente
+articolo e quando la commissione comunale non e' istituita o  le  sue
+funzioni non sono esercitate in forma associata, ai compiti di cui al
+primo comma dell'articolo 141 provvede la commissione provinciale  di
+vigilanza. 
+ 
+  La commissione provinciale di vigilanza e' nominata ogni  tre  anni
+dal prefetto ed e' composta: 
+    a) dal prefetto o dal vice prefetto con funzioni vicarie, che  la
+presiede; 
+    b) dal questore o dal vice questore con funzioni vicarie; 
+    c) dal  sindaco  del  comune  in  cui  si  trova  o  deve  essere
+realizzato il locale o impianto o da un suo delegato; 
+    d) dal dirigente medico dell'organo sanitario  pubblico  di  base
+competente per territorio o da un medico dallo stesso delegato; 
+    e)  da  un  ingegnere  dell'organismo   che,   per   disposizione
+regionale, svolge le funzioni del genio civile; 
+    f)  dal  comandante  provinciale  dei  Vigili  del  fuoco  o  suo
+delegato; 
+    g) da un esperto in elettrotecnica. 
+ 
+  Possono essere aggregati,  ove  occorra,  uno  o  piu'  esperti  in
+acustica o in altra disciplina tecnica, in relazione  alle  dotazioni
+tecnologiche del locale o impianto da verificare. 
+ 
+  Possono altresi' far parte, su loro  richiesta,  un  rappresentante
+degli esercenti locali di pubblico  spettacolo  e  un  rappresentante
+delle  organizzazioni  sindacali  dei  lavoratori   designati   dalle
+rispettive  organizzazioni  territoriali,  tra  persone   dotate   di
+comprovata e specifica qualificazione professionale. 
+ 
+  ((Per ogni componente possono essere previsti uno o piu' supplenti,
+anche al fine di istituire, all'occorrenza, due o piu' sezioni  della
+commissione  provinciale.))  Relativamente  alla  composizione  delle
+sezioni, ferma restando la facolta' di  avvalersi  di  supplenti,  il
+questore  puo'  delegare   un   ufficiale   di   pubblica   sicurezza
+appartenente  all'ufficio  o  comando  di  polizia   competente   per
+territorio e l'ingegnere con funzioni del genio  civile  puo'  essere
+sostituito dal dirigente dell'ufficio tecnico comunale o  da  un  suo
+delegato. 
+ 
+  Il parere della commissione o della sezione e' dato per iscritto  e
+deve essere adottato con l'intervento di tutti i componenti. 
+ 
+  Si  osservano  le  disposizioni  dei   commi   quarto   e   settimo
+dell'articolo 141-bis. 
+ 
+  Per l'esercizio del controllo di cui all'articolo 141, primo comma,
+lettera e), la commissione provinciale puo'  delegare  il  sindaco  o
+altro rappresentante del comune in cui trovasi il locale  o  impianto
+da visitare, che provvede avvalendosi  del  personale  specificamente
+indicato dall'ottavo comma dell'articolo 141-bis. 
+ 
+  Fuori dei casi di cui al comma precedente  e  di  cui  all'articolo
+141, secondo e terzo comma, la verifica da  parte  della  commissione
+provinciale di cui al presente articolo e' sempre prescritta: 
+    a) nella  composizione  di  cui  al  primo  comma,  eventualmente
+integrata con gli esperti di cui  al  secondo  comma,  per  i  locali
+cinematografici  o  teatrali  e  per  gli  spettacoli  viaggianti  di
+capienza superiore a 1.300 spettatori e per gli altri  locali  o  gli
+impianti con capienza superiore a 5.000 spettatori; 
+    b) con l'integrazione di cui all'articolo 141-bis,  terzo  comma,
+per i parchi di divertimento e per le  attrezzature  da  divertimento
+meccaniche o elettromeccaniche che comportano sollecitazioni  fisiche
+degli spettatori o del pubblico partecipante ai giochi  superiori  ai
+livelli indicati con decreto del Ministro dell'interno,  di  concerto
+con il Ministro della sanita'. 
+
+#### Art. 143. 
+ 
+  Il progetto per la costruzione o la sostanziale rinnovazione di  un
+teatro o di un locale di pubblico spettacolo deve  essere  presentato
+al Prefetto per l'approvazione. 
+ 
+  Il Prefetto decide sentita la Commissione di vigilanza e  osservate
+le norme dei Regi decreti-legge 3 febbraio 1936-XIV,  n.  419,  e  10
+settembre 1936-XIV, n. 1916. 
+
+#### Art. 144. 
+ 
+  Sono a carico  del  conduttore  del  locale  destinato  a  pubblico
+spettacolo le spese  per  la  prima  ispezione  e  per  le  eventuali
+ispezioni straordinarie richieste dall'autorita' o dall'interessato. 
+ 
+  Nessun compenso e' invece dovuto ai membri della Commissione per la
+vigilanza da esercitarsi a norma dell'((articolo  141,  primo  comma,
+lettera e) )) del presente regolamento. 
+
+#### Art. 145. 
+ 
+  Tutte le uscite dei locali di pubblico  spettacolo  devono  essere,
+durante la rappresentazione, libere da impedimenti e  aperte,  oppure
+chiuse in modo che ognuno possa aprirne agevolmente le porte. 
+ 
+  Le porte devono essere costruite in modo  da  poter  essere  aperte
+verso l'esterno o, nei casi in  cui  sia  ammesso  dalla  Commissione
+provinciale di vigilanza, in ambo i sensi (a vento). 
+
+## Altro
+
+La licenza artt. 68/69 TULPS è necessaria per organizzare spettacoli o trattenimenti in luogo pubblico o aperto al pubblico e nell'esercizio di un'attività imprenditoriale (Sent. n. 56/1970 Corte Cost.) oltre 200 persone o che si concludono dopo le
+ore 24 del giorno di inizio. Fino a 200 persone che si concludono entro le ore 24 del giorno di inizio è sostituita da SCIA con Relazione asseverata del professionist (art. 141, c. 2 Reg. TULPS)
+
+La preventiva commissione di vigilanza artt. 80 TULPS è necessaria per spettacoli o trattenimenti in un _locale di pubblico spettacolo_ (locale, immobile o edificio destinato anche temporaneamente a tale scopo) oppure in un _luogo di pubblico spettacolo_ (spazio all’aperto, delimitato ed attrezzato con strutture per lo stazionamento del pubblico).
+
+La commissione di vigilanza (art. 80 TULPS e art. 141 Reg. TULPS) è un organismo tecnico consultivo di natura collegiale a
+cui è demandata la verifica della solidità, della sicurezza e dell’igiene dei locali o dei luoghi di
+pubblico spettacolo attraverso:
+1) parere preventivo sul progetto (art. 141, c. 1, lett. a Reg. TULPS)
+2) parere di agibilità (art. 141, c. 1, lett. b Reg. TULPS)
+3) controlli successivi - art. 141, c. 1, lett. e Reg. TULPS)
+
+Sono escluse le verifiche di luoghi all'aperto, utilizzati
+occasionalmente, non recintati e privi di attrezzature destinate allo stazionamento
+del pubblico.
+
+La licenza rilasciata dal Comune o la SCIA hanno validità per 2 anni nei limiti di cui all’art. 141, u.c., Reg.
+TULPS, per allestimenti temporanei che si ripetono periodicamente a condizione che vi sia coincidenza di
+locale/luogo di pubblico spettacolo, di attrezzature e di impianti installati
+
+
 
 ## Procedura autorizzativa
 
