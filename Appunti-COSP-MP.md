@@ -73,3 +73,9 @@ Si applicano a manifestazioni pubbliche in luoghi all’aperto, non soggette a C
 - [ ] Per affollamento >10000 p suddivisione in settori
   - [ ] Se ≤20000 p, suddivisione ≥2 settori
   - [ ] Se >20000 p, suddivisione ≥3 settori
+- [ ] Se settori:
+  - [ ] separati mediante spazi liberi da pubblico ed automezzi non in emergenza con larghezza ≥5 m
+  - [ ] con attraversamenti presidiati ogni 10 m
+- [ ] Se separazioni mobili:
+  - [ ] con resistenza pressione >300 N/m per evitare caduta e calpestamento persone a seguito di ribaltamento
+  - [ ] con attraversamenti presidiati ogni 10 m
