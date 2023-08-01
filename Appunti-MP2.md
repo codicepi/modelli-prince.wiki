@@ -43,6 +43,8 @@ all'articolo 19 della legge 7  agosto  1990,  n.  241,  e  successive
 modificazioni, presentata  allo  sportello  unico  per  le  attivita'
 produttive o ufficio analogo.
 
+> fino al 31 dicembre 2023, soglia SCIA a ≤1.000 p per spettacoli occasionali tra le ore 8.00 e le ore 1.00 del giorno seguente (Legge 14/2023).
+
 #### Gare di veicoli
 
 Per le gare di velocita' di autoveicoli e per le gare  aeronautiche
@@ -128,6 +130,8 @@ professionista iscritto nell'albo degli ingegneri o  nell'albo  degli
 architetti  o  nell'albo  dei  periti  industriali  o  nell'albo  dei
 geometri che attesta la rispondenza del locale o  dell'impianto  alle
 regole tecniche stabilite con decreto del Ministro dell'interno. 
+
+> fino al 31 dicembre 2023, soglia SCIA a ≤1.000 p per spettacoli occasionali tra le ore 8.00 e le ore 1.00 del giorno seguente (Legge 14/2023).
 
 #### Parere e sop CPV/CCV valgono due anni
 
