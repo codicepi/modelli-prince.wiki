@@ -302,42 +302,22 @@ degli spettatori o del pubblico partecipante ai giochi  superiori  ai
 livelli indicati con decreto del Ministro dell'interno,  di  concerto
 con il Ministro della sanita'. 
 
-### DM 19 agosto 1996
+### DM 19 agosto 1996 Attività di intrattenimento e di pubblico spettacolo
 
 > Si applica a **locali di pubblico spettacolo** (es. teatri, cinema, auditori, sale da ballo, circhi, ...) e **luoghi all’aperto**, ovvero luoghi ubicati in delimitati spazi all’aperto attrezzati con impianti appositamente
 destinati a spettacoli o intrattenimenti e **con strutture apposite per lo stazionamento del pubblico**
 
-### Codice PI RTV 15
+### Codice PI RTV 15 Attività di intrattenimento e di pubblico spettacolo
 
 > Si applica a **attivita' di intrattenimento e di spettacolo  a  carattere  pubblico,**
 **svolte al chiuso o all'aperto** in  alternativa  al DM 19 agosto 1996, anche a carattere temporaneo.
 Sono esclusi i luoghi non delimitati e lo spettacolo viaggiante.
 
-## Altro
+### DM 18 marzo 1996 Impianti sportivi
 
-La licenza artt. 68/69 TULPS è necessaria per organizzare spettacoli o trattenimenti in luogo pubblico o aperto al pubblico e nell'esercizio di un'attività imprenditoriale (Sent. n. 56/1970 Corte Cost.) oltre 200 persone o che si concludono dopo le
-ore 24 del giorno di inizio. Fino a 200 persone che si concludono entro le ore 24 del giorno di inizio è sostituita da SCIA con Relazione asseverata del professionist (art. 141, c. 2 Reg. TULPS)
+### DM 18 maggio 2007 Spettacolo viaggiante
 
-La preventiva commissione di vigilanza artt. 80 TULPS è necessaria per spettacoli o trattenimenti in un _locale di pubblico spettacolo_ (locale, immobile o edificio destinato anche temporaneamente a tale scopo) oppure in un _luogo di pubblico spettacolo_ (spazio all’aperto, delimitato ed attrezzato con strutture per lo stazionamento del pubblico).
-
-La commissione di vigilanza (art. 80 TULPS e art. 141 Reg. TULPS) è un organismo tecnico consultivo di natura collegiale a
-cui è demandata la verifica della solidità, della sicurezza e dell’igiene dei locali o dei luoghi di
-pubblico spettacolo attraverso:
-1) parere preventivo sul progetto (art. 141, c. 1, lett. a Reg. TULPS)
-2) parere di agibilità (art. 141, c. 1, lett. b Reg. TULPS)
-3) controlli successivi - art. 141, c. 1, lett. e Reg. TULPS)
-
-Sono escluse le verifiche di luoghi all'aperto, utilizzati
-occasionalmente, non recintati e privi di attrezzature destinate allo stazionamento
-del pubblico.
-
-La licenza rilasciata dal Comune o la SCIA hanno validità per 2 anni nei limiti di cui all’art. 141, u.c., Reg.
-TULPS, per allestimenti temporanei che si ripetono periodicamente a condizione che vi sia coincidenza di
-locale/luogo di pubblico spettacolo, di attrezzature e di impianti installati
-
-
-
-## Procedura autorizzativa
+### Circolare Piantedosi
 
 Per le  **manifestazioni pubbliche** sottoposte ad autorizzazione,
 l’organizzatore trasmette con congruo anticipo al Comune l’istanza,
@@ -349,11 +329,7 @@ mindmap
     Non pubblico spettacolo
       Riunioni pubbliche art 18 TULPS
       Pratiche religiose art 25 TULPS
-    Pubblico spettacolo
-      CPV
-      CCV
-      SCIA
-      Libero
+    Pubblico spettacolo art 68/69 TULPS
 ```
 
 Il Comune:
