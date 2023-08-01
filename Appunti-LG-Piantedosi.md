@@ -1,4 +1,5 @@
 Si applicano a manifestazioni pubbliche in luoghi all’aperto, non soggette a CPV o CCV.
+Per le altre sono riferimento.
 
 ### Requisiti di accesso all'area
 
