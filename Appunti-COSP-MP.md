@@ -2,12 +2,18 @@
 mindmap
   root((Manifestazioni pubbliche))
     Pubblico spettacolo
-      CPV
-      CCV
-      Scia
-      Libere
     Non pubblico spettacolo
 ```
+
+```mermaid
+mindmap
+  root((Pubblico spettacolo))
+    CPV
+    CCV
+    SCIA
+    Libero
+```
+
 
 Per le  **manifestazioni pubbliche** sottoposte ad autorizzazione, l’organizzatore trasmette con congru anticipo al Comune l’istanza corredata dalla documentazione che indica le misure di sicurezza adottate.
 
