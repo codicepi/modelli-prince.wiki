@@ -1,7 +1,7 @@
 Si applicano a manifestazioni pubbliche in luoghi all’aperto, non soggette a CPV o CCV.
 Per le altre sono riferimento.
 
-### Requisiti di accesso all'area
+## Requisiti di accesso all'area
 
 - [ ] Accessibilità mezzi di soccorso:
   - [ ] Larghezza ≥3,50 m
@@ -12,11 +12,11 @@ Per le altre sono riferimento.
 - [ ] Aree ammassamento mezzi di soccorso per gestione operativa maxi-emergenze
 - [ ] Viabilità dedicata mezzi di soccorso vs area manifestazione, senza interferenza con esodo occupanti
 
-### Percorsi accesso e deflusso pubblico
+## Percorsi accesso e deflusso pubblico
 
 - [ ] Percorsi accesso e deflusso pubblico idonei per esodo _oppure_ sistema d'esodo indipendente da tali percorsi
 
-### Capienza area manifestazione
+## Capienza area manifestazione
 
 - [ ] Definita capienza max, con:
   - [ ] densità affollamento ≤2 p/m²
@@ -25,7 +25,7 @@ Per le altre sono riferimento.
 - [ ] Larghezza varchi e vie di allontanamento ≥2,40 m
 - [ ] Controllo accessi ad aree delimitate dell’evento (es. tramite titolo di accesso gratuito, contapersone, ...), anche se libero accesso
 
-### Suddivisione in settori
+## Suddivisione in settori
 
 - [ ] Se affollamento >10000 p suddivisione in settori:
   - [ ] per affollamento ≤20000 p, suddivisione ≥2 settori
@@ -34,13 +34,13 @@ Per le altre sono riferimento.
   - [ ] con attraversamenti presidiati ogni 10 m
 - [ ] Se settori con separazioni mobili, resistenza >300 N/m per evitare caduta e calpestamento persone a seguito di ribaltamento
 
-### Protezione antincendio
+## Protezione antincendio
 
 - [ ] Estintori portatili
 - [ ] Rete idranti _oppure_ mezzo antincendio
 - [ ] Se affollamento >20000 p, vigilanza antincendio VVF
 
-### Gestione emergenza, piano emergenza ed evacuazione
+## Gestione emergenza, piano emergenza ed evacuazione
 
 - [ ] Piano emergenza in esito a valutazione dei rischi, secondo caratteristiche del sito e tipo di evento, con:
   - [ ] azioni di risposta a eventi incidentali ipotizzati nella valutazione dei rischi
@@ -61,7 +61,7 @@ Per le altre sono riferimento.
 - [ ] Centro coordinamento per la gestione della sicurezza
 - [ ] Segnaletica di sicurezza (es. ostacoli, varchi, ...), visibile da tutta la manifestazione (es. alta, retroilluminata, ...)
 
-### Operatori di sicurezza
+## Operatori di sicurezza
 
 - [ ] Operatori formati per assistenza esodo, instradamento e monitoraggio evento:
   - [ ] numero ≥1/250 occupanti
@@ -69,7 +69,7 @@ Per le altre sono riferimento.
 - [ ] Operatori antincendio, formati addetti antincendio DM 2.9.2021:
   - [ ] numero congruo con valutazione rischi e piano emergenza
 
-### Manifestazioni dinamiche in spazi non delimitati
+## Manifestazioni dinamiche in spazi non delimitati
 
 Si intendono manifestazioni in cui non è presente un unico punto di convergenza
 e di stazionamento dei partecipanti
@@ -78,3 +78,7 @@ e di stazionamento dei partecipanti
 - [ ] Distanza di sicurezza ≥3 m tra banchi o autonegozi che impiegano GPL
 - [ ] Impianti elettrici e utilizzatori di liquidi o gas combustibili a regola d'arte, con dichiarazione di conformità
 - [ ] Estintori portatili 1/100 m² area coperta ed utilizzata
+
+## Casi particolari
+
+- [ ] Ricorso a ingegneria della sicurezza antincendio per affollamento e esodo
