@@ -12,8 +12,6 @@ attivo (es. ballo, giostre, ...)
 
 ## Normativa
 
-### TULPS
-
 ### Art. 141 Regolamento TULPS
 
 #### Compiti CPV/CCV
@@ -131,13 +129,13 @@ delegato, o, in mancanza, altro tecnico del luogo.
 
 ### Art. 142   Regolamento TULPS
 
-#### CPV
+#### CPV, eccezione della CCV
 
 Relativamente ai locali  o  agli  impianti  indicati  nel  presente
 articolo e quando la commissione comunale non e' istituita o  le  sue
 funzioni non sono esercitate in forma associata, ai compiti di cui al
 primo comma dell'articolo 141 provvede la commissione provinciale  di
-vigilanza. 
+vigilanza.
  
 La commissione provinciale di vigilanza e' nominata ogni  tre  anni
 dal prefetto ed e' composta: 
@@ -187,27 +185,29 @@ deve essere adottato con l'intervento di tutti i componenti.
 Si  osservano  le  disposizioni  dei   commi   quarto   e   settimo
 dell'articolo 141-bis. 
 
-#### Sotto CCV per controlli
+#### Sotto CPV per controlli lettera e)
  
 Per l'esercizio del controllo di cui all'articolo 141, primo comma,
 lettera e), la commissione provinciale puo'  delegare  il  sindaco  o
 altro rappresentante del comune in cui trovasi il locale  o  impianto
 da visitare, che provvede avvalendosi  del  personale  specificamente
 indicato dall'ottavo comma dell'articolo 141-bis. 
+
+### CPV completa per controlli 
  
 Fuori dei casi di cui al comma precedente  e  di  cui  all'articolo
 141, secondo e terzo comma, la verifica da  parte  della  commissione
 provinciale di cui al presente articolo e' sempre prescritta: 
 
 a) nella  composizione  di  cui  al  primo  comma,  eventualmente
-integrata con gli esperti di cui  al  secondo  comma,  per  i  locali
-cinematografici  o  teatrali  e  per  gli  spettacoli  viaggianti  di
-capienza superiore a 1.300 spettatori e per gli altri  locali  o  gli
-impianti con capienza superiore a 5.000 spettatori; 
+integrata con gli esperti di cui  al  secondo  comma,  per  i  **locali**
+**cinematografici  o  teatrali  e  per  gli  spettacoli  viaggianti  di**
+**capienza superiore a 1.300 spettatori e per gli altri  locali  o  gli**
+**impianti con capienza superiore a 5.000 spettatori**; 
 
 b) con l'integrazione di cui all'articolo 141-bis,  terzo  comma,
-per i parchi di divertimento e per le  attrezzature  da  divertimento
-meccaniche o elettromeccaniche che comportano sollecitazioni  fisiche
+per i **parchi di divertimento e per le  attrezzature  da  divertimento**
+**meccaniche o elettromeccaniche** che comportano sollecitazioni  fisiche
 degli spettatori o del pubblico partecipante ai giochi  superiori  ai
 livelli indicati con decreto del Ministro dell'interno,  di  concerto
 con il Ministro della sanita'. 
