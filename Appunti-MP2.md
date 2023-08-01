@@ -22,7 +22,7 @@ attivo (es. ballo, giostre, ...)
 
 ### Art. 68 TULPS
 
-#### Licenza per pubblico spettacolo
+#### _Licenza d'esercizio_ per pubblico spettacolo
 
 Senza licenza del **sindaco** non si possono dare in luogo pubblico  o
 aperto o esposto al pubblico, accademie, feste  da  ballo,  corse  di
@@ -50,7 +50,7 @@ si applicano le disposizioni delle leggi speciali.
 
 ### Art. 69 TULPS
 
-#### Licenza per pubblico spettacolo
+#### _Licenza d'esercizio_ per pubblico spettacolo
 
 Senza  licenza  del **sindaco**  e'
 vietato  dare,  anche   temporaneamente,   per   mestiere,   pubblici
