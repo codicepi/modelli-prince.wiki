@@ -9,9 +9,6 @@ mindmap
     Non pubblico spettacolo
 ```
 
-
-
-
 Per le  **manifestazioni pubbliche** sottoposte ad autorizzazione, l’organizzatore trasmette con congru anticipo al Comune l’istanza corredata dalla documentazione che indica le misure di sicurezza adottate.
 
 Per rilasciare l'autorizzazione, il Comune:
