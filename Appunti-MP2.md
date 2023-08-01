@@ -12,6 +12,62 @@ attivo (es. ballo, giostre, ...)
 
 ## Normativa
 
+### Art. 18 TULPS
+
+#### Riunione pubblica
+
+### Art. 25 TULPS
+
+#### Pratiche religiose
+
+### Art. 68 TULPS
+
+#### Licenza per pubblico spettacolo
+
+Senza licenza del **sindaco** non si possono dare in luogo pubblico  o
+aperto o esposto al pubblico, accademie, feste  da  ballo,  corse  di
+cavalli, ne' altri  simili  spettacoli  o  trattenimenti,  e  non  si
+possono aprire o esercitare circoli, scuole di ballo e sale pubbliche
+di audizione.
+
+> sindaco invece che questore (D.P.R. 24 luglio 1977, n. 616)
+
+> solo nell'esercizio di attivita' imprenditoriali (Corte Costituzionale con sentenza 	9 - 15 aprile  1970,  n.  56)
+
+#### Licenza sostituita da SCIA <200 p
+
+Per eventi fino ad un massimo di 200  partecipanti  e
+che si' svolgono entro le ore 24 del giorno di inizio, la licenza  e'
+sostituita dalla segnalazione certificata di inizio attivita' di  cui
+all'articolo 19 della legge 7  agosto  1990,  n.  241,  e  successive
+modificazioni, presentata  allo  sportello  unico  per  le  attivita'
+produttive o ufficio analogo.
+
+#### Gare di veicoli
+
+Per le gare di velocita' di autoveicoli e per le gare  aeronautiche
+si applicano le disposizioni delle leggi speciali. 
+
+### Art. 69 TULPS
+
+#### Licenza per pubblico spettacolo
+
+Senza  licenza  del **sindaco**  e'
+vietato  dare,  anche   temporaneamente,   per   mestiere,   pubblici
+trattenimenti, esporre alla pubblica vista rarita', persone, animali,
+gabinetti ottici o altri oggetti di curiosita', ovvero dare audizioni
+all'aperto.
+
+#### Licenza sostituita da SCIA <200 p
+
+Per eventi fino ad un massimo di 200 partecipanti e che
+si svolgono entro le ore 24 del  giorno  di  inizio,  la  licenza  e'
+sostituita dalla segnalazione certificata di inizio attivita' di  cui
+all'articolo  19  della  legge  n.  241  del  1990,  presentata  allo
+sportello unico per le  attivita'  produttive  o  ufficio  analogo.
+
+> sindaco invece che questore (D.P.R. 24 luglio 1977, n. 616)
+
 ### Art. 141 Regolamento TULPS
 
 #### Compiti CPV/CCV
