@@ -1,3 +1,5 @@
+## Procedura autorizzativa
+
 ```mermaid
 mindmap
   root((Manifestazioni pubbliche))
@@ -13,7 +15,6 @@ mindmap
     SCIA
     Libero
 ```
-
 
 Per le  **manifestazioni pubbliche** sottoposte ad autorizzazione, l’organizzatore trasmette con congru anticipo al Comune l’istanza corredata dalla documentazione che indica le misure di sicurezza adottate.
 
@@ -35,4 +36,6 @@ Qualora il Comune rilevi **peculiari condizioni di criticità** (safety o securi
 La Prefettura acquisisce la documentazione. Se ne constata l'esigenza, sottopone l'argomento al COSP, allargato al Comandante VVF.
 
 Il COSP definisce il dispositivo di security e valuta quello di safety, eventualmente modificando le misure previste dall'organizzatore. A tal fine può riferirsi alle _linee guida_ allegate alla circolare e svolgere _ulteriori approfondimenti_, coinvolgendo tutti i soggetti.
+
+## Linee guida manifestazioni pubbliche con criticità
 
