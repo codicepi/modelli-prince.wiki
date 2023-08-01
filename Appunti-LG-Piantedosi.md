@@ -3,7 +3,7 @@ Per le altre sono riferimento.
 
 ## Requisiti di accesso all'area
 
-- [ ] Accessibilità mezzi di soccorso: largh. ≥3,50 m, altezza ≥4,00 m, raggio di volta ≥13 m, pendenza ≤10%, carico ≥20 t
+- [ ] Accessibilità mezzi di soccorso: largh. ≥3,50 m, altezza ≥4,00 m, raggio ≥13 m, pendenza ≤10%, carico ≥20 t
 - [ ] Aree ammassamento mezzi di soccorso per gestione operativa maxi-emergenze
 - [ ] Viabilità dedicata mezzi di soccorso vs area manifestazione, senza interferenza con esodo occupanti
 
