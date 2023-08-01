@@ -2,18 +2,15 @@
 
 ```mermaid
 mindmap
-  root((Manifestazioni pubbliche))
-    Pubblico spettacolo
+  root((Manif. pubbliche))
     Non pubblico spettacolo
-```
-
-```mermaid
-mindmap
-  root((Pubblico spettacolo))
-    CPV
-    CCV
-    SCIA
-    Libero
+      Riunioni pubbliche art. 18 TULPS
+      Pratiche religiose art. 25 TULPS
+    Pubblico spettacolo
+      CPV
+      CCV
+      SCIA
+      Libero
 ```
 
 Per le  **manifestazioni pubbliche** sottoposte ad autorizzazione, l’organizzatore trasmette con congru anticipo al Comune l’istanza corredata dalla documentazione che indica le misure di sicurezza adottate.
@@ -31,11 +28,14 @@ mindmap
     Senza peculiari criticità
 ```
 
-Qualora il Comune rilevi **peculiari condizioni di criticità** (safety o security) connesse alla tipologia dell’evento, alla conformazione del luogo, al numero e alle caratteristiche dei partecipanti, il Sindaco o il Presidente della CPV informa la Prefettura.
+Qualora il Comune rilevi **peculiari condizioni di criticità** (safety o security) connesse alla tipologia dell’evento, alla conformazione del luogo, al numero e alle caratteristiche dei partecipanti tale da imporre valutazione coordinata, il Sindaco o il Presidente della CPV informa la Prefettura.
 
 La Prefettura acquisisce la documentazione. Se ne constata l'esigenza, sottopone l'argomento al COSP, allargato al Comandante VVF.
 
 Il COSP definisce il dispositivo di security e valuta quello di safety, eventualmente modificando le misure previste dall'organizzatore. A tal fine può riferirsi alle _linee guida_ allegate alla circolare e svolgere _ulteriori approfondimenti_, coinvolgendo tutti i soggetti.
+
+Qualora il Questore rilevi **peculiari condizioni di criticità** (safety o security) in riunioni pubbliche (art. 18 TULPS) o pratiche religiose (art. 25 TULPS), sottopone l'argomento al COSP, allargato al Comandante VVF.
+
 
 ## Linee guida manifestazioni pubbliche con criticità
 
