@@ -278,7 +278,7 @@ altro rappresentante del comune in cui trovasi il locale  o  impianto
 da visitare, che provvede avvalendosi  del  personale  specificamente
 indicato dall'ottavo comma dell'articolo 141-bis. 
 
-### Controlli con CPV completa 
+#### Controlli con CPV completa 
 
 Fuori dei casi di cui al comma precedente  e  di  cui  all'articolo
 141, secondo e terzo comma, la verifica da  parte  della  commissione
