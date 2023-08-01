@@ -302,8 +302,16 @@ degli spettatori o del pubblico partecipante ai giochi  superiori  ai
 livelli indicati con decreto del Ministro dell'interno,  di  concerto
 con il Ministro della sanita'. 
 
+### DM 19 agosto 1996
 
+> Si applica a **locali di pubblico spettacolo** (es. teatri, cinema, auditori, sale da ballo, circhi, ...) e **luoghi all’aperto**, ovvero luoghi ubicati in delimitati spazi all’aperto attrezzati con impianti appositamente
+destinati a spettacoli o intrattenimenti e **con strutture apposite per lo stazionamento del pubblico**
 
+### Codice PI RTV 15
+
+> Si applica a **attivita' di intrattenimento e di spettacolo  a  carattere  pubblico,**
+**svolte al chiuso o all'aperto** in  alternativa  al DM 19 agosto 1996, anche a carattere temporaneo.
+Sono esclusi i luoghi non delimitati e lo spettacolo viaggiante.
 
 ## Altro
 
