@@ -1,4 +1,4 @@
-> Vale per: tutte le commissioni, comprese commissioni provinciali e comunali di vigilanza
+> Vale per: tutte le commissioni, comprese commissioni provinciali e comunali di vigilanza, COSP per manifestazioni pubbliche
 
 ```mermaid
 flowchart TD
