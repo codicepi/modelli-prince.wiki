@@ -70,11 +70,15 @@ sportello unico per le  attivita'  produttive  o  ufficio  analogo.
 
 ### Art. 80 TULPS
 
-#### Istituzione CPV/CCV
+#### Istituzione CPV/CCV e _licenza di agibilità_
 
-L'autorità di pubblica sicurezza non può concedere la licenza per l'apertura di un teatro o di un luogo di pubblico spettacolo, prima di aver fatto verificare da una commissione tecnica la solidità e la sicurezza dell'edificio e l'esistenza di uscite pienamente adatte a sgombrarlo prontamente nel caso di incendio.
+Il **sindaco** non può concedere la licenza per l'apertura di un **teatro o di un luogo di pubblico spettacolo**, prima di aver fatto verificare da una commissione tecnica la solidità e la sicurezza dell'edificio e l'esistenza di uscite pienamente adatte a sgombrarlo prontamente nel caso di incendio.
 
 Le spese dell'ispezione e quelle per i servizi di prevenzione contro gli incendi sono a carico di chi domanda la licenza.
+
+> sindaco invece che questore (D.P.R. 24 luglio 1977, n. 616)
+
+> l'art. 3 del DM 18 marzo 1996 prevede la licenza di agibilità anche per gli impianti sportivi >100 p
 
 ### Art. 123 Regolamento TULPS
  
