@@ -19,22 +19,27 @@ attivo (es. ballo, giostre, ...)
 #### Art. 141. 
 
    Per l'applicazione dell'articolo  80  della  legge  sono  istituite
-commissioni di vigilanza aventi i seguenti compiti: 
+commissioni di vigilanza aventi i seguenti compiti:
+
     a) esprimere il parere sui progetti di nuovi teatri  e  di  altri
 locali o impianti  di  pubblico  spettacolo  e  trattenimento,  o  di
 sostanziali modificazioni a quelli esistenti; 
+
     b) verificare le condizioni  di  solidita',  di  sicurezza  e  di
 igiene dei locali stessi o degli impianti ed indicare le misure e  le
 cautele ritenute necessarie sia nell'interesse dell'igiene che  della
 prevenzione degli infortuni; 
+
     c) accertare  la  conformita'  alle  disposizioni  vigenti  e  la
 visibilita' delle scritte e degli avvisi per il  pubblico  prescritti
 per la sicurezza e per l'incolumita' pubblica; 
+
     d) accertare, ai sensi dell'articolo 4 del decreto legislativo  8
 gennaio 1998, n. 3, anche avvalendosi di personale tecnico  di  altre
 amministrazioni pubbliche, gli aspetti  tecnici  di  sicurezza  e  di
 igiene al fine della iscrizione nell'elenco  di  cui  all'articolo  4
 della legge 18 marzo 1968, n. 337; 
+
     e) controllare con frequenza che vengano osservate le norme e  le
 cautele  imposte  e  che  i  meccanismi   di   sicurezza   funzionino
 regolarmente,  suggerendo  all'autorita'  competente  gli   eventuali
