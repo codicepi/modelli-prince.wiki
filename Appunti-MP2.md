@@ -120,7 +120,7 @@ Gli accessi della commissione sono comunicati al  destinatario  del
 provvedimento finale, che puo' parteciparvi, anche  mediante  proprio
 rappresentante, e presentare memorie e documenti. 
  
-#### Sotto CCV per controlli
+#### Delega controlli
 
 Per l'esercizio del controllo di cui all'articolo 141, primo comma,
 lettera e),  il  presidente,  sentita  la  commissione,  individua  i
@@ -199,21 +199,26 @@ altro rappresentante del comune in cui trovasi il locale  o  impianto
 da visitare, che provvede avvalendosi  del  personale  specificamente
 indicato dall'ottavo comma dell'articolo 141-bis. 
 
-### CPV completa per altri controlli 
+### Controlli con CPV completa 
 
 Fuori dei casi di cui al comma precedente  e  di  cui  all'articolo
 141, secondo e terzo comma, la verifica da  parte  della  commissione
 provinciale di cui al presente articolo e' sempre prescritta: 
 
 a) nella  composizione  di  cui  al  primo  comma,  eventualmente
-integrata con gli esperti di cui  al  secondo  comma,  per  i  **locali**
-**cinematografici  o  teatrali  e  per  gli  spettacoli  viaggianti  di**
-**capienza superiore a 1.300 spettatori e per gli altri  locali  o  gli**
-**impianti con capienza superiore a 5.000 spettatori**; 
+integrata con gli esperti di cui  al  secondo  comma,  per
+
+- i  locali cinematografici  o  teatrali  e  per  gli  spettacoli  viaggianti  di capienza superiore a 1.300 spettatori
+
+- e per gli altri  locali o  gli impianti con capienza superiore a 5.000 spettatori; 
 
 b) con l'integrazione di cui all'articolo 141-bis,  terzo  comma,
-per i **parchi di divertimento e per le  attrezzature  da  divertimento**
-**meccaniche o elettromeccaniche** che comportano sollecitazioni  fisiche
+per
+
+- i parchi di divertimento e per le  attrezzature  da  divertimento
+meccaniche o elettromeccaniche
+
+che comportano sollecitazioni  fisiche
 degli spettatori o del pubblico partecipante ai giochi  superiori  ai
 livelli indicati con decreto del Ministro dell'interno,  di  concerto
 con il Ministro della sanita'. 
