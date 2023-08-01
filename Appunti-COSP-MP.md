@@ -50,3 +50,7 @@ Si applicano a manifestazioni pubbliche in luoghi all’aperto, non soggette a C
 - [ ] Individuazione aree di ammassamento mezzi di soccorso per gestione operativa maxi-emergenze
 - [ ] Viabilità dedicata mezzi di soccorso vs area manifestazione senza interferire con esodo occupanti
 
+### Percorsi accesso e deflusso pubblico
+
+- [ ] Percorsi accesso e deflusso pubblico idonei per esodo _oppure_ sistema d'esodo indipendente da tali percorsi
+
