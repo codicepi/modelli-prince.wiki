@@ -54,7 +54,7 @@ architetti  o  nell'albo  dei  periti  industriali  o  nell'albo  dei
 geometri che attesta la rispondenza del locale o  dell'impianto  alle
 regole tecniche stabilite con decreto del Ministro dell'interno. 
 
-#### Il parere e sop CPV/CCV vale due anni
+#### Parere e sop CPV/CCV valgono due anni
 
 Salvo quanto previsto dagli articoli 141-bis e 142 per l'esercizio
 dei controlli di cui al primo comma,  lettera  e),  e  salvo  che  la
