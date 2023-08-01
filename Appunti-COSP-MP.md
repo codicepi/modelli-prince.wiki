@@ -47,11 +47,11 @@ Si applicano a manifestazioni pubbliche in luoghi all’aperto, non soggette a C
 ### Requisiti di accesso all'area
 
 - [ ] Accessibilità mezzi di soccorso
-  - [ ] larghezza ≥3,50 m
-  - [ ] altezza ≥4,00 m
-  - [ ] raggio di volta ≥13 m
-  - [ ] pendenza ≤10%
-  - [ ] carico ≥20 t
+  - [ ] Larghezza ≥3,50 m
+  - [ ] Altezza ≥4,00 m
+  - [ ] Raggio di volta ≥13 m
+  - [ ] Pendenza ≤10%
+  - [ ] Carico ≥20 t
 - [ ] Individuazione aree di ammassamento mezzi di soccorso per gestione operativa maxi-emergenze
 - [ ] Viabilità dedicata mezzi di soccorso vs area manifestazione senza interferire con esodo occupanti
 
@@ -64,11 +64,12 @@ Si applicano a manifestazioni pubbliche in luoghi all’aperto, non soggette a C
 - [ ] Definita capienza max
 - [ ] Densità affollamento ≤2 p/m²
 - [ ] Capacità di deflusso percorsi ≤250 p/modulo
-- [ ] Numero varchi e vie di allontanamento, ragionevolmente contrapposti, ≥3
+- [ ] Numero varchi e vie di allontanamento ≥3 e ragionevolmente contrapposti
 - [ ] Larghezza minima varchi e vie di allontanamento ≥2,40 m
-- [ ] Controllo degli accessi alle aree delimitate dell’evento, anche se di libero accesso (es. tramite titolo di accesso gratuito, contapersone, ...)
+- [ ] Controllo accessi ad aree delimitate dell’evento, anche se libero accesso (es. tramite titolo di accesso gratuito, contapersone, ...)
 
 ### Suddivisione in settori
 
-- [ ] Per affollamento >10000 p, suddivisione in settori
-  - [ ] Per affollamento ≤20000 p, 2 settori
+- [ ] Per affollamento >10000 p suddivisione in settori
+  - [ ] Se ≤20000 p, suddivisione ≥2 settori
+  - [ ] Se >20000 p, suddivisione ≥3 settori
