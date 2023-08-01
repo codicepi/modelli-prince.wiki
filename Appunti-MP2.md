@@ -19,7 +19,7 @@ attivo (es. ballo, giostre, ...)
 Per l'applicazione dell'articolo  80  della  legge  sono  istituite
 commissioni di vigilanza aventi i seguenti compiti:
 
-a) esprimere il **parere sui progetti** di nuovi teatri  e  di  altri
+a) **esprimere il parere sui progetti** di nuovi teatri  e  di  altri
 locali o impianti  di  pubblico  spettacolo  e  trattenimento,  o  di
 sostanziali modificazioni a quelli esistenti; 
 
@@ -38,12 +38,12 @@ amministrazioni pubbliche, gli aspetti  tecnici  di  sicurezza  e  di
 igiene al fine della iscrizione nell'elenco  di  cui  all'articolo  4
 della legge 18 marzo 1968, n. 337; 
 
-e) **controllare** con frequenza che vengano osservate le norme e  le
+e) **controllare con frequenza** che vengano osservate le norme e  le
 cautele  imposte  e  che  i  meccanismi   di   sicurezza   funzionino
 regolarmente,  suggerendo  all'autorita'  competente  gli   eventuali
 provvedimenti. 
  
-#### Relazione tecnica invece di CPV/CCV
+#### Relazione tecnica invece di CPV/CCV <200 p
 
 Per i locali  e  gli  impianti  con  **capienza  complessiva  pari  o**
 **inferiore  a  200  persone**  il  parere,  le  verifiche   e   gli
@@ -54,7 +54,7 @@ architetti  o  nell'albo  dei  periti  industriali  o  nell'albo  dei
 geometri che attesta la rispondenza del locale o  dell'impianto  alle
 regole tecniche stabilite con decreto del Ministro dell'interno. 
 
-#### Il parere CPV/CCV vale due anni
+#### Il parere e sop CPV/CCV vale due anni
 
 Salvo quanto previsto dagli articoli 141-bis e 142 per l'esercizio
 dei controlli di cui al primo comma,  lettera  e),  e  salvo  che  la
@@ -68,7 +68,7 @@ l'agibilita' in data non anteriore a due anni.
 
 ### Art. 141-bis  Regolamento TULPS
 
-#### CCV
+#### Composizione CCV
  
 Salvo  quanto  previsto  dall'articolo  142,  la  commissione  di
 vigilanza e' comunale e le relative funzioni  possono  essere  svolte
@@ -110,7 +110,9 @@ alle disposizioni del relativo regolamento di attuazione.
  
 Per ogni componente della commissione possono essere previsti uno o
 piu' supplenti. 
- 
+
+#### Modalità
+
 Il parere della commissione e' dato  per  iscritto  e  deve  essere
 adottato con l'intervento di tutti i componenti. 
  
@@ -129,14 +131,16 @@ delegato, o, in mancanza, altro tecnico del luogo.
 
 ### Art. 142   Regolamento TULPS
 
-#### CPV, eccezione della CCV
+#### Competenza CPV (cinema, teatri, circhi >1300 p o altri > 5000 p)
 
 Relativamente ai locali  o  agli  impianti  indicati  nel  presente
 articolo e quando la commissione comunale non e' istituita o  le  sue
 funzioni non sono esercitate in forma associata, ai compiti di cui al
 primo comma dell'articolo 141 provvede la commissione provinciale  di
 vigilanza.
- 
+
+#### Composizione CPV
+
 La commissione provinciale di vigilanza e' nominata ogni  tre  anni
 dal prefetto ed e' composta: 
 
@@ -178,14 +182,16 @@ appartenente  all'ufficio  o  comando  di  polizia   competente   per
 territorio e l'ingegnere con funzioni del genio  civile  puo'  essere
 sostituito dal dirigente dell'ufficio tecnico comunale o  da  un  suo
 delegato. 
- 
+
+#### Modalità
+
 Il parere della commissione o della sezione e' dato per iscritto  e
 deve essere adottato con l'intervento di tutti i componenti. 
 
 Si  osservano  le  disposizioni  dei   commi   quarto   e   settimo
 dell'articolo 141-bis. 
 
-#### Sotto CPV per controlli lettera e)
+#### Delega controlli
  
 Per l'esercizio del controllo di cui all'articolo 141, primo comma,
 lettera e), la commissione provinciale puo'  delegare  il  sindaco  o
@@ -193,8 +199,8 @@ altro rappresentante del comune in cui trovasi il locale  o  impianto
 da visitare, che provvede avvalendosi  del  personale  specificamente
 indicato dall'ottavo comma dell'articolo 141-bis. 
 
-### CPV completa per controlli 
- 
+### CPV completa per altri controlli 
+
 Fuori dei casi di cui al comma precedente  e  di  cui  all'articolo
 141, secondo e terzo comma, la verifica da  parte  della  commissione
 provinciale di cui al presente articolo e' sempre prescritta: 
@@ -212,35 +218,8 @@ degli spettatori o del pubblico partecipante ai giochi  superiori  ai
 livelli indicati con decreto del Ministro dell'interno,  di  concerto
 con il Ministro della sanita'. 
 
-#### Art. 143. 
- 
-  Il progetto per la costruzione o la sostanziale rinnovazione di  un
-teatro o di un locale di pubblico spettacolo deve  essere  presentato
-al Prefetto per l'approvazione. 
- 
-  Il Prefetto decide sentita la Commissione di vigilanza e  osservate
-le norme dei Regi decreti-legge 3 febbraio 1936-XIV,  n.  419,  e  10
-settembre 1936-XIV, n. 1916. 
 
-#### Art. 144. 
- 
-  Sono a carico  del  conduttore  del  locale  destinato  a  pubblico
-spettacolo le spese  per  la  prima  ispezione  e  per  le  eventuali
-ispezioni straordinarie richieste dall'autorita' o dall'interessato. 
- 
-  Nessun compenso e' invece dovuto ai membri della Commissione per la
-vigilanza da esercitarsi a norma dell'((articolo  141,  primo  comma,
-lettera e) )) del presente regolamento. 
 
-#### Art. 145. 
- 
-  Tutte le uscite dei locali di pubblico  spettacolo  devono  essere,
-durante la rappresentazione, libere da impedimenti e  aperte,  oppure
-chiuse in modo che ognuno possa aprirne agevolmente le porte. 
- 
-  Le porte devono essere costruite in modo  da  poter  essere  aperte
-verso l'esterno o, nei casi in  cui  sia  ammesso  dalla  Commissione
-provinciale di vigilanza, in ambo i sensi (a vento). 
 
 ## Altro
 
