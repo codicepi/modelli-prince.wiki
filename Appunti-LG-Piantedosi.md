@@ -37,22 +37,22 @@ Per le altre sono riferimento.
 
 - [ ] Piano emergenza in esito a valutazione dei rischi, secondo caratteristiche del sito e tipo di evento, con:
   - [ ] azioni di risposta a eventi incidentali ipotizzati nella valutazione dei rischi
-  - [ ] procedure evacuazione manifestazione, comprensive di designazione personale addetto a instradamento della folla
-  - [ ] disposizioni per richiedere soccorso pubblico e fornire relative informazioni
-  - [ ] sistemi _eventualmente_ disponibili per comunicazione tra soccorso pubblico e organizzatore
+  - [ ] procedure evacuazione manifestazione, compresa designazione operatori instradamento della folla
+  - [ ] disposizioni richiesta soccorso pubblico e informazioni da comunicare
+  - [ ] _eventuali_ sistemi di comunicazione tra soccorso pubblico e organizzatore
   - [ ] misure assistenza a diversamente abili
 - [ ] Classificazione scenari incidentali per competenza soccorso pubblico
-- [ ] Comunicazione al pubblico preventiva, contestuale e finale del piano emergenza su:
+- [ ] Comunicazione al pubblico _preventiva, contestuale e finale_ del piano emergenza su:
   - [ ] percorsi di allontanamento
   - [ ] procedure operative
   - [ ] operatori gestione dell’emergenza
-- [ ] Comunicazione al pubblico in tempo reale durante emergenza su comportamenti da adottare
+- [ ] Comunicazione al pubblico _in tempo reale durante emergenza_ su comportamenti da adottare
 - [ ] Sistema di diffusione sonora:
-  - [ ] alimentazione elettrica di sicurezza
+  - [ ] con alimentazione elettrica di sicurezza
   - [ ] udibile da tutta la manifestazione
-  - [ ] congruo numero di postazioni per comunicazioni di emergenza
+  - [ ] con congruo numero di postazioni per comunicazioni di emergenza
 - [ ] Centro coordinamento per la gestione della sicurezza
-- [ ] Segnaletica di sicurezza (es. ostacoli, varchi, ...), visibile da tutta la manifestazione (es. alta, retroilluminata, ...)
+- [ ] Segnaletica di sicurezza visibile da tutta la manifestazione (es. posizione elevata, illuminazione di sicurezza, ...)
 
 ## Operatori di sicurezza
 
