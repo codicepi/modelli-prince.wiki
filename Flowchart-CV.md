@@ -61,7 +61,7 @@ Le commissioni cui partecipiamo sono:
 | Nome | Descrizione | Legge | Link |
 | :--- | :--- | :--- | :--- |
 | CPV, CCV | Commissione provinciale e comunale di vigilanza pubblico spettacolo | TULPS e suo regolamento attuativo | [TULPS](http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1931-06-18;773!vig=2023-02-21), [Regolamento TULPS](http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1940-05-06;635) |
-| COSP per MP | Comitato provinciale ordine e sicurezza pubblica per manifestazioni pubbliche | Circolare MI n.11001/1/110/(10) cd. Piantedosi | [Link](https://www.interno.gov.it/sites/default/files/circolare_safety_security_septiescon_linee.pdf), [Appunti](Appunti-COSP-per-manifestazioni-pubbliche) |
+| COSP per MP | Comitato provinciale ordine e sicurezza pubblica per manifestazioni pubbliche | Circolare MI n.11001/1/110/(10) cd. Piantedosi | [Link](https://www.interno.gov.it/sites/default/files/circolare_safety_security_septiescon_linee.pdf), [Appunti](Appunti-COSP-MP) |
 | CTTSE    | Commissione tecnica territoriale in materia di sostanze esplodenti | DLgs 119/2014 | [Link](https://www.poliziadistato.it/statics/24/2022.02.15_linee-guida-concernenti-il-funzionamento-della-commissione-tecnica-territoriale-in-materia-di-sostanze-esplodenti.pdf) |
 | Carburanti | Commissione comunale collaudo impianti carburante | Leggi regionali | |
 | Depositi costieri | Commissione collaudo stabilimenti, distributori e depositi costieri carburanti | Regolamento esecuzione codice navigazione art. 48 e 49 | [link](http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1952-02-15;328) |
