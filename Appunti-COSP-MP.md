@@ -1,9 +1,12 @@
 ## Definizioni
 
 **luogo pubblico**: spazio a cui chiunque può accedere senza alcuna limitazione (es. strade, piazze, ...)
+
 **luogo aperto al pubblico**: spazio, anche di proprietà privata, a cui può accedere chiunque, ma a particolari condizioni imposte da chi ha in disponibilità il luogo
+
 **spettacolo**: forme di divertimento cui il pubblico assiste in modo passivo
 (es. rappresentazione teatrale, cinematografica, ...)
+
 **trattenimento**: forme di divertimento cui il pubblico partecipa in modo
 attivo (es. ballo, ...)
 
