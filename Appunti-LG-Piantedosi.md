@@ -3,12 +3,7 @@ Per le altre sono riferimento.
 
 ## Requisiti di accesso all'area
 
-- [ ] Accessibilità mezzi di soccorso:
-  - [ ] Larghezza ≥3,50 m
-  - [ ] Altezza ≥4,00 m
-  - [ ] Raggio di volta ≥13 m
-  - [ ] Pendenza ≤10%
-  - [ ] Carico ≥20 t
+- [ ] Accessibilità mezzi di soccorso: larghezza ≥3,50 m, altezza ≥4,00 m, raggio di volta ≥13 m, pendenza ≤10%, carico ≥20 t
 - [ ] Aree ammassamento mezzi di soccorso per gestione operativa maxi-emergenze
 - [ ] Viabilità dedicata mezzi di soccorso vs area manifestazione, senza interferenza con esodo occupanti
 
@@ -18,21 +13,19 @@ Per le altre sono riferimento.
 
 ## Capienza area manifestazione
 
-- [ ] Definita capienza max, con:
-  - [ ] densità affollamento ≤2 p/m²
-  - [ ] capacità di deflusso percorsi ≤250 p/modulo
+- [ ] Definita capienza max, con densità affollamento ≤2 p/m² e capacità di deflusso percorsi ≤250 p/modulo
 - [ ] Numero varchi e vie di allontanamento ≥3 e ragionevolmente contrapposti
 - [ ] Larghezza varchi e vie di allontanamento ≥2,40 m
-- [ ] Controllo accessi ad aree delimitate dell’evento (es. tramite titolo di accesso gratuito, contapersone, ...), anche se libero accesso
+- [ ] Controllo accessi ad aree delimitate dell’evento, anche se di libero accesso
 
 ## Suddivisione in settori
 
 - [ ] Se affollamento >10000 p suddivisione in settori:
   - [ ] per affollamento ≤20000 p, suddivisione ≥2 settori
   - [ ] per affollamento >20000 p, suddivisione ≥3 settori
-  - [ ] separati mediante spazi liberi da pubblico ed automezzi non in emergenza con larghezza ≥5 m
+  - [ ] separati mediante spazi liberi con larghezza ≥5 m
   - [ ] con attraversamenti presidiati ogni 10 m
-- [ ] Se settori con separazioni mobili, resistenza >300 N/m per evitare caduta e calpestamento persone a seguito di ribaltamento
+- [ ] Se settori con separazioni mobili, resistenza a pressione >300 N/m per evitare caduta e calpestamento persone a seguito di ribaltamento
 
 ## Protezione antincendio
 
@@ -49,9 +42,9 @@ Per le altre sono riferimento.
   - [ ] sistemi _eventualmente_ disponibili per comunicazione tra soccorso pubblico e organizzatore
   - [ ] misure assistenza a diversamente abili
 - [ ] Classificazione scenari incidentali per competenza soccorso pubblico
-- [ ] Comunicazione al pubblico preventiva, contestuale e finale del piano d’emergenza su:
+- [ ] Comunicazione al pubblico preventiva, contestuale e finale del piano emergenza su:
   - [ ] percorsi di allontanamento
-  - [ ] procedure operative predisposte per l’evento
+  - [ ] procedure operative
   - [ ] operatori gestione dell’emergenza
 - [ ] Comunicazione al pubblico in tempo reale durante emergenza su comportamenti da adottare
 - [ ] Sistema di diffusione sonora:
@@ -67,14 +60,14 @@ Per le altre sono riferimento.
   - [ ] numero ≥1/250 occupanti
   - [ ] numero coordinatori di funzione operatori ≥1/20 operatori
 - [ ] Operatori antincendio, formati addetti antincendio DM 2.9.2021:
-  - [ ] numero congruo con valutazione rischi e piano emergenza
+  - [ ] numero congruo per valutazione rischi e piano emergenza
 
 ## Manifestazioni dinamiche in spazi non delimitati
 
 Si intendono manifestazioni in cui non è presente un unico punto di convergenza
 e di stazionamento dei partecipanti
 
-- [ ] Divieto detenzione nel singolo banco o autonegozio di GPL >75 kg.
+- [ ] Divieto detenzione nel singolo banco o autonegozio di GPL >75 kg
 - [ ] Distanza di sicurezza ≥3 m tra banchi o autonegozi che impiegano GPL
 - [ ] Impianti elettrici e utilizzatori di liquidi o gas combustibili a regola d'arte, con dichiarazione di conformità
 - [ ] Estintori portatili 1/100 m² area coperta ed utilizzata
