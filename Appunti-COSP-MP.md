@@ -1,14 +1,15 @@
-
 ## Procedura autorizzativa
 
-Per le  **manifestazioni pubbliche** sottoposte ad autorizzazione, l’organizzatore trasmette con congru anticipo al Comune l’istanza corredata dalla documentazione che indica le misure di sicurezza adottate.
+Per le  **manifestazioni pubbliche** sottoposte ad autorizzazione,
+l’organizzatore trasmette con congruo anticipo al Comune l’istanza,
+corredata dalla documentazione che indica le misure di sicurezza adottate.
 
 ```mermaid
 mindmap
-  root((Manif. pubbliche))
+  root((Manif pubbliche))
     Non pubblico spettacolo
-      Riunioni pubbliche art. 18 TULPS
-      Pratiche religiose art. 25 TULPS
+      Riunioni pubbliche art 18 TULPS
+      Pratiche religiose art 25 TULPS
     Pubblico spettacolo
       CPV
       CCV
@@ -16,10 +17,10 @@ mindmap
       Libero
 ```
 
-
 Per rilasciare l'autorizzazione, il Comune:
 
-* se manifestazione pubblica tratta eventi di **pubblico spettacolo**, acquisisce il preventivo parere della CPV o della CCV (art. 80 del TULPS)
+* se manifestazione pubblica tratta eventi di **pubblico spettacolo**,
+acquisisce il preventivo parere della CPV o della CCV (art. 80 del TULPS)
 
 * negli altri casi, può procedere direttamente.
 
@@ -40,4 +41,12 @@ Qualora il Questore rilevi **peculiari condizioni di criticità** (safety o secu
 
 
 ## Linee guida manifestazioni pubbliche con criticità
+
+Si applicano a manifestazioni pubbliche in luoghi all’aperto, non soggette a CPV o CCV.
+
+### Requisiti di accesso all'area
+
+- [ ] Accessibilità mezzi di soccorso: larghezza 3.50 m, altezza libera 4.00 m, raggio di volta 13 m, pendenza <10%, carico 20 t.
+- [ ] Individuazione aree di ammassamento mezzi di soccorso per gestione operativa maxi-emergenze
+- [ ] Viabilità dedicata mezzi di soccorso vs area manifestazione senza interferire con esodo occupanti
 
