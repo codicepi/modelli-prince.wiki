@@ -61,4 +61,9 @@ Si applicano a manifestazioni pubbliche in luoghi all’aperto, non soggette a C
 - [ ] Capacità di deflusso percorsi ≤250 p/modulo
 - [ ] Numero varchi e vie di allontanamento, ragionevolmente contrapposti, ≥3
 - [ ] Larghezza minima varchi e vie di allontanamento ≥2,40 m
-- [ ] Controllo degli accessi alle aree delimitate dell’evento (anche se di libero accesso, es. emissione di titolo di accesso gratuito ovvero con contapersone).
+- [ ] Controllo degli accessi alle aree delimitate dell’evento, anche se di libero accesso (es. tramite titolo di accesso gratuito, contapersone, ...)
+
+### Suddivisione in settori
+
+- [ ] Per affollamento >10000 p, suddivisione in settori
+  - [ ] Per affollamento ≤20000 p, 2 settori
