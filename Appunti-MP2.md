@@ -68,6 +68,21 @@ sportello unico per le  attivita'  produttive  o  ufficio  analogo.
 
 > sindaco invece che questore (D.P.R. 24 luglio 1977, n. 616)
 
+### Art. 80 TULPS
+
+#### Istituzione CPV/CCV
+
+L'autorità di pubblica sicurezza non può concedere la licenza per l'apertura di un teatro o di un luogo di pubblico spettacolo, prima di aver fatto verificare da una commissione tecnica la solidità e la sicurezza dell'edificio e l'esistenza di uscite pienamente adatte a sgombrarlo prontamente nel caso di incendio.
+
+Le spese dell'ispezione e quelle per i servizi di prevenzione contro gli incendi sono a carico di chi domanda la licenza.
+
+### Art. 123 Regolamento TULPS
+ 
+Chi  intende  promuovere  manifestazioni  sportive,  con  carattere
+educativo, esclusa qualsiasi finalita' di lucro  o  di  speculazione,
+deve darne avviso all'autorita' locale di P.  S.  almeno  tre  giorni
+prima di quello fissato per la manifestazione.
+
 ### Art. 141 Regolamento TULPS
 
 #### Compiti CPV/CCV
