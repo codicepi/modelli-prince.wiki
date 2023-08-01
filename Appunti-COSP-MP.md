@@ -106,4 +106,20 @@ Si applicano a manifestazioni pubbliche in luoghi all’aperto, non soggette a C
 - [ ] Centro coordinamento per la gestione della sicurezza
 - [ ] Segnaletica di sicurezza (es. ostacoli, varchi, ...), visibile da tutta la manifestazione
 
+### Operatori di sicurezza
 
+- [ ] Operatori per assistenza esodo, instradamento e monitoraggio evento: iscritti ad Associazioni di PC, FFOO FFAA VVUU VVF 118 idonei in quiescenza _oppure_ altri operatori formati
+  - [ ] numero operatori ≥1/250 occupanti
+  - [ ] numero coordinatori di funzione operatori ≥1/20 operatori
+- [ ] Operatori antincendio: addetti antincendio DM 2.9.2021
+  - [ ] numero operatori antincendio confruo con valutazione rischi e piano emergenza
+
+### Manifestazioni dinamiche in spazi non delimitati
+
+Si intendono manifestazioni in cui non è presente un unico punto di convergenza
+e di stazionamento dei partecipanti
+
+- [ ] Divieto detenzione nel singolo banco o autonegozio di GPL >75 kg.
+- [ ] Distanza di sicurezza ≥3 m tra banchi o autonegozi che impiegano GPL
+- [ ] Impianti elettrici e utilizzatori di liquidi o gas combustibili a regola d'arte, con dichiarazione di conformità
+- [ ] Estintori portatili 1/100 m² area coperta ed utilizzata
