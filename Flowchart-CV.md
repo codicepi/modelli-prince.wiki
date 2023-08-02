@@ -15,7 +15,7 @@ classDef grigio fill:#e6e6e6  %% neutro
 ricevi["OC: Ricevi"]:::verde
 verifica["OC: Verifica formale"]:::verde 
 assegna["RC: Assegna AC"]:::verde
-chiedi_regolariz["OC: [1] Chiedi regolariz.\nCV10_REG,\nse CCV LPS CV11_REG,\nse CVV sport CV12_REG,\nse CPOSP CV13_REG"]:::giallo
+chiedi_regolariz["OC: [1] Chiedi regolariz.\nCV10_REG,\nse CCV LPS CV11_REG,\nse CVV sport CV12_REG,\nse CPOSP manif pubbl CV13_REG"]:::giallo
 annulla["OC: Annulla"]:::rosso
 
 %% links
