@@ -219,7 +219,9 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | Sigla | Descrizione | Modulo | Associa tipi di richiesta |
 | :---  | :--- | :--- | :--- |
 | CV10_REG | CV10 Regolarizzazione | Prevenzione | Tutte le commissioni tranne pubblico spett. e radiogene |
-| CV11_REG | CV11 Regolarizzazione pubblico spettacolo | Prevenzione | Commissione pubblico spettacolo |
+| CV11_REG | CV11 Regolarizzazione CCV pubblico spettacolo | Prevenzione | Commissione pubblico spettacolo |
+| CV12_REG | CV11 Regolarizzazione CCV impianti sportivi | Prevenzione | Commissione pubblico spettacolo |
+| CV11_REG | CV11 Regolarizzazione CPOSP manifestazioni pubbliche | Prevenzione | Commissione di altro tipo  |
 
 
 ## Modelli NR
