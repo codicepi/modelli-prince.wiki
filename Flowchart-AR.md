@@ -1,4 +1,4 @@
-> Vale per: archiviazione pratica.
+> Vale per: archiviazione attività o pratica. Si usa anche per le richieste informali di sospensione.
 
 ```mermaid
 flowchart TD
