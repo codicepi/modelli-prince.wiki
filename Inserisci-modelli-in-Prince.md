@@ -222,6 +222,7 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | CV11_REG | CV11 Regolarizzazione CCV pubblico spettacolo | Prevenzione | Commissione pubblico spettacolo |
 | CV12_REG | CV11 Regolarizzazione CCV impianti sportivi | Prevenzione | Commissione pubblico spettacolo |
 | CV13_REG | CV11 Regolarizzazione CPOSP manifestazioni pubbliche | Prevenzione | Commissione di altro tipo  |
+| CV15_RIN | CV15 Rinvio | Prevenzione | Tutte le commissioni |
 
 
 ## Modelli NR
