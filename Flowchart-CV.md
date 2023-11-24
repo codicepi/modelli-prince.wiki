@@ -13,6 +13,7 @@ classDef grigio fill:#e6e6e6  %% neutro
 
 %% boxes
 ricevi["OC: Ricevi"]:::verde
+rinvio["AC: Rinvio\nCV15_RIN"]:::bianco
 verifica["OC: Verifica formale"]:::verde 
 assegna["RC: Assegna AC"]:::verde
 chiedi_regolariz["OC: [1] Chiedi regolariz.\nCV10_REG,\nse CCV LPS CV11_REG,\nse CVV sport CV12_REG,\nse CPOSP manif pubbl CV13_REG"]:::giallo
@@ -21,10 +22,9 @@ annulla["OC: Annulla"]:::rosso
 %% links
 subgraph formale[ ]
 ricevi --> verifica
+verifica -- "Indisponibili" --> rinvio
 verifica -- "Ok" ---> assegna
-verifica -- "Non\ncompetenti" --> chiedi_regolariz
-verifica -- "Soggetta\nsenza SCIA" --> chiedi_regolariz
-verifica -- "Irregolare" --> chiedi_regolariz
+verifica --"Irregolare" --> chiedi_regolariz
 chiedi_regolariz -- "Regolariz. ≤10gg" --> assegna
 chiedi_regolariz -- "Non regolariz." --> annulla
 end
@@ -34,15 +34,13 @@ valuta["AC: Valuta e partecipa"]:::verde
 esprimi_ndo["AC: Esprimi parere non dovuto\n(in commissione)"]:::bianco
 esprimi_favorevole["AC: Esprimi parere fav.\n(in commissione)"]:::verde
 esprimi_contrario["AC: Esprimi parere contr.\n(in commissione)"]:::rosso
-rinvio["AC: Rinvio\nCV15_RIN"]:::bianco
 
 %%links
 subgraph valutazione[ ]
 assegna --> valuta
-valuta -- "Non competenti" ---> esprimi_ndo
-valuta -- "Rinvio" ---> rinvio
-valuta -- "Ok" ---> esprimi_favorevole
-valuta -- "Negativo" ---> esprimi_contrario
+valuta -- "Non competenti" --> esprimi_ndo
+valuta -- "Ok" --> esprimi_favorevole
+valuta -- "Negativo" --> esprimi_contrario
 end
 ```
 
