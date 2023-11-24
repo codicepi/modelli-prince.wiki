@@ -13,6 +13,7 @@ classDef grigio fill:#e6e6e6  %% neutro
 
 %% boxes
 ricevi["OC: Ricevi"]:::verde
+rinvio["AC: Rinvio\nSV15_RIN"]:::bianco
 verifica["OC: Verifica formale"]:::verde 
 assegna["RC: Assegna AC"]:::verde
 chiedi_regolariz["OC: [1] Chiedi regolariz.\nCS10_REG"]:::giallo
@@ -21,8 +22,9 @@ annulla["OC: Annulla"]:::rosso
 %% links
 subgraph formale[ ]
 ricevi --> verifica
+verifica -- "Indisponibili" --> rinvio
 verifica -- "Ok" ---> assegna
-verifica -- "Irregolare\n(no attività, no VP, ...)" --> chiedi_regolariz
+verifica -- "Irregolare" --> chiedi_regolariz
 chiedi_regolariz -- "Non regolariz." --> annulla
 chiedi_regolariz -- "Regolariz. ≤10gg" --> assegna
 end
