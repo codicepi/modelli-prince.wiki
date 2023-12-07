@@ -147,6 +147,7 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 
 | Sigla | Descrizione | Modulo | Associa tipi di richiesta |
 | :---  | :--- | :--- | :--- |
+| AA00_RIC | AA00 Richiesta accesso atti | Prevenzione | Accesso agli atti, accesso alla pratica |
 | AA10_REG | AA10 Regolarizzazione | Prevenzione | Accesso agli atti, accesso alla pratica |
 | AA70_FAV | AA70 Accesso consentito | Prevenzione | Accesso agli atti, accesso alla pratica |
 | AA80_PRE | AA80 Notifica controinteressati | Prevenzione | Accesso agli atti, accesso alla pratica |
