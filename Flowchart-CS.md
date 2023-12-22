@@ -13,7 +13,7 @@ classDef grigio fill:#e6e6e6  %% neutro
 
 %% boxes
 ricevi["OC: Ricevi"]:::verde
-rinvio["AC: Rinvio\nSV15_RIN"]:::bianco
+rinvio["AC: Rinvio\nCS15_RIN"]:::bianco
 verifica["OC: Verifica formale"]:::verde 
 assegna["RC: Assegna AC"]:::verde
 chiedi_regolariz["OC: [1] Chiedi regolariz.\nCS10_REG"]:::giallo
