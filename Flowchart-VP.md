@@ -1,4 +1,4 @@
-> :information_source: Vale per: valutazione progetto, nulla osta di fattibilità, verifiche in corso d'opera.
+> :information_source: Vale per valutazione progetto, nulla osta di fattibilità, verifiche in corso d'opera, parere art. 33 legge 1974 (parere ferrovia), valutazione compatibilità elettrodotti.
 
 ```mermaid
 flowchart TD
