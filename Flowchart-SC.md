@@ -34,6 +34,7 @@ chiedi_adeguamento["AC: Richiedi adeguamento\nSC80_ADE"]:::giallo
 valuta_adeguamento["AC: Valuta adeguamento"]:::giallo
 esprimi_mu["AC: Esprimi misure urgenti\nSC90_INE"]:::rosso
 procedura_758>"AC: 758/CNR"]:::rosso
+esprimi_cessata["AC: Comunica cessata\nSC95_CES"]:::rosso
 
 %% links
 subgraph valutazione[ ]
@@ -47,6 +48,8 @@ valuta_adeguamento -- "Ok" --> esprimi_vvt
 valuta_adeguamento -- "Negativo" --> esprimi_mu
 sop -- "Negativo" ----> esprimi_mu
 sop -- "Reato" --- procedura_758 --> esprimi_mu
+sop -- "Cessata" ----> esprimi_cessata
+
 end
 ```
 
