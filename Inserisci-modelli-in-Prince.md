@@ -135,6 +135,7 @@ Per questi modelli devono essere inserite le seguenti informazioni:
 | SC70_VVT | SC70 VVT/CPI | Prevenzione | SCIA, SCIA GPL, controllo a campione a seguito di rinnovo, rinnovo GPL, rinnovo periodico |
 | SC80_ADE | SC80 Adeguamento | Prevenzione | SCIA, SCIA GPL, controllo a campione a seguito di rinnovo, rinnovo GPL, rinnovo periodico |
 | SC90_INE | SC90 Inefficace e misure urgenti | Prevenzione | SCIA, SCIA GPL, controllo a campione a seguito di rinnovo, rinnovo GPL, rinnovo periodico |
+| SC95_CES | SC95 Cessata | Prevenzione | SCIA, SCIA GPL, controllo a campione a seguito di rinnovo, rinnovo GPL, rinnovo periodico |
 
 Per questi modelli esiste anche la variante SUAP, che deve essere inserita come specificato [sopra](#Modelli-VP).
 
