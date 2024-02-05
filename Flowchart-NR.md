@@ -1,5 +1,7 @@
 > Vale per: parere sorgenti radiogene
 
+> Ogni richiesta della Prefettura è registrata  e trattata come nuova richiesta
+
 ```mermaid
 flowchart TD
 
