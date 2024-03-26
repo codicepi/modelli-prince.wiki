@@ -13,19 +13,19 @@ classDef grigio fill:#e6e6e6  %% neutro
 
 %% boxes
 ricevi["OC: Ricevi"]:::verde
-verifica["OC: Verifica formale"]:::verde 
+verifica["OC: Verifica formale"]:::verde
+ricevuta["Avvia procedimento\nRIC_VP_DC [auto]"]:::verde
 assegna["RC: Assegna AC"]:::verde
-avvia["OC: Avvia procedimento\nVP20_AVV"]:::verde
 chiedi_regolariz["OC: [1] Chiedi regolariz.\nVP10_REG"]:::giallo
 annulla["OC: Annulla"]:::rosso
 
 %% links
 subgraph formale[ ]
 ricevi --> verifica
-verifica -- "Ok" ---> assegna
-assegna --> avvia
+verifica -- "Ok" ---> ricevuta
+ricevuta --> assegna
 verifica -- "Irregolare" --> chiedi_regolariz
-chiedi_regolariz -- "Regolariz. ≤10gg" --> assegna
+chiedi_regolariz -- "Regolariz. ≤10gg" --> ricevuta
 chiedi_regolariz -- "Non regolariz." --> annulla
 end
 
@@ -39,7 +39,7 @@ esprimi_contrario["AC: Esprimi parere contr. ≤60gg\nVP90_CON"]:::rosso
 
 %%links
 subgraph valutazione[ ]
-avvia --> valuta
+assegna --> valuta
 valuta -- "Ok" --> esprimi_favorevole
 valuta -- "Incompleto" --> chiedi_integrazioni
 valuta -- "Negativo\no non dovuta" --> preavvisa
@@ -61,3 +61,4 @@ end
 | RR | Responsabile ufficio Direzione regionale |
 | AR | Addetto Direzione regionale |
 | [1] | Ammesso una sola volta |
+| [auto] | Modello automatico |
