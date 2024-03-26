@@ -13,19 +13,19 @@ classDef grigio fill:#e6e6e6  %% neutro
 
 %% boxes Comando (valutaz formale)
 ricevi["OC: Ricevi"]:::verde
-verifica["OC: Verifica formale"]:::verde 
+verifica["OC: Verifica formale"]:::verde
+ricevuta["Avvia procedimento\nRIC_VP_DC [auto]"]:::verde
 assegna["RC: Assegna AC"]:::verde
-avvia["OC: Avvia procedimento\nDC20_AVV"]:::verde
 chiedi_regolariz["OC: Chiedi regolariz.\nDC10_REG"]:::giallo
 annulla["OC: Annulla istanza"]:::rosso
 
 %% links
 subgraph formale[ ]
 ricevi --> verifica
-verifica -- "Ok" ---> assegna
-assegna --> avvia
+verifica -- "Ok" ---> ricevuta
+ricevuta --> assegna
 verifica -- "Irregolare" --> chiedi_regolariz
-chiedi_regolariz -- "Regolariz. ≤10gg" --> assegna
+chiedi_regolariz -- "Regolariz. ≤10gg" --> ricevuta
 chiedi_regolariz -- "Non regolariz." --> annulla
 end
 
@@ -37,7 +37,7 @@ esprimi_contr_deroga["AC: Parere contr. deroga ≤30gg\nDC50_PCON"]:::rosso
 
 %%links
 subgraph valutazione_deroga_comando[ ]
-avvia --> valuta_deroga
+assegna --> valuta_deroga
 valuta_deroga -- "Ok" ---> esprimi_fav_deroga
 valuta_deroga -- "Incompleta" --> chiedi_integrazioni
 valuta_deroga -- "Negativo\no non dovuta" --> esprimi_contr_deroga
@@ -109,5 +109,5 @@ end
 | OR | Operatore Direzione regionale |
 | RR | Responsabile ufficio Direzione regionale |
 | AR | Addetto Direzione regionale |
-| CTR | Comitato tecnico regionale |
 | [1] | Ammesso una sola volta |
+| [auto] | Modello automatico |
