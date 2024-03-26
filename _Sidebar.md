@@ -2,7 +2,7 @@
 
 ### Installazione
 
-* [Inserisci questi modelli in PRINCE](inserisci-modelli-in-prince)
+* [Inserisci modelli lettera in PRINCE](inserisci-modelli-in-prince)
 * [Inserisci modelli di ricevuta in PRINCE](inserisci-modelli-di-ricevuta-in-prince) :wrench:
 * [Crea nuovo modello lettera](Crea-nuovo-modello-lettera) :wrench:
 
