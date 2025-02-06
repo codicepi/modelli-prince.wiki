@@ -1,4 +1,4 @@
-> Vale per: valutazione progetto, nulla osta di fattibilità, verifiche in corso d'opera, parere art. 33 legge 1974 (parere ferrovia), valutazione compatibilità elettrodotti (circolare DCPST n. 3300 del 6.3.19) FIXME.
+> Vale per: valutazione progetto, nulla osta di fattibilità, verifiche in corso d'opera, parere art. 33 legge 1974 (parere ferrovia), valutazione compatibilità elettrodotti (circolare DCPST n. 3300 del 6.3.19).
 
 ```mermaid
 flowchart TD
@@ -14,9 +14,9 @@ classDef grigio fill:#e6e6e6  %% neutro
 %% boxes
 ricevi["OC: Ricevi"]:::verde
 verifica["OC: Verifica formale"]:::verde
-ricevuta["Avvia procedimento\nRIC_VP_DC [auto]"]:::verde
+ricevuta["Avvia procedimento RIC_VP_DC [auto]"]:::verde
 assegna["RC: Assegna AC"]:::verde
-chiedi_regolariz["OC: [1] Chiedi regolariz.\nVP10_REG"]:::giallo
+chiedi_regolariz["OC: [1] Chiedi regolariz. VP10_REG"]:::giallo
 annulla["OC: Annulla"]:::rosso
 
 %% links
@@ -31,11 +31,11 @@ end
 
 %%boxes
 valuta["AC: Valuta"]:::verde
-esprimi_favorevole["AC: Esprimi parere fav. ≤60gg\nVP70_FAV"]:::verde
-chiedi_integrazioni["AC: [1] Chiedi integrazioni ≤30gg\nVP30_INT"]:::giallo
+esprimi_favorevole["AC: Esprimi parere fav. ≤60gg VP70_FAV"]:::verde
+chiedi_integrazioni["AC: [1] Chiedi integrazioni ≤30gg VP30_INT"]:::giallo
 preavvisa["AC: Invia preavviso\nVP80_PRE"]:::giallo
 valuta_contro["AC: Valuta controdeduzioni"]:::giallo
-esprimi_contrario["AC: Esprimi parere contr. ≤60gg\nVP90_CON"]:::rosso
+esprimi_contrario["AC: Esprimi parere contr. ≤60gg VP90_CON"]:::rosso
 
 %%links
 subgraph valutazione[ ]
