@@ -33,7 +33,7 @@ end
 valuta["AC: Valuta"]:::verde
 esprimi_favorevole["AC: Esprimi parere fav. ≤60gg VP70_FAV"]:::verde
 chiedi_integrazioni["AC: [1] Chiedi integrazioni ≤30gg VP30_INT"]:::giallo
-preavvisa["AC: Invia preavviso\nVP80_PRE"]:::giallo
+preavvisa["AC: Invia preavviso VP80_PRE"]:::giallo
 valuta_contro["AC: Valuta controdeduzioni"]:::giallo
 esprimi_contrario["AC: Esprimi parere contr. ≤60gg VP90_CON"]:::rosso
 
