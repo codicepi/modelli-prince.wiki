@@ -14,9 +14,9 @@ classDef grigio fill:#e6e6e6  %% neutro
 %% boxes Comando (valutaz formale)
 ricevi["OC: Ricevi"]:::verde
 verifica["OC: Verifica formale"]:::verde
-ricevuta["Avvia procedimento\nRIC_VP_DC [auto]"]:::verde
+ricevuta["Avvia procedimento RIC_VP_DC [auto]"]:::verde
 assegna["RC: Assegna AC"]:::verde
-chiedi_regolariz["OC: Chiedi regolariz.\nDC10_REG"]:::giallo
+chiedi_regolariz["OC: Chiedi regolariz. DC10_REG"]:::giallo
 annulla["OC: Annulla istanza"]:::rosso
 
 %% links
@@ -31,16 +31,16 @@ end
 
 %%boxes Comando (pre valutazione deroga)
 valuta_deroga["AC: Valuta deroga"]:::verde
-esprimi_fav_deroga["AC: Parere fav. deroga ≤30gg\nDC40_PFAV"]:::verde
-chiedi_integrazioni["AC: [1] Chiedi integrazioni ≤30gg\nDC30_INT"]:::giallo
-esprimi_contr_deroga["AC: Parere contr. deroga ≤30gg\nDC50_PCON"]:::rosso
+esprimi_fav_deroga["AC: Parere fav. deroga ≤30gg DC40_PFAV"]:::verde
+chiedi_integrazioni["AC: [1] Chiedi integrazioni ≤30gg DC30_INT"]:::giallo
+esprimi_contr_deroga["AC: Parere contr. deroga ≤30gg DC50_PCON"]:::rosso
 
 %%links
 subgraph valutazione_deroga_comando[ ]
 assegna --> valuta_deroga
 valuta_deroga -- "Ok" ---> esprimi_fav_deroga
 valuta_deroga -- "Incompleta" --> chiedi_integrazioni
-valuta_deroga -- "Negativo\no non dovuta" --> esprimi_contr_deroga
+valuta_deroga -- "Negativo o non dovuta" --> esprimi_contr_deroga
 chiedi_integrazioni -- "Integrata ≤30gg" --> valuta_deroga
 chiedi_integrazioni -- "Non integrata" --> esprimi_contr_deroga
 end
@@ -50,11 +50,11 @@ r_ricevi["OR: Ricevi parere deroga"]:::verde
 r_assegna["RR: Assegna AR"]:::verde
 r_valuta["AR: Valuta deroga"]:::verde
 r_ctr_valuta["CTR: Valuta deroga"]:::verde
-r_esprimi_fav_deroga["AR: Parere fav. deroga ≤60gg\nDR70_FAV"]:::verde
-r_chiedi_integrazioni["AR: [1] Chiedi integrazioni ≤30gg\nDR30_INT"]:::giallo
-r_preavvisa["AR: Invia preavviso\nDR80_PRE"]:::giallo
+r_esprimi_fav_deroga["AR: Parere fav. deroga ≤60gg DR70_FAV"]:::verde
+r_chiedi_integrazioni["AR: [1] Chiedi integrazioni ≤30gg DR30_INT"]:::giallo
+r_preavvisa["AR: Invia preavviso DR80_PRE"]:::giallo
 r_valuta_contro["AR/CTR: Valuta controdeduzioni"]:::giallo
-r_esprimi_contr_deroga["AR: Parere contr. deroga ≤60gg\nDR90_CON"]:::rosso
+r_esprimi_contr_deroga["AR: Parere contr. deroga ≤60gg DR90_CON"]:::rosso
 
 subgraph valutazione_deroga_dr[ ]
 esprimi_fav_deroga --> r_ricevi
@@ -67,7 +67,7 @@ r_chiedi_integrazioni -- "Integrata ≤30gg" --> r_valuta
 r_chiedi_integrazioni -- "Non integrata" --> r_ctr_valuta
 r_ctr_valuta -- "Ok" --> r_esprimi_fav_deroga
 r_ctr_valuta -- "Approfondire" ---> r_valuta
-r_ctr_valuta -- "Negativo\no non dovuta" --> r_preavvisa
+r_ctr_valuta -- "Negativo o non dovuta" --> r_preavvisa
 r_preavvisa -- "Controdeduzioni ≤10gg" --> r_valuta_contro
 r_valuta_contro -- "Negativo" --> r_esprimi_contr_deroga
 r_preavvisa -- "Non controd." --> r_esprimi_contr_deroga
@@ -79,17 +79,17 @@ class valutazione_deroga_dr viola
 %% boxes Comando
 c_ricevi["OC: Ricevi parere deroga"]:::verde
 valuta["AC: Valuta progetto"]:::verde
-esprimi_favorevole["AC: Esprimi parere fav. progetto\nDC70_FAV"]:::verde
-preavvisa["AC: Invia preavviso\nDC80_PRE"]:::giallo
+esprimi_favorevole["AC: Esprimi parere fav. progetto DC70_FAV"]:::verde
+preavvisa["AC: Invia preavviso DC80_PRE"]:::giallo
 valuta_contro["AC: Valuta controdeduzioni"]:::giallo
-esprimi_ndo["AC: Esprimi parere non dovuto progetto\nDC60_NDO"]:::giallo
-esprimi_contrario["AC: Esprimi parere contr. progetto\nDC90_CON"]:::rosso
+esprimi_ndo["AC: Esprimi parere non dovuto progetto DC60_NDO"]:::giallo
+esprimi_contrario["AC: Esprimi parere contr. progetto DC90_CON"]:::rosso
 
 subgraph valutazione[ ]
 r_esprimi_fav_deroga --> c_ricevi
 r_esprimi_contr_deroga --> c_ricevi
 c_ricevi --> valuta
-valuta -- "Non dovuta\n(cat. A o non soggetta)" ----> esprimi_ndo
+valuta -- "Non dovuta (cat. A o non soggetta)" ----> esprimi_ndo
 valuta -- "Ok" --> esprimi_favorevole
 valuta -- "Negativo" --> preavvisa
 preavvisa -- "Controdeduzioni ≤10gg" --> valuta_contro
