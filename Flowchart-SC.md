@@ -13,9 +13,9 @@ classDef grigio fill:#e6e6e6  %% neutro
 %% boxes
 ricevi["OC: Ricevi"]:::verde
 verifica["OC: Verifica formale"]:::verde
-ricevuta["Invia ricevuta\nRIC_SC oppure RIC_RINN [auto]"]:::verde
+ricevuta["Invia ricevuta RIC_SC oppure RIC_RINN [auto]"]:::verde
 assegna["RC: Assegna AC/OC"]:::verde
-chiedi_regolariz["OC: Chiedi regolariz.\nSC10_REG"]:::giallo
+chiedi_regolariz["OC: Chiedi regolariz. SC10_REG"]:::giallo
 annulla["OC: Annulla istanza"]:::rosso
 
 %% links
@@ -29,20 +29,20 @@ chiedi_regolariz -- "Non regolariz." --> annulla
 end
 
 %%boxes
-sop["AC: Sopralluogo ≤60gg\nVerbale SOP"]:::verde
-esprimi_vvt["AC: Esprimi VVT/CPI ≤15gg\nSC70_VVT"]:::verde
-chiedi_adeguamento["AC: Richiedi adeguamento\nSC80_ADE"]:::giallo
+sop["AC: Sopralluogo ≤60gg Verbale SOP"]:::verde
+esprimi_vvt["AC: Esprimi VVT/CPI ≤15gg SC70_VVT"]:::verde
+chiedi_adeguamento["AC: Richiedi adeguamento SC80_ADE"]:::giallo
 valuta_adeguamento["AC: Valuta adeguamento"]:::giallo
-esprimi_mu["AC: Esprimi misure urgenti\nSC90_INE"]:::rosso
+esprimi_mu["AC: Esprimi misure urgenti SC90_INE"]:::rosso
 procedura_758>"AC: 758/CNR"]:::rosso
-esprimi_cessata["AC: Comunica cessata\nSC95_CES"]:::rosso
+esprimi_cessata["AC: Comunica cessata SC95_CES"]:::rosso
 chiudi["OC: Chiudi"]:::verde
 
 
 
 %% links
 subgraph valutazione[ ]
-assegna -- "A ufficio,\nsenza sopralluogo" -----> chiudi
+assegna -- "A ufficio, senza sopralluogo" -----> chiudi
 assegna --> sop
 sop -- "Ok" ----> esprimi_vvt
 sop -- "Adeguabile" --> chiedi_adeguamento
