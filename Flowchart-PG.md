@@ -12,22 +12,22 @@ classDef viola fill:#e6e6ff   %% altra organizzazione
 classDef grigio fill:#e6e6e6  %% neutro
 
 %% boxes
-sop["Sopralluogo\nVerbale_SOP (1PG)"]:::bianco
+sop["Sopralluogo Verbale_SOP (1PG)"]:::bianco
 
 archivia["Archivia"]:::verde
 
-indagine_758["Indagine e id indagato\n1PG10 + 1PG20"]:::giallo
-cnr_758["CNR\n2PG"]:::giallo
-prescrivi["Prescrivi\n3PG"]:::giallo
-valuta_proroga["[2] Valuta proroga\nfino a 180+180gg\n4PG"]:::giallo
-sop_verifica["Sopralluogo di verifica\nVerbale_SOP (5PG)"]:::bianco
-comunica_pagamento["Comunica AG pagamento\n7aPG"]:::verde
-ammetti_pagamento["Ammetti pagamento\n6aPG"]:::verde
-comunica_non_ottemperato["Comunica AG non ottemperato\n8PG"]:::rosso
-misure_urgenti_758["Misure urgenti\n8PG10"]:::rosso
+indagine_758["Indagine e id indagato 1PG10 + 1PG20"]:::giallo
+cnr_758["CNR 2PG"]:::giallo
+prescrivi["Prescrivi 3PG"]:::giallo
+valuta_proroga["[2] Valuta proroga fino a 180+180gg 4PG"]:::giallo
+sop_verifica["Sopralluogo di verifica Verbale_SOP (5PG)"]:::bianco
+comunica_pagamento["Comunica AG pagamento 7aPG"]:::verde
+ammetti_pagamento["Ammetti pagamento 6aPG"]:::verde
+comunica_non_ottemperato["Comunica AG non ottemperato 8PG"]:::rosso
+misure_urgenti_758["Misure urgenti 8PG10"]:::rosso
 
-ammetti_dir_pagamento["Ammetti dir. pagamento\n6bPG"]:::verde
-comunica_dir_pagamento["Comunica AG pagamento dir.\n7bPG"]:::verde
+ammetti_dir_pagamento["Ammetti dir. pagamento 6bPG"]:::verde
+comunica_dir_pagamento["Comunica AG pagamento dir. 7bPG"]:::verde
 
 indagine["Indagine e id indagato"]:::giallo
 cnr["CNR"]:::giallo
