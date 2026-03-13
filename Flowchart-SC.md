@@ -13,7 +13,7 @@ classDef grigio fill:#e6e6e6  %% neutro
 %% boxes
 ricevi["OC: Ricevi"]:::verde
 verifica["OC: Verifica formale"]:::verde
-ricevuta["Invia ricevuta RIC_SC oppure RIC_RINN [auto]"]:::verde
+ricevuta["Invia ricevuta RIC_SC oppure RIC_RINN [se non SUAP, auto]"]:::verde
 assegna["RC: Assegna AC/OC"]:::verde
 chiedi_regolariz["OC: Chiedi regolariz. SC10_REG"]:::giallo
 annulla["OC: Annulla istanza"]:::rosso
